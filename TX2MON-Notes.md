@@ -25,11 +25,11 @@
 ## Retest tx2mon data reopen needed or just seek. 
 1. Check in tx2mon c code if they reopen or seek or close/open
 # Additional Notes
-1. Map each socket to each metric set. Core will stay in that system for that boot in that index. (check this online).
-2. Limit is 32 cores. Marvell cancelled all tx2 parts
+1. Core values will stay in the system at the same index for the particular boot. **double check online**
+2. tx2mon limit is 32 cores. Marvell cancelled all future tx2 parts 
 3. Sampler/dstat/dstat.c and helpers are a possible model to follow
 4. get_throttle_cause: temp, power, or external implicit in code convert to string (message proc-hot from chassis or some such to reduce consumption is what external means)
-5. Array of 6 where only the first 3 matter (core, temp freq). Tx2mon is not aware of which ones matter
+5. Array of 6 where only the first 3 matter (core, temp freq). Tx2mon is not aware of which ones are important
 6. freq_cpu may be a scalar instead of per-core: (do min/max?)
 7. Email Andy Warner or Kevin Padretti for additional information about tx2mon
 
