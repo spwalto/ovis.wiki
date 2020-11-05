@@ -16,6 +16,8 @@
 3. Add items to the schema - individual fields/items (no names)
 4. Helper functions that take each objects in the structure, create and remember schema entry, and build a table that use the appropriate helper function (based on uint16, etc.) 
 5. Need variable length arrays (how many cores are active)
+6. Sampler/dstat/dstat.c and helpers are a possible model to follow
+7. get_throttle_cause: temp, power, or external implicit in code convert to string (message proc-hot from chassis or some such to reduce consumption is what external means)
 
 ## Build a work table that gets executed every time sampler runs 
 1. Start down a list to work through, start helper function, handlers, offset to datastructure (2 of them), # of valid entries in an array.
@@ -27,8 +29,6 @@
 # Additional Notes
 1. Core values will stay in the system at the same index for the particular boot. **double check online**
 2. tx2mon limit is 32 cores. Marvell cancelled all future tx2 parts 
-3. Sampler/dstat/dstat.c and helpers are a possible model to follow
-4. get_throttle_cause: temp, power, or external implicit in code convert to string (message proc-hot from chassis or some such to reduce consumption is what external means)
 5. Array of 6 where only the first 3 matter (core, temp freq). Tx2mon is not aware of which ones are important
 6. freq_cpu may be a scalar instead of per-core: (do min/max?)
 7. Email Andy Warner or Kevin Padretti for additional information about tx2mon
