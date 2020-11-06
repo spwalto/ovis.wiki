@@ -23,6 +23,7 @@
 3. Helper function embodies data types
 4. Sampler/dstat/dstat.c and helpers are a possible model to follow
 5. get_throttle_cause: temp, power, or external implicit in code convert to string (message proc-hot from chassis or some such to reduce consumption is what external means)
+6. Sampler needs to produce multiple sets (as with ibnet) possibly one per socket.
 
 ## Retest tx2mon data reopen needed or just seek. 
 1. Check in tx2mon c code if they reopen or seek or close/open
@@ -31,5 +32,5 @@
 2. tx2mon limit is 32 cores. Marvell cancelled all future tx2 parts 
 5. Array of 6 where only the first 3 matter (core, temp freq). Tx2mon is not aware of which ones are important
 6. freq_cpu may be a scalar instead of per-core: (do min/max?)
-7. Email Andy Warner or Kevin Padretti for additional information about tx2mon
+7. Email Andy Warner or Kevin Pedretti for additional information about tx2mon
 
