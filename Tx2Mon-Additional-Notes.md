@@ -13,11 +13,11 @@
     -t - Show the timestamp of the sample
    default: Display data at certain interval in interactive mode (does not save to csv file)
 * Uses lseek() to read through the node# files.
-## DSTAT.C
+## dstat.c
 * Provides overview of ldmsd
 * Finds and creates the metric sets and schemas by grabbing data from three structs : stat, io and statm
 * Count of actively used mmalloc bytes.
-## DSTAT.H
+## dstat.h
 * Defines the list of structs (stat, io and statm) as well as the functions to parse each one
-## DSTAT_PARSE.C
+## dstat_parse.c
 * Parses each file and utilizes structs defines in dstat.h
