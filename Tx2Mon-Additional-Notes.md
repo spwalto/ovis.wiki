@@ -1,4 +1,5 @@
-#Functionality
+# Functionality
+## TX2MON - Original Code
 * Need socinfo, node0 and node1 raw files
  What are in these node# raw files? Where do they come from?
 * Files are located in /sys/devices/platform/tx2mon/ directory
@@ -12,11 +13,11 @@
     -t - Show the timestamp of the sample
    default: Display data at certain interval in interactive mode (does not save to csv file)
 * Uses lseek() to read through the node# files.
-#DSTAT.C
+## DSTAT.C
 * Provides overview of ldmsd
 * Finds and creates the metric sets and schemas by grabbing data from three structs : stat, io and statm
 * Count of actively used mmalloc bytes.
-##DSTAT.H
+## DSTAT.H
 * Defines the list of structs (stat, io and statm) as well as the functions to parse each one
-##DSTAT_PARSE.C
+## DSTAT_PARSE.C
 * Parses each file and utilizes structs defines in dstat.h
