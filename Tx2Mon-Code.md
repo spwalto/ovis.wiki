@@ -49,6 +49,7 @@ static int display_extra = 0;
 static int display_throttling = 1;
 FILE    *fileout;
 int     samples;
+unsigned int throttling_available:1;
 </code></pre>
 ### Functions for outputting data to log file
  
