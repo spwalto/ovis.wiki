@@ -1,7 +1,7 @@
 # Code used for building and testing Tx2mon Sampler
 
 ## Function for parsing the data files
-Below contains the code pulled from the read_node() function in tx2mon.c. This function reads the node file(s) using lseek and maps the found metrics into the data struct(s). The "throttling_available" variable is used only when debugging the code in the sampler log output. 
+Below contains the code pulled from the read_node() function in tx2mon.c. This function reads the node file(s) using lseek and populates the found metrics into the data struct(s). The "throttling_available" variable is used only when debugging the code in the sampler log output. 
 <pre><code>rv = lseek(s->fd, 0, SEEK_SET);
         if (rv < 0)
                return rv;
