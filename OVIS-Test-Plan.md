@@ -18,7 +18,8 @@ This is the test plan for all parts of **LDMS**
     + [Controller](#controller)
     + [Failover](#failover)
     + [SetGroup](#setgroup)
- * [Application Stream](#application-stream)
+    + [Arrays](#arrays)
+  * [Application Stream](#application-stream)
   * [Logging](#logging)
   * [Build and Install](#build-and-install)
 - [SOS/DSOS Storage](#sos-dsos-storage)
@@ -197,11 +198,21 @@ leverage the pluggable authentication capability in LDMS transport.
   * **Tested by:** ldms-test, make installcheck
 * Interactions with the daemon startup command line
   * **Tested by:**
+### Controller
+
+### Failover
+* Fail over and it's option combinations
+  * **Tested by:**
+
+### Setgroup
+* Setgroup and it's option combinations
+  * **Tested by:**
+
 ### Arrays
 * Set arrays
   * **Tested by:** ldms-test
 
-### Application Stream 
+## Application Stream 
 * Application stream data processing
   * **Tested by:**
 * Ingesting stream data to SOS store
@@ -216,7 +227,30 @@ leverage the pluggable authentication capability in LDMS transport.
 ## Build and Install
 <details><summary>Plugin Build & Install Options</summary>
 
-| Enable/Disable Options                                                                        | Default Enabled/Disabled (E/D) | --enable or --with  | --disable            | Error Description  |
+### Configuration Options
+
+* Below is the table containing the configuration options across various platforms for OVIS Build & Install (via Jenkins). More information about the specific enabled/disabled plugin options for each category can be found in the existing [Gitlab test script repository (for Jenkins)](https://gitlab-ex.sandia.gov/baallan/ovis-jenkins/-/tree/master/public/sandia)
+
+| Configure Options              | .\/autotool | .\/$base\/configure | make -j distcheck | make -j && make -j install | make -j && make -j install && make check && make installcheck | (enable all plugins) make -j && make -j install && make -j check && make -j installcheck | ./firerpms |
+|--------------------------------|-------------|---------------------|-------------------|----------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------|------------|
+| **OS Agnostic Configurations** | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
+| minimum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
+| noauth                         |             |                     |                   |                            |                                                               |                                                                                          |            |
+| **TOSS Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
+| ib                             |             |                     |                   |                            |                                                               |                                                                                          |            |
+| opa                            |             |                     |                   |                            |                                                               |                                                                                          |            |
+| genders                        |             |                     |                   |                            |                                                               |                                                                                          |            |
+| atasmart                       |             |                     |                   |                            |                                                               |                                                                                          |            |
+| rapl                           |             |                     |                   |                            |                                                               |                                                                                          |            |
+| toss-snl                       |             |                     |                   |                            |                                                               |                                                                                          |            |
+| toss-max                       |             |                     |                   |                            |                                                               |                                                                                          |            |
+| maximum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
+| **Cray Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
+| xc-genders                     |             |                     |                   |                            |                                                               |                                                                                          |            |
+| xc-normal                      |             |                     |                   |                            |                                                               |                                                                                          |            |
+| xc-max                         |             |                     |                   |                            |                                                               |                                                                                          |            |
+
+| Plugin Enable/Disable                                                                        | Default Enabled/Disabled (E/D) | --enable or --with  | --disable            | Error Description  |
 |---------------------------------------------------------------------------------------------------|--------------------------------|---------------------|----------------------|--------------------|
 | **TOP LEVEL OPTIONS**                                                                           | x                              | x                   | x                    | x                  |
 | --enable\|disable-rpath                                                                           | D                              | N/A - do not enable |                      |                    |
@@ -260,27 +294,6 @@ leverage the pluggable authentication capability in LDMS transport.
 | **STORE OPTIONS**                                                                                 | x                              | x                   | x                    | x                  |
 | --enable\|disable-csv                                                                             | E                              |                     |                      |                    |
 | --enable\|disable-sos                                                                             | D                              |                     |                      |                    |
-
-| Configure Options              | .\/autotool | .\/$base\/configure | make -j distcheck | make -j && make -j install | make -j && make -j install && make check && make installcheck | (enable all plugins) make -j && make -j install && make -j check && make -j installcheck | ./firerpms |
-|--------------------------------|-------------|---------------------|-------------------|----------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------|------------|
-| **OS Agnostic Configurations** | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
-| minimum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
-| noauth                         |             |                     |                   |                            |                                                               |                                                                                          |            |
-| **TOSS Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
-| ib                             |             |                     |                   |                            |                                                               |                                                                                          |            |
-| opa                            |             |                     |                   |                            |                                                               |                                                                                          |            |
-| genders                        |             |                     |                   |                            |                                                               |                                                                                          |            |
-| atasmart                       |             |                     |                   |                            |                                                               |                                                                                          |            |
-| rapl                           |             |                     |                   |                            |                                                               |                                                                                          |            |
-| toss-snl                       |             |                     |                   |                            |                                                               |                                                                                          |            |
-| toss-max                       |             |                     |                   |                            |                                                               |                                                                                          |            |
-| maximum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
-| **Cray Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
-| xc-genders                     |             |                     |                   |                            |                                                               |                                                                                          |            |
-| xc-normal                      |             |                     |                   |                            |                                                               |                                                                                          |            |
-| xc-max                         |             |                     |                   |                            |                                                               |                                                                                          |            |
-
-_1. Configuration Options for the build and install of LDMS across various platforms. More information about the specific enabled/disabled plugin options for each category can be found in the existing [Gitlab test script repository for Jenkins](https://gitlab-ex.sandia.gov/baallan/ovis-jenkins/-/tree/master/public/sandia)_
 
 </details>
 
