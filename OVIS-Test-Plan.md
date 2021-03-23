@@ -15,6 +15,7 @@ This is the test plan for all parts of **LDMS**
     + [Storage](#storage)
     + [Transport](#transport)
     + [Authentication](#authentication)
+  * [Additional LDMSD Functionality](#addtional-ldmsd-functionality)
     + [Controller](#controller)
     + [Failover](#failover)
     + [SetGroup](#setgroup)
@@ -198,19 +199,29 @@ leverage the pluggable authentication capability in LDMS transport.
   * **Tested by:** ldms-test, make installcheck
 * Interactions with the daemon startup command line
   * **Tested by:**
-### Controller
 
-### Failover
-* Fail over and it's option combinations
-  * **Tested by:**
-
-### Setgroup
-* Setgroup and it's option combinations
-  * **Tested by:**
-
-### Arrays
+## Additional LDMSD Functionality
 * Set arrays
   * **Tested by:** ldms-test
+<details><summary>Table of Other LDMSD Configurations</summary>
+
+| Additional LDMSD Configs                          | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform |
+|---------------------------------------------------|------------|--------------------|--------------------|-----------------------------------------------|-----------|------------------|----------|
+| Ideal Case                                        | P          | y                  | y                  | n                                             | *         | y                | L        |
+| [[failover\| Configuration Options#failover]]     | P          |                    |                    |                                               |           |                  | L        |
+| [[setgroup\| Configuration Options#setgroup]]     | P          |                    |                    |                                               |           |                  | L        |
+| [[ctl\| Configuration Options#ctl]]               | P          |                    |                    |                                               |           |                  | L        |
+| [[controller\| Configuration Options#controller]] | P          |                    |                    |                                               |           |                  | L        |
+| [[lsdate\| Configuration Options#lsdate]]         | P          |                    |                    |                                               |           |                  | L        |
+
+
+**Table abbreviations:** 
+- __Generic__: y,Y- yes, n,N- no.
+- __Tested by__: MC- make check/make installcheck; LT- ldms-test.
+- __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
+- __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
+- __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+</details>
 
 ## Application Stream 
 * Application stream data processing
