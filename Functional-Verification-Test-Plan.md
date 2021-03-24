@@ -9,17 +9,14 @@ This is the test plan for all parts of **LDMS**
     + [Stores](#stores)
     + [Transports](#transports)
     + [Authentications](#authentications)
-  * [Configuration Options](#configuration-Options)
+  * [Configuration Options](#configuration-options)
     + [Sampler](#sampler)
     + [Aggregator](#aggregator)
     + [Storage](#storage)
     + [Transport](#transport)
     + [Authentication](#authentication)
-  * [Additional LDMSD Functionality](#addtional-ldmsd-functionality)
-    + [Controller](#controller)
-    + [Failover](#failover)
-    + [SetGroup](#setgroup)
-    + [Arrays](#arrays)
+  * [LDMS APIs](#ldms_apis)
+  * [Additional LDMS Functionality](#additional_ldms_functionality)
   * [Application Stream](#application-stream)
   * [Logging](#logging)
   * [Build and Install](#build-and-install)
@@ -200,7 +197,145 @@ leverage the pluggable authentication capability in LDMS transport.
 * Interactions with the daemon startup command line
   * **Tested by:**
 
-## Additional LDMSD Functionality
+## LDMS APIs
+
+<details><summary>Table of LDMS APIs</summary>
+
+| API                             | Assertion | Test Case | Description |
+|---------------------------------|-----------|-----------|-------------|
+| **APIs beginning with _ldms_**  |           |           |             |
+| ldms_schema_new                 |           |           |             |
+| ldms_schema_delete              |           |           |             |
+| ldms_schema_metric_add          |           |           |             |
+| ldms_schema_meta_add            |           |           |             |
+| ldms_schema_metric_count_get    |           |           |             |
+| ldms_schema_metric_array_add    |           |           |             |
+| ldms_transaction_begin          |           |           |             |
+| ldms_metric_set_u64             |           |           |             |
+| ldms_metric_set_u8              |           |           |             |
+| ldms_metric_user_data_set       |           |           |             |
+| ldms_metric_set_u16             |           |           |             |
+| ldms_metric_set_u32             |           |           |             |
+| ldms_metric_set_float           |           |           |             |
+| ldms_metric_set_double          |           |           |             |
+| ldms_metric_array_set_str       |           |           |             |
+| ldms_metric_array_set_u8        |           |           |             |
+| ldms_metric_array_set_u16       |           |           |             |
+| ldms_metric_array_set_u32       |           |           |             |
+| ldms_metric_array_set_u64       |           |           |             |
+| ldms_metric_array_set_float     |           |           |             |
+| ldms_metric_array_set_double    |           |           |             |
+| ldms_transaction_end            |           |           |             |
+| ldms_init_notify_modified       |           |           |             |
+| ldms_notify                     |           |           |             |
+| ldms_set_new                    |           |           |             |
+| ldms_metric_set                 |           |           |             |
+| ldms_init                       |           |           |             |
+| ldms_version_get                |           |           |             |
+| ldms_xprt_put                   |           |           |             |
+| ldms_set_t                      |           |           |             |
+| ldms_set_hdr                    |           |           |             |
+| ldms_mmap_set                   |           |           |             |
+| ldms_set_instance_name_get      |           |           |             |
+| ldms_set_by_name                |           |           |             |
+| ldms_set_put                    |           |           |             |
+| ldms_xprt_new_with_auth         |           |           |             |
+| ldms_xprt_put                   |           |           |             |
+| ldms_set_info_set               |           |           |             |
+| ldms_set_info_get               |           |           |             |
+| ldms_transaction_timestamp_get  |           |           |             |
+| ldms_transaction_duration_get   |           |           |             |
+| ldms_set_producer_name_set      |           |           |             |
+| ldms_set_is_consistent          |           |           |             |
+| **APIs beginning with _ldmsd_** |           |           |             |
+| ldmsd_listen_t                  |           |           |             |
+| ldmsd_version_get               |           |           |             |
+| ldmsd_plugin_set_first          |           |           |             |
+| ldmsd_plugin_set_next           |           |           |             |
+| ldmsd_get_plugin                |           |           |             |
+| ldmsd_set_tree_lock             |           |           |             |
+| ldmsd_set_tree_unlock           |           |           |             |
+| ldmsd_get_plugin                |           |           |             |
+| ldmsd_set_update_hint_get       |           |           |             |
+| ldmsd_set_update_hint_set       |           |           |             |
+| ldmsd_set_deregister            |           |           |             |
+| ldmsd_task_t                    |           |           |             |
+| ldmsd_cfg_unlock                |           |           |             |
+| ldmsd_log                       |           |           |             |
+| ldmsd_loglevel_to_syslog        |           |           |             |
+| ldmsd_str_to_loglevel           |           |           |             |
+| ldmsd_loglevel_setd             |           |           |             |
+| ldmsd_loglevel_get              |           |           |             |
+| ldmsd_prdcr_t                   |           |           |             |
+| ldmsd_prdcr_set_t               |           |           |             |
+| ldmsd_prdcr_first               |           |           |             |
+| ldmsd_prdcr_lock                |           |           |             |
+| ldmsd_prdcr_unlock              |           |           |             |
+| ldmsd_prdcr_set_ref_get         |           |           |             |
+| ldmsd_prdcr_next                |           |           |             |
+| ldmsd_prdcr_set_find            |           |           |             |
+| ldmsd_prdcr_set_ref_put         |           |           |             |
+| ldmsd_is_initialized            |           |           |             |
+| ldmsd_loglevel_to_str           |           |           |             |
+| ldmsd_myhostname_get            |           |           |             |
+| ldmsd_inband_cfg_mask_get       |           |           |             |
+| ldmsd_inband_cfg_mask_set       |           |           |             |
+| ldmsd_inband_cfg_mask_add       |           |           |             |
+| ldmsd_inband_cfg_mask_rm        |           |           |             |
+| ldmsd_timeval_diff              |           |           |             |
+| ldmsd_strgp_close               |           |           |             |
+| ldmsd_mm_status                 |           |           |             |
+| ldmsd_open_log                  |           |           |             |
+| ldmsd_logrotate                 |           |           |             |
+| ldmsd_sec_ctxt_get              |           |           |             |
+| ldmsd_version_get               |           |           |             |
+| ldmsd_set_tree_lock             |           |           |             |
+| ldmsd_set_tree_unlock           |           |           |             |
+| ldmsd_plugin_set_list_first     |           |           |             |
+| ldmsd_plugin_set_list_next      |           |           |             |
+| ldmsd_plugin_set_list_find      |           |           |             |
+| ldmsd_set_register              |           |           |             |
+| ldmsd_task_init                 |           |           |             |
+| ldmsd_task_stop                 |           |           |             |
+| ldmsd_task_resched              |           |           |             |
+| ldmsd_task_start                |           |           |             |
+| ldmsd_task_join                 |           |           |             |
+| ldmsd_set_info_origin_enum2str  |           |           |             |
+| ldmsd_set_info_get              |           |           |             |
+| ldmsd_set_info_delete           |           |           |             |
+| ldmsd_start_sampler             |           |           |             |
+| ldmsd_oneshot_sample            |           |           |             |
+| ldmsd_stop_sampler              |           |           |             |
+| ldmsd_listen___del              |           |           |             |
+| ldmsd_listen_new                |           |           |             |
+| ldmsd_cfgobj_new_with_auth      |           |           |             |
+| ldmsd_auth_find                 |           |           |             |
+| ldmsd_cfgobj_put                |           |           |             |
+| ldmsd_cfgobj_unlock             |           |           |             |
+| ldmsd_listen_start              |           |           |             |
+| ldmsd_auth_new_with_auth        |           |           |             |
+| ldmsd_plugins_usage             |           |           |             |
+| ldmsd_linfo                     |           |           |             |
+| **Other APIs**                  |           |           |             |
+| __sampler_set_info_add          |           |           |             |
+| __transaction_end_time_get      |           |           |             |
+| listen_on_ldms_xprt             |           |           |             |
+| usage                           |           |           |             |
+| get_ovis_scheduler              |           |           |             |
+| release_ovis_scheduler          |           |           |             |
+| kpublish                        |           |           |             |
+| k_proc                          |           |           |             |
+| publish_kernel                  |           |           |             |
+| stop_sampler                    |           |           |             |
+| plugin_sampler_cb               |           |           |             |
+| resched_task                    |           |           |             |
+| start_task                      |           |           |             |
+| task_cb_fn                      |           |           |             |
+| oneshot_sample_cb               |           |           |             |
+| OVIS_EVENT_INIT                 |           |           |             |
+</details>
+
+## Additional LDMS Functionality
 * Set arrays
   * **Tested by:** ldms-test
 <details><summary>Table of Other LDMSD Configurations</summary>
@@ -336,13 +471,4 @@ leverage the pluggable authentication capability in LDMS transport.
 * sampler daemon metrics reconfiguration
   * **Tested by:**
 
-# Testing Methods and Infrastructure
-## GitHub
-### Pull Request Actions
-### Push Request Actions
-## Jenkins
-## Test Script Repositories
-## System Verification Testing
 
-# LDMS Visualization
-## Grafana
