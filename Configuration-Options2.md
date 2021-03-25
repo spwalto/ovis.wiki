@@ -425,10 +425,11 @@ To better understand these option tables, it is highly encouraged to read throug
 | pid>0 and cpu>=0               |        |        |        |        |        |        |        |        |        |             |           |                                  |              |
 | pid=-1 and cpu>=0              |        |        |        |        |        |        |        |        |        |             |           |                                  |              |
 | pid=-1 and cpu=-1              |        |        |        |        |        |        |        |        |        |             |           |                                  |              |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+
 | Options action=add; id=2       | action=init | action=ls | action=del metricname=\<string\> | Assertion(s) |
 |--------------------------------|-------------|-----------|----------------------------------|--------------|
 | action=init                    |             |           |                                  |              |
@@ -439,10 +440,11 @@ To better understand these option tables, it is highly encouraged to read throug
 | pid>0 and cpu>=0               |             |           |                                  |              |
 | pid=-1 and cpu>=0              |             |           |                                  |              |
 | pid=-1 and cpu=-1              |             |           |                                  |              |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+
 | Options action=add; id=3         | action=init | action=ls | action=del metricname=\<string\> | pid=0 and cpu=-1 | pid=0 and cpu>= 0 | pid>0 and cpu>=0 | pid=-1 and cpu>=0 | pid=-1 and cpu=-1 | Assertion |
 |----------------------------------|-------------|-----------|----------------------------------|------------------|-------------------|------------------|-------------------|-------------------|-----------|
 | (0)\|(0<<8)\|(0<<16)             |             |           |                                  |                  |                   |                  |                   |                   |           |
@@ -483,10 +485,11 @@ To better understand these option tables, it is highly encouraged to read throug
 | action=init                      |             |           |                                  |                  |                   |                  |                   |                   |           |
 | action=ls                        |             |           |                                  |                  |                   |                  |                   |                   |           |
 | action=del metricname=\<string\> |             |           |                                  |                  |                   |                  |                   |                   |           |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+
 | Options action=add; id=4 add "raw" id value | action=init | action=ls | action=del metricname=\<string\> | Assertion(s) |
 |---------------------------------------------|-------------|-----------|----------------------------------|--------------|
 | action=init                                 |             |           |                                  |              |
@@ -497,10 +500,11 @@ To better understand these option tables, it is highly encouraged to read throug
 | pid>0 and cpu>=0                            |             |           |                                  |              |
 | pid=-1 and cpu>=0                           |             |           |                                  |              |
 | pid=-1 and cpu=-1                           |             |           |                                  |              |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+
 | Options action=add; id=5       | action=init | action=ls | action=del metricname=\<string\> | Assertion(s) |
 |--------------------------------|-------------|-----------|----------------------------------|--------------|
 | action=init                    |             |           |                                  |              |
@@ -1043,7 +1047,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 ## [setgroup](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
 * This configuration is tested with the plugin sampler - [grp_test](#grp_test) from above. Please refer to this for the configuration option combinations.
 ## [ldmsctl](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
-<details><summary>ctl Options</summary>
+<details><summary>ldmsctl Options</summary>
 
 | ldmsctl Command Options                                            | Assertion   | Pass/Fail/Incomplete | Description |
 |-----------------------------------------------------------------------|-------------|----------------------|-------------|
@@ -1414,20 +1418,22 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | component_id; schema; job_set; uid; perm      |           |                      |             |
 | schema; job_set; uid; gid; perm               |           |                      |             |
 | component_id; schema; job_set; uid; gid; perm |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+
 ### start 
 | start Options                                | Assertion  | Pass/Fail/Incomplete | Description |
 |----------------------------------------------|------------|----------------------|-------------|
 | offset _" offset"_ (set to <1/2 of interval) |            |                      |             |
 | offset _" offset"_ (set to 0)                |            |                      |             |
 | Default (no offset)                          |            |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Incomplete:**
+ 
 ### auth_add
 | auth_add Options | Assertion  | Pass/Fail/Incomplete | Description |
 |------------------|------------|----------------------|-------------|
@@ -1435,10 +1441,11 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | plugin = ovis    |            |                      |             |
 | plugin = munge   |            |                      |             |
 | plugin = munge   |            |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Incomplete:**
+ 
 ### listen
 | listen Options                  | Assertion | Pass/Fail/Incomplete | Description |
 |---------------------------------|-----------|----------------------|-------------|
@@ -1446,7 +1453,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | auth = _AUTH_REF                |           |                      |             |
 | host = _HOST_; auth = _AUTH_REF |           |                      |             |
 | Default (no options)            |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
@@ -1458,10 +1465,11 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | auth _"AUTH_REF"_                      |            |                      |             |
 | perm _"permission"_; auth _"AUTH_REF"_ |            |                      |             |
 | Default (no options)                   |            |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Incomplete:**
+ 
 ### prdcr_start
 | prdcr_start Options          | Assertion | Pass/Fail/Incomplete | Description |
 |------------------------------|-----------|----------------------|-------------|
@@ -1469,10 +1477,11 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | interval _"interval"_ (med)  |           |                      |             |
 | interval _"interval"_ (fast) |           |                      |             |
 | Default (interval not set)   |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Incomplete:**
+ 
 ### prdcr_start_regex
 | prdcr_start_regex Options    | Assertion | Pass/Fail/Incomplete | Description |
 |------------------------------|-----------|----------------------|-------------|
@@ -1480,19 +1489,21 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | interval _"interval"_ (med)  |           |                      |             |
 | interval _"interval"_ (fast) |           |                      |             |
 | Default (interval not set)   |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+
 ### prdcr_status
 | prdcr_status Options   | Assertion | Pass/Fail/Incomplete | Description |
 |------------------------|-----------|----------------------|-------------|
 | name _"name"_          |           |                      |             |
 | Default (name not set) |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+
 ### updtr_add
 | updtr_add Options                                                                  | Assertion | Pass/Fail/Incomplete | Description |
 |------------------------------------------------------------------------------------|-----------|----------------------|-------------|
@@ -1532,30 +1543,33 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | offset _"offset"_; push _"true"_; auto_interval _"true"_; perm _"permission"_      |           |                      |             |
 | offset _"offset"_; push _"true"_; auto_interval _"false"_; perm _"permission"_     |           |                      |             |
 | Default (name not set)                                                             |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
-### updtr_match_add &_del
-| updtr_match_del Options  | Assertion | Pass/Fail/Incomplete | Description |
+
+### updtr_match_add 
+| updtr_match_add Options  | Assertion | Pass/Fail/Incomplete | Description |
 |--------------------------|-----------|----------------------|-------------|
 | match=inst               |           |                      |             |
 | match=schema             |           |                      |             |
 | Default (match not set)  |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Incomplete:**
+ 
 ### updtr_match_del
 | updtr_match_del Options  | Assertion | Pass/Fail/Incomplete | Description |
 |--------------------------|-----------|----------------------|-------------|
 | match=inst               |           |                      |             |
 | match=schema             |           |                      |             |
 | Default (match not set)  |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Incomplete:**
+ 
 ### updtr_start
 | updtr_start Options                      | Assertion | Pass/Fail/Incomplete | Description |
 |------------------------------------------|-----------|----------------------|-------------|
@@ -1563,34 +1577,37 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | offset=_"offset"_                        |           |                      |             |
 | interval=_"interval"_; offset=_"offset"_ |           |                      |             |
 | Default (not set)                        |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+
 ### strgp_add
 | strgp_add Options    | Assertion | Pass/Fail/Incomplete | Description |
 |----------------------|-----------|----------------------|-------------|
 | perm =_"permission"_ |           |                      |             |
 | Default (not set)    |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+
 ### strgp_stop
 | strgp_stop Options     | Assertion | Pass/Fail/Incomplete | Description |
 |------------------------|-----------|----------------------|-------------|
 | name _"name"_          |           |                      |             |
 | Default (name not set) |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Incomplete:**
+ 
 ### strgp_status
 | strgp_status Options   | Assertion | Pass/Fail/Incomplete | Description |
 |------------------------|-----------|----------------------|-------------|
 | name _"name"_          |           |                      |             |
 | Default (name not set) |           |                      |             |
-* **Total Assertions of ldmsctl:**
+* **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
