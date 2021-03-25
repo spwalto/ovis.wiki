@@ -15,8 +15,8 @@ This is the test plan for all parts of **LDMS**
     + [Storage](#storage)
     + [Transport](#transport)
     + [Authentication](#authentication)
-  * [LDMS APIs](#ldms_apis)
-  * [Additional LDMS Functionality](#additional_ldms_functionality)
+  * [LDMS APIs](#ldms-apis)
+  * [Additional LDMS Functionality](#additional-ldms-functionality)
   * [Application Stream](#application-stream)
   * [Logging](#logging)
   * [Build and Install](#build-and-install)
@@ -336,8 +336,7 @@ leverage the pluggable authentication capability in LDMS transport.
 </details>
 
 ## Additional LDMS Functionality
-* Set arrays
-  * **Tested by:** ldms-test
+
 <details><summary>Table of Other LDMSD Configurations</summary>
 
 | Additional LDMSD Configs                          | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform |
@@ -349,13 +348,61 @@ leverage the pluggable authentication capability in LDMS transport.
 | [[controller\| Configuration Options#controller]] | P          |                    |                    |                                               |           |                  | L        |
 | [[lsdate\| Configuration Options#lsdate]]         | P          |                    |                    |                                               |           |                  | L        |
 
-
 **Table abbreviations:** 
 - __Generic__: y,Y- yes, n,N- no.
 - __Tested by__: MC- make check/make installcheck; LT- ldms-test.
 - __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
 - __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
 - __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+
+| LDMS Controller Commands                                        | Description                                                                                | Assertion(s)  | Test Case |
+|-----------------------------------------------------------------|--------------------------------------------------------------------------------------------|---------------|-----------|
+| load                                                            | Load a Plugin                                                                              |               |           |
+| usage                                                           | Unload a Plugin                                                                            |               |           |
+| term                                                            | Send a configuration command to the specified plugin                                       |               |           |
+| [[config\| Configuration Options#config]]                       | Attributes specific for sampler plugins                                                    |               |           |
+| [[start\| Configuration Options#start]]                         | Start a sampler plugin                                                                     |               |           |
+| stop                                                            | Stop a sampler plugin                                                                      |               |           |
+| [[auth_add\| Configuration Options#auth_add]]                   | Add an authentication domain                                                               |               |           |
+| [[listen\| Configuration Options#listen]]                       | Instruct ldmsd to listen to a port                                                         |               |           |
+| [[prdcr_add\| Configuration Options#prdcr_add]]                 | Add a producer to the aggregator                                                           |               |           |
+| prdcr_del                                                       | Delete a producer from the aggregator                                                      |               |           |
+| [[prdcr_start\| Configuration Options#prdcr_start]]             | Start a producer                                                                           |               |           |
+| [[prdcr_start_regex\| Configuration Options#prdcr_start_regex]] | Start all producers matching a regular expression                                          |               |           |
+| prdcr_stop                                                      | Stop a producer                                                                            |               |           |
+| prdcr_stop_regex                                                | Stop all producers matching a regular expression                                           |               |           |
+| [[prdcr_status\| Configuration Options#prdcr_status]]           | Query producer status                                                                      |               |           |
+| prdcr_subsribe                                                  |  Subscribe for stream data from all matching producers                                     |               |           |
+| [[updtr_add\| Configuration Options#updtr_add]]                 | Add an updater process that will periodically sample producer metric sets                  |               |           |
+| updtr_del                                                       | Remove an updater from the configuration                                                   |               |           |
+| [[updtr_match_add\| Configuration Options#updtr_match_add]]     | Add a match condition that specifies the sets to update.                                   |               |           |
+| [[updtr_match_del\| Configuration Options#updtr_match_del]]     | Remove a match condition from the Updater.                                                 |               |           |
+| updtr_prdcr_add                                                 | Add matching producers to an updater policy                                                |               |           |
+| updtr_prdcr_del                                                 | Remove matching producers to an updater policy                                             |               |           |
+| [[updtr_start\| Configuration Options#updtr_start]]             | Start updaters.                                                                            |               |           |
+| updtr_stop                                                      | Stop updaters.                                                                             |               |           |
+| updtr_status                                                    | Query the updater status                                                                   |               |           |
+| [[strgp_add\| Configuration Options#strgp_add]]                 | Create a Storage Policy and open/create the storage instance.                              |               |           |
+| strgp_del                                                       |  Remove a Storage Policy                                                                   |               |           |
+| strgp_prdcr_add                                                 | Add a regular expression used to identify the producers this storage policy will apply to. |               |           |
+| strgp_prdcr_del                                                 | Remove a regular expression from the producer match list                                   |               |           |
+| strgp_metric_add                                                | Add the name of a metric to store                                                          |               |           |
+| strgp_metric_del                                                | Remove a metric from the set of stored metrics.                                            |               |           |
+| strgp_start                                                     | Start a storage policy.                                                                    |               |           |
+| [[strgp_stop\| Configuration Options#strgp_stop]]               | Stop a storage policy.                                                                     |               |           |
+| [[strgp_status\| Configuration Options#strgp_status]]           | Query the storage policy status                                                            |               |           |
+| plublish                                                        | Publish data to the named stream                                                           |               |           |
+| subscribe                                                       | Subscribe to a stream                                                                      |               |           |
+| loglevel                                                        | Changing the verbosity level of ldmsd                                                      |               |           |
+| daemon_exit                                                     | Exit the connected LDMS daemon gracefully                                                  |               |           |
+| daemon_status                                                   | Query the connected LDMS daemon status                                                     |               |           |
+| [[status\| Configuration Options#status]]                       | Tell the daemon to dump it's internal state to the log file.                               |               |           |
+| [[help\| Configuration Options#help]]                           | Display the list of available commands                                                     |               |           |
+| udata                                                           | Set the user data value for a metric in a metric set.                                      |               |           |
+| [[udata_regex\| Configuration Options#udata_regex]]             | Set the user data of multiple metrics using regular expression.                            |               |           |
+| version                                                         | Get the LDMS version the running LDMSD is based on.                                        |               |           |
+| ! shell-command                                                 | Launch a subshell to do arbitrary commands                                                 |               |           |
+
 </details>
 
 ## Application Stream 
