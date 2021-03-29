@@ -527,7 +527,7 @@ A list of table(s) containing the plugin-specific options and their combinations
 
 ### Configuration Options
 
-* Below is the table containing the configuration options across various platforms for OVIS Build & Install (via Jenkins). More information about the specific enabled/disabled plugin options for each category can be found in the existing [Gitlab test script repository (for Jenkins)](https://gitlab-ex.sandia.gov/baallan/ovis-jenkins/-/tree/master/public/sandia)
+* Below is the table containing the configuration options across various platforms for OVIS Build & Install (via Jenkins). More information about the specific enabled/disabled plugin options for each category can be found in the existing [Gitlab test script repository](https://gitlab-ex.sandia.gov/baallan/ovis-jenkins/-/tree/master/public/sandia)
 
 
 
