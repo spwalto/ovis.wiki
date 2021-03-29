@@ -1,5 +1,6 @@
 This is the test plan verifies the functionality of the software as a system. These tests run daemons that execute all LDMS plugins and their specific option combinations.  
 
+# Table of Contents
 <details><summary>Table Of Contents</summary>
 
 - [LDMSD](#LDMSD)
@@ -32,10 +33,6 @@ This is the test plan verifies the functionality of the software as a system. Th
 
 <!-- toc -->
 </details>
-
-# LDMSD
-
-Functional Verification Test plan for LDMSD.
 
 ## Plugins
 
