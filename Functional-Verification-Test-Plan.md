@@ -1,4 +1,4 @@
-This is the test plan for all parts of **LDMS**
+This is the test plan verifies the functionality of the software as a system. These tests run daemons that execute all LDMS plugins and their specific option combinations.  
 
 <details><summary>Table Of Contents</summary>
 
@@ -24,8 +24,6 @@ This is the test plan for all parts of **LDMS**
 - [Maestro Daemon Manager](maestro-daemon-manager)
 - [Testing Methods and Infrastructure](#testing-methods-and-infrastructure)
   * [GitHub](#github)
-    + [Pull Request Actions](#pull-request-actions)
-    + [Push Request Actions](#push-request-actions)
   * [Jenkins](#jenkins)
   * [Test Script Repositories](#test-script-repositories)
   * [System Verification Testing](#system-verification-testing)
@@ -39,7 +37,7 @@ This is the test plan for all parts of **LDMS**
 
 # LDMSD
 
-Test plan for LDMSD.
+Functional Verification Test plan for LDMSD.
 
 ## Plugins
 
@@ -460,7 +458,7 @@ leverage the pluggable authentication capability in LDMS transport.
 
 **Table abbreviations:** 
 - __Assertion(s)__ : The assertion number(s) for the given option.
-- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete.
+- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete. If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
 </details>
 
 <details><summary>LDMS Controller Commands</summary>
@@ -515,7 +513,7 @@ leverage the pluggable authentication capability in LDMS transport.
 
 **Table abbreviations:** 
 - __Assertion(s)__ : The assertion number(s) for the given option.
-- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete.
+- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), fYYYailed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
 </details>
 
 
