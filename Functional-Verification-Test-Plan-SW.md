@@ -1,25 +1,20 @@
 This is the test plan verifies the functionality of the software as a system. These tests run daemons that execute all LDMS plugins and their specific option combinations.  
 
 # Table of Contents
-<details><summary>Table Of Contents</summary>
+<details><summary>Table of Contents Table</summary>
 
 - [LDMSD](#LDMSD)
+  * [Platforms](#platforms)
   * [Plugins](#plugins)
-    + [Platforms](#platforms)
     + [Samplers](#samplers)
     + [Stores](#stores)
     + [Transports](#transports)
     + [Authentications](#authentications)
-  * [Configuration Options](#configuration-options)
-    + [Sampler](#sampler)
-    + [Aggregator](#aggregator)
-    + [Storage](#storage)
-    + [Transport](#transport)
-    + [Authentication](#authentication)
   * [LDMS APIs](#ldms-apis)
   * [Additional LDMS Functionality](#additional-ldms-functionality)
-  * [Application Stream](#application-stream)
-  * [Logging](#logging)
+    + [Aggregator](#aggregator)
+    + [Application Stream](#application-stream)
+    + [Logging](#logging)
   * [Build and Install](#build-and-install)
 - [SOS/DSOS Storage](#sos-dsos-storage)
 - [Maestro Daemon Manager](maestro-daemon-manager)
@@ -27,17 +22,15 @@ This is the test plan verifies the functionality of the software as a system. Th
   * [GitHub](#github)
   * [Jenkins](#jenkins)
   * [Test Script Repositories](#test-script-repositories)
-- [LDMS Visualization](#LDMS-Visualization)
-  * [Grafana](#grafana)
     
 
 <!-- toc -->
 </details>
 
-## Plugins
 
-Plan to test all plugins associated with LDMS such as samplers, storages, transports, etc. and the platforms to test on. Each plugin category will have it's own table layout.
-### Platforms
+## Platforms
+**This table is used for reference.** 
+
 | platform | SRN systems      | OHPC     | test  | ncore       | interconnect |
 |:--------:|:----------------:|:--------:|:-----:|:-----------:|:------------:|
 | tx2      | stria            | mayer    |       | 112 ht (2x) | mlx5         |
@@ -49,9 +42,15 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 | xc/cle7  |                  | voltrino |       |             | aries        |
 | power9   | vortex           |          |       |             |              |
 
+## Plugins
+
+Plan to test all plugins associated with LDMS such as samplers, storages, transports, etc. and the platforms to test on. Each plugin category will have it's own table layout.
 
 ### Samplers
-<details><summary>Table of Samplers</summary>
+* Sampler plugins and their option combinations
+  * **Tested by:** make installcheck, SNL jenkins
+
+<details><summary>Samplers Table</summary>
 
 | sampler                                                             | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform   | Assertion(s)   | Test Case   |
 |---------------------------------------------------------------------|------------|--------------------|--------------------|-----------------------------------------------|-----------|------------------|------------|----------------|-------------|
@@ -116,7 +115,12 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 </details>
 
 ### Stores
-<details><summary>Table of Stores</summary>
+* Storage plugin option combinations - Please see [[Configuration Options]].
+  * **Tested by:** make installcheck
+* Handling and detecting schema name conflicts at store plugins
+  * **Tested by:**
+<details><summary>Stores Table</summary>
+
 | Platform    | Status       | [[store_csv\| Configuration Options#store_csv]] | [[store_flatfile\| Configuration Options#store_flatfile]] | [[store_function_csv\| Configuration Options#store_function_csv]] | [[store_sos\| Configuration Options#store_sos]] |
 |-------------|--------------|-------------------------------------------------|-----------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------|
 | cle7/xc     | loads        |                                                 |                                                           |                                                                   |                                                 |
@@ -154,7 +158,12 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 </details>
 
 ### Transports
-<details><summary>Table of Transports</summary>
+* Transport plugin config options
+  * **Tested by:** N/A
+  * The configuration-only transports have been removed from **ldmsd v4** to
+leverage the pluggable authentication capability in LDMS transport.
+
+<details><summary>Transports Table</summary>
 
 | Platform    | Status       | sock | fabric | rdma | ugni |
 |-------------|--------------|------|--------|------|------|
@@ -187,7 +196,13 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 </details>
 
 ### Authentications
-<details><summary>Table of Authentications</summary>
+* Authentication plugin options - Please see [[Configuration Options]].
+  * **Tested by:** ldms-test, make installcheck
+* Interactions with the daemon startup command line
+  * **Tested by:**
+
+<details><summary>Authentications Table</summary>
+
 | sampler                                 | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform | Assertion(s) | Test Case |
 |-----------------------------------------|------------|--------------------|--------------------|-----------------------------------------------|-----------|------------------|----------|--------------|-----------|
 | Ideal Case                              | P          | y                  | y                  | n                                             | *         | y                | L        |              |           |
@@ -210,39 +225,10 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 A list of table(s) containing the plugin-specific options and their combinations can be found on the [[Configuration Options]] wiki page. The links provided in the sampler table above also direct you to this page. 
 * New LDMSD configuration language implementation
   * **Tested by:**
-### Sampler
-* Sampler plugins and their option combinations
-  * **Tested by:** make installcheck, SNL jenkins
-
-### Aggregator
-* Producer definitions
-  * **Tested by:** 
-* Updater definitions 
-  * **Tested by:**
-* Set instance management at producers and at aggregators
-  * **Tested by:**
-* Handling instance name conflicts 
-  * **Tested by:**
-### Storage
-* Storage plugin option combinations - Please see [[Configuration Options]].
-  * **Tested by:** make installcheck
-* Handling and detecting schema name conflicts at store plugins
-  * **Tested by:**
-### Transport
-* Transport plugin config options
-  * **Tested by:** N/A
-  * The configuration-only transports have been removed from **ldmsd v4** to
-leverage the pluggable authentication capability in LDMS transport.
-
-### Authentication
-* Authentication plugin options - Please see [[Configuration Options]].
-  * **Tested by:** ldms-test, make installcheck
-* Interactions with the daemon startup command line
-  * **Tested by:**
 
 ## LDMS APIs
 
-<details><summary>Table of LDMS APIs</summary>
+<details><summary>LDMS APIs Table</summary>
 
 | API                             | Assertion | Test Case | Description |
 |---------------------------------|-----------|-----------|-------------|
@@ -380,7 +366,17 @@ leverage the pluggable authentication capability in LDMS transport.
 
 ## Additional LDMS Functionality
 
-<details><summary>Table of Other LDMSD Configurations</summary>
+### Aggregator
+* Producer definitions
+  * **Tested by:** 
+* Updater definitions 
+  * **Tested by:**
+* Set instance management at producers and at aggregators
+  * **Tested by:**
+* Handling instance name conflicts 
+  * **Tested by:**
+
+<details><summary>Other LDMSD Configurations Table</summary>
 
 | Additional LDMSD Configs                                | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform | Assertion(s) | Test Case |
 |---------------------------------------------------------|------------|--------------------|--------------------|-----------------------------------------------|-----------|------------------|----------|--------------|-----------|
@@ -402,7 +398,7 @@ leverage the pluggable authentication capability in LDMS transport.
 
 </details>
 
-<details><summary>ldmsd_controller Commands</summary>
+<details><summary>ldmsd_controller Commands Table</summary>
 
 | ldmsd_controller Commands                                        | Description                                                                                | Assertion(s) | Pass/Fail/Incomplete |
 |-----------------------------------------------------------------|--------------------------------------------------------------------------------------------|--------------|----------------------|
@@ -457,7 +453,7 @@ leverage the pluggable authentication capability in LDMS transport.
 - __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete. If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
 </details>
 
-<details><summary>LDMS Controller Commands</summary>
+<details><summary>ldmsctl Commands Table</summary>
 
 | LDMS ldmsctl Commands                                        | Description                                                                                | Assertion(s) | Pass/Fail/Incomplete |
 |-----------------------------------------------------------------|--------------------------------------------------------------------------------------------|--------------|----------------------|
@@ -514,20 +510,20 @@ leverage the pluggable authentication capability in LDMS transport.
 </details>
 
 
-## Application Stream 
+### Application Stream 
 * Application stream data processing
   * **Tested by:**
 * Ingesting stream data to SOS store
   * **Tested by:**
 
-## Logging
+### Logging
 * Readability and utility of ldmsd error messages intended for admins/users
   * Reviewed by:
 * Logging daemon events and interactions with log rotation methods
   * **Tested by:**
 
 ## Build and Install
-<details><summary>Plugin Build & Install Options</summary>
+<details><summary>Plugin Build & Install Options Table</summary>
 
 ### Configuration Options
 
@@ -609,5 +605,3 @@ leverage the pluggable authentication capability in LDMS transport.
   * **Tested by:**
 * sampler daemon metrics reconfiguration
   * **Tested by:**
-
-
