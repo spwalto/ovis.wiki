@@ -10,42 +10,44 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Tested By**: make installcheck, SNL jenkins
 
 ## [app_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_app_sampler.man)
+| Options                                                        | Assertion | Results | Description |
+|----------------------------------------------------------------|-----------|---------|-------------|
+| stream=\<STREAM_NAME\>                                         |           |         |             |
+| metrics=\<METRICS\>                                            |           |         |             |
+| cfg_file=\<PATH\>                                              |           |         |             |
+| stream=\<STREAM_NAME\>; metrics=\<METRICS\>                    |           |         |             |
+| stream=\<STREAM_NAME\>; cfg_file=\<PATH\>                      |           |         |             |
+| metrics=\<METRICS\>; cfg_file=\<PATH\>                         |           |         |             |
+| stream=\<STREAM_NAME\>; metrics=\<METRICS\>; cfg_file=\<PATH\> |           |         |             |
+| Default values for all (not set)                               |           |         |             |
 
-| Options                                                        | Assertion  | Results | Description Error |
-|----------------------------------------------------------------|------------|---------|-------------------|
-| stream=\<STREAM_NAME\>                                         |            |         |                   |
-| metrics=\<METRICS\>                                            |            |         |                   |
-| cfg_file=\<PATH\>                                              |            |         |                   |
-| stream=\<STREAM_NAME\>; metrics=\<METRICS\>                    |            |         |                   |
-| stream=\<STREAM_NAME\>; cfg_file=\<PATH\>                      |            |         |                   |
-| metrics=\<METRICS\>; cfg_file=\<PATH\>                         |            |         |                   |
-| stream=\<STREAM_NAME\>; metrics=\<METRICS\>; cfg_file=\<PATH\> |            |         |                   |
-| Default values for all (not set)                               |            |         |                   |
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ## [appinfo](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/appinfo.c)
-| Options for \<metric type\>                                                      | Assertion | Results | Description Error |
-|----------------------------------------------------------------------------------|-----------|---------|-------------------|
-| metrics=\<metric name\>:appname                                                  |           |         |                   |
-| metrics=\<metric name\>:jobid                                                    |           |         |                   |
-| metrics=\<metric name\>:username                                                 |           |         |                   |
-| metrics=\<metric name\>:appname, \<metric name\>:jobid                           |           |         |                   |
-| metrics=\<metric name\>:appname, \<metric name\>:username                        |           |         |                   |
-| metrics=\<metric name\>:jobid, \<metric name\>:username                          |           |         |                   |
-| metrics=\<metric name\>:appname, \<metric name\>:jobid, \<metric name\>:username |           |         |                   |
+| Options for \<metric type\>                                                      | Assertion | Results | Description  |
+|----------------------------------------------------------------------------------|-----------|---------|--------------|
+| metrics=\<metric name\>:appname                                                  |           |         |              |
+| metrics=\<metric name\>:jobid                                                    |           |         |              |
+| metrics=\<metric name\>:username                                                 |           |         |              |
+| metrics=\<metric name\>:appname, \<metric name\>:jobid                           |           |         |              |
+| metrics=\<metric name\>:appname, \<metric name\>:username                        |           |         |              |
+| metrics=\<metric name\>:jobid, \<metric name\>:username                          |           |         |              |
+| metrics=\<metric name\>:appname, \<metric name\>:jobid, \<metric name\>:username |           |         |              |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ## [aries_mmr](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/aries_mmr/Plugin_aries_mmr.man) 
-| Options                | Assertion | Results | Description Error |
-|------------------------|-----------|---------|-------------------|
-| aries_rtr_id=\<rtrid\> |           |         |                   |
-| Default (not set)      |           |         |                   | 
+| Options                | Assertion | Results | Description  |
+|------------------------|-----------|---------|--------------|
+| aries_rtr_id=\<rtrid\> |           |         |              |
+| Default (not set)      |           |         |              |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
@@ -58,19 +60,20 @@ This page contains the **option combinations for the sampler, store and authenti
 
 ## [cray_power_sampler](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/cray_power_sampler.c)
 
-| Options                                                      | hfinterval=200000; hfcount=500 | hfinterval=150000; hfcount=900 | Assertion | Description Error |
-|--------------------------------------------------------------|--------------------------------|--------------------------------|-----------|-------------------|
-| hfinterval=\<hfinterval\>(microsec)                          |                                |                                |           |                   |
-| hfcount=\<hfcount\>                                          |                                |                                |           |                   |
-| with_jobid=(0\|1)                                            | n/a                            | n/a                            |           |                   |
-| hfinterval=\<hfinterval\>; hfcount=\<hfcount\>               |                                |                                |           |                   |
-| hfinterval=\<hfinterval\>; with_jobid=0                      |                                |                                |           |                   |
-| hfinterval=\<hfinterval\>; with_jobid=1                      |                                |                                |           |                   |
-| hfcount=\<hfcount\>; with_jobid=0                            |                                |                                |           |                   |
-| hfcount=\<hfcount\>; with_jobid=1                            |                                |                                |           |                   |
-| hfinterval=\<hfinterval\>; hfcount=\<hfcount\>; with_jobid=0 |                                |                                |           |                   |
-| hfinterval=\<hfinterval\>; hfcount=\<hfcount\>; with_jobid=1 |                                |                                |           |                   |
-| Default (nothing set)                                        | n/a                            | n/a                            |           |                   |
+| Options                                                      | hfinterval=200000; hfcount=500 | hfinterval=150000; hfcount=900 | Assertion | Description |
+|--------------------------------------------------------------|--------------------------------|--------------------------------|-----------|-------------|
+| hfinterval=\<hfinterval\>(microsec)                          |                                |                                |           |             |
+| hfcount=\<hfcount\>                                          |                                |                                |           |             |
+| with_jobid=(0\|1)                                            | n/a                            | n/a                            |           |             |
+| hfinterval=\<hfinterval\>; hfcount=\<hfcount\>               |                                |                                |           |             |
+| hfinterval=\<hfinterval\>; with_jobid=0                      |                                |                                |           |             |
+| hfinterval=\<hfinterval\>; with_jobid=1                      |                                |                                |           |             |
+| hfcount=\<hfcount\>; with_jobid=0                            |                                |                                |           |             |
+| hfcount=\<hfcount\>; with_jobid=1                            |                                |                                |           |             |
+| hfinterval=\<hfinterval\>; hfcount=\<hfcount\>; with_jobid=0 |                                |                                |           |             |
+| hfinterval=\<hfinterval\>; hfcount=\<hfcount\>; with_jobid=1 |                                |                                |           |             |
+| Default (nothing set)                                        | n/a                            | n/a                            |           |             |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
@@ -155,37 +158,39 @@ This page contains the **option combinations for the sampler, store and authenti
     * **Incomplete:** 
 
 ## [edac](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/llnl/Plugin_edac.man)
-| Options               | max_mc=2 | max_csrow=4 | Assertion | Description Error |
-|-----------------------|----------|-------------|-----------|-------------------|
-| max_csrow=<max_csrow> |          |             |           |                   |
-| max_mc=<max_mc>       |          |             |           |                   |
+| Options               | max_mc=2 | max_csrow=4 | Assertion | Description |
+|-----------------------|----------|-------------|-----------|-------------|
+| max_csrow=<max_csrow> |          |             |           |             |
+| max_mc=<max_mc>       |          |             |           |             |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ## [filesingle](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/filesingle/Plugin_filesingle.man)
-| Options \[timing\]                  | Assertion | Results | Description Error |
-|-------------------------------------|-----------|---------|-------------------|
-| conf=<metric_definitions> timing=0  |           |         |                   |
-| conf=<metric_definitions> timing=2  |           |         |                   |
-| conf=<metric_definitions> timing=5  |           |         |                   |
-| conf=<metric_definitions> timing=10 |           |         |                   |
-| Default ([timing] not set)          |           |         |                   |
+| Options \[timing\]                  | Assertion | Results | Description  |
+|-------------------------------------|-----------|---------|--------------|
+| conf=<metric_definitions> timing=0  |           |         |              |
+| conf=<metric_definitions> timing=2  |           |         |              |
+| conf=<metric_definitions> timing=5  |           |         |              |
+| conf=<metric_definitions> timing=10 |           |         |              |
+| Default ([timing] not set)          |           |         |              |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ## [generic_sampler](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/generic_sampler.c)
-| Options                                 | Assertion | Results | Description Error |
-|-----------------------------------------|-----------|---------|-------------------|
-| path=\<path\>                           |           |         |                   |
-| mx=M1:T1                                |           |         |                   |
-| mx=M1:T1, M2:T2                         |           |         |                   |
-| path; mx=M1:T1                          |           |         |                   |
-| path; mx=M2:T2                          |           |         |                   |
-| Default (no options set in config file) |           |         |                   |
+| Options                                 | Assertion | Results | Description  |
+|-----------------------------------------|-----------|---------|--------------|
+| path=\<path\>                           |           |         |              |
+| mx=M1:T1                                |           |         |              |
+| mx=M1:T1, M2:T2                         |           |         |              |
+| path; mx=M1:T1                          |           |         |              |
+| path; mx=M2:T2                          |           |         |              |
+| Default (no options set in config file) |           |         |              |
 
 * _Where each option ending in \";" is set in the configuration file._
 * **Total Assertions:**
@@ -378,16 +383,16 @@ _* Each option ending in \";" is set in the configuration file._
     * **Incomplete:** 
 
 ## [papi_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_papi_sampler.man)
-| Options                              | Assertion | Results | Description Error |
-|--------------------------------------|-----------|---------|-------------------|
-| stream=STREAM                        |           |         |                   |
-| stream(default) ; job_expiry=30sec   |           |         |                   |
-| stream(default); job_expiry=90sec    |           |         |                   |
-| stream(default); job_expiry=120sec   |           |         |                   |
-| stream=STREAM; job_expiry=30sec      |           |         |                   |
-| stream=STREAM; job_expiry=90sec      |           |         |                   |
-| stream=STREAM; job_expiry=120sec     |           |         |                   |
-| stream(default); job_expiry(default) |           |         |                   |
+| Options                              | Assertion | Results | Description  |
+|--------------------------------------|-----------|---------|--------------|
+| stream=STREAM                        |           |         |              |
+| stream(default) ; job_expiry=30sec   |           |         |              |
+| stream(default); job_expiry=90sec    |           |         |              |
+| stream(default); job_expiry=120sec   |           |         |              |
+| stream=STREAM; job_expiry=30sec      |           |         |              |
+| stream=STREAM; job_expiry=90sec      |           |         |              |
+| stream=STREAM; job_expiry=120sec     |           |         |              |
+| stream(default); job_expiry(default) |           |         |              |
 
 * _Where each option ending in \";" is set in the configuration file._
 * **Total Assertions:**
@@ -973,10 +978,10 @@ Use the following table as a guide to create the correct test cases and identify
 * Usage: 
 Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 ## [munge](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_munge.man)
-| Options                          | Assertion | Results | Description Error |
-|----------------------------------|-----------|---------|-------------------|
-| -A socket=\<PATH\>               |           |         |                   |
-| Default PATH (-A socket not set) |           |         |                   |
+| Options                          | Assertion | Results | Description  |
+|----------------------------------|-----------|---------|--------------|
+| -A socket=\<PATH\>               |           |         |              |
+| Default PATH (-A socket not set) |           |         |              |
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
@@ -1009,13 +1014,12 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Incomplete:** 
 
 ## [ovis](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_ovis.man)
-| Options                                               | secretword=ovisauthone | secretword=ldmstest | secretword=ldms (this should be Xfail) | Assertion(s) | Description Error |
-|-------------------------------------------------------|------------------------|---------------------|----------------------------------------|--------------|-------------------|
-| -A conf=\<PATH\>                                      |                        |                     |                                        |              |                   |
-| export LDMS_AUTH_FILE=\<PATH\>                        |                        |                     |                                        |              |                   |
-| $HOME/.ldmsauth.conf (e.g. /etc/password/..)          |                        |                     |                                        |              |                   |
-| $SYSCONFIGDIR/ldmsauth.conf (e.g. /etc/ldmsauth.conf) |                        |                     |                                        |              |                   |
-
+| Options                                               | secretword=ovisauthone | secretword=ldmstest | secretword=ldms (this should be Xfail) | Assertion(s) | Description  |
+|-------------------------------------------------------|------------------------|---------------------|----------------------------------------|--------------|--------------|
+| -A conf=\<PATH\>                                      |                        |                     |                                        |              |              |
+| export LDMS_AUTH_FILE=\<PATH\>                        |                        |                     |                                        |              |              |
+| $HOME/.ldmsauth.conf (e.g. /etc/password/..)          |                        |                     |                                        |              |              |
+| $SYSCONFIGDIR/ldmsauth.conf (e.g. /etc/ldmsauth.conf) |                        |                     |                                        |              |              |
 
 # Additional LDMSD Configurations
 
