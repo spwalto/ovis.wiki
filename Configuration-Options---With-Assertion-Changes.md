@@ -975,7 +975,6 @@ Use the following table as a guide to create the correct test cases and identify
 
 ## [store_rabbitkw](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitkw.man)
 
-* _Where each option ending with \";" is set in the configuration file._
 | Options                                                                                                               | Assertion | Results | Description |
 |-----------------------------------------------------------------------------------------------------------------------|-----------|---------|-------------|
 | port=\<port number>                                                                                                   |           |         |             |
@@ -1038,6 +1037,7 @@ Use the following table as a guide to create the correct test cases and identify
 | exchange=\<exch>; vhost=\<vhost>; user=\<user>; pwfile=\<auth>; extraprops=\<y/n>; retry=\<sec>                       |           |         |             |
 | port=\<port number>; exchange=\<exch>; vhost=\<vhost>;  user=\<user>; pwfile=\<auth>; extraprops=\<y/n>; retry=\<sec> |           |         |             |
 | Default (nothing set)                                                                                                 |           |         |             |
+* _Where each option ending with \";" is set in the configuration file._
 
 | Extra rabbitkw Options              | Assertion | Results | Description |
 |-------------------------------------|-----------|---------|-------------|
