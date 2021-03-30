@@ -973,6 +973,111 @@ Use the following table as a guide to create the correct test cases and identify
     * **Failed:**
     * **Incomplete:** 
 
+## [store_rabbitkw](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitkw.man)
+| Options                             | Assertion | Results | Description |
+|-------------------------------------|-----------|---------|-------------|
+| extraprops=y                        |           |         |             |
+| logmsg=y                            |           |         |             |
+| useserver=y                         |           |         |             |
+| extraprops=y; logmsg=y              |           |         |             |
+| extraprops=y; useserver=y           |           |         |             |
+| logmsg=y; useserver=y               |           |         |             |
+| extraprops=y; logmsg=y; useserver=y |           |         |             |
+| extraprops=n                        |           |         |             |
+| logmsg=n                            |           |         |             |
+| useserver=n                         |           |         |             |
+| extraprops=n; logmsg=n              |           |         |             |
+| extraprops=n; useserver=n           |           |         |             |
+| logmsg=n; useserver=n               |           |         |             |
+| extraprops=n; logmsg=n; useserver=n |           |         |             |
+| Default (no options enabled)        |           |         |             |
+# TODO CHECK OPTIONS AGAIN
+
+| userserver=\<y/n> Options | Assertion | Results | Description |
+|---------------------------|-----------|---------|-------------|
+| heartbeat=\<sec>          |           |         |             |
+| timeout = \<msec>         |           |         |             |
+| retry=\<sec>              |           |         |             |
+| heartbeat; timeout        |           |         |             |
+| heartbeat; retry          |           |         |             |
+| timeout; retry            |           |         |             |
+| heartbeat; timeout; retry |           |         |             |
+* **Total Assertions for store_rabbitkw:**
+    * **Passed:**
+    * **Failed:**
+    * **Incomplete:** 
+
+## [store_rabbitv3](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitv3.man)
+| Options                                                                                                 | Assertion | Results | Description |
+|---------------------------------------------------------------------------------------------------------|-----------|---------|-------------|
+| port=\<port number>                                                                                     |           |         |             |
+| exchange=\<exch>                                                                                        |           |         |             |
+| vhost=\<vhost>                                                                                          |           |         |             |
+| user=\<user>                                                                                            |           |         |             |
+| pwfile=\<auth>                                                                                          |           |         |             |
+| extraprops=\<y/n>                                                                                       |           |         |             |
+| port=\<port number>; exchange=\<exch>                                                                   |           |         |             |
+| port=\<port number>; vhost=\<vhost>                                                                     |           |         |             |
+| port=\<port number>; user=\<user>                                                                       |           |         |             |
+| port=\<port number>; pwfile=\<auth>                                                                     |           |         |             |
+| port=\<port number>; extraprops=\<y/n>                                                                  |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>                                                                        |           |         |             |
+| exchange=\<exch>; user=\<user>                                                                          |           |         |             |
+| exchange=\<exch>; pwfile=\<auth>                                                                        |           |         |             |
+| exchange=\<exch>; extraprops=\<y/n>                                                                     |           |         |             |
+| vhost=\<vhost>; user=\<user>                                                                            |           |         |             |
+| vhost=\<vhost>; pwfile=\<auth>                                                                          |           |         |             |
+| vhost=\<vhost>; extraprops=\<y/n>                                                                       |           |         |             |
+| user=\<user>; pwfile=\<auth>                                                                            |           |         |             |
+| user=\<user>; extraprops=\<y/n>                                                                         |           |         |             |
+| pwfile=\<auth>; extraprops=\<y/n>                                                                       |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>                                                   |           |         |             |
+| port=\<port number>; exchange=\<exch>; user=\<user>                                                     |           |         |             |
+| port=\<port number>; exchange=\<exch>; pwfile=\<auth>                                                   |           |         |             |
+| port=\<port number>; exchange=\<exch>; extraprops=\<y/n>                                                |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>                                                          |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; pwfile=\<auth>                                                        |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; extraprops=\<y/n>                                                     |           |         |             |
+| vhost=\<vhost>; user=\<user>; pwfile=\<auth>                                                            |           |         |             |
+| vhost=\<vhost>; user=\<user>; extraprops=\<y/n>                                                         |           |         |             |
+| user=\<user>; pwfile=\<auth>; extraprops=\<y/n>                                                         |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; user=\<user>                                     |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; pwfile=\<auth>                                   |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; extraprops=\<y/n>                                |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>; pwfile=\<auth>                                          |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>; extraprops=\<y/n>                                       |           |         |             |
+| vhost=\<vhost>; user=\<user>; pwfile=\<auth>; extraprops=\<y/n>                                         |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>;  user=\<user>; pwfile=\<auth>                    |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; user=\<user>; extraprops=\<y/n>                  |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>; pwfile=\<auth>; extraprops=\<y/n>                       |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>;  user=\<user>; pwfile=\<auth>; extraprops=\<y/n> |           |         |             |
+| Default (nothing set)                                                                                   |           |         |             |
+* _Where each option ending with \";" is set in the configuration file._
+
+| userserver=\<y/n> Options | Assertion | Results | Description |
+|---------------------------|-----------|---------|-------------|
+| heartbeat=\<sec>          |           |         |             |
+| timeout = \<msec>         |           |         |             |
+| retry=\<sec>              |           |         |             |
+| heartbeat; timeout        |           |         |             |
+| heartbeat; retry          |           |         |             |
+| timeout; retry            |           |         |             |
+| heartbeat; timeout; retry |           |         |             |
+* **Total Assertions for store_rabbitkw:**
+    * **Passed:**
+    * **Failed:**
+    * **Incomplete:** 
+
+## [store_app](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_app.man)
+#TODO
+
+## [store_slurm](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_man.man)
+| Options     | Assertion | Results | Description |
+|-------------|-----------|---------|-------------|
+| verbosity=0 |           |         |             |
+| verbosity=1 |           |         |             |
+| verbosity=2 |           |         |             |
+
 # Authentications
 * **Tested By**: ldms-test, make installcheck
 * Usage: 
