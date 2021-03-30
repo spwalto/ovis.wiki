@@ -1311,6 +1311,9 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Incomplete:** 
 </details>
 
+## ctl & controller Options
+* Below are a list of the ldms ctl & controller plugin options that have their own set of options and combinations to be tested. 
+
 ### config
 | config Options                                | ldmsctl   |         |             | ldmsd_controller |         |             |
 |-----------------------------------------------|-----------|---------|-------------|------------------|---------|-------------|
