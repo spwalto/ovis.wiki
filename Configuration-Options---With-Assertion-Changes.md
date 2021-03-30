@@ -4,7 +4,7 @@ This page contains the **option combinations for the sampler, store and authenti
 - Each option and combination are the test cases in which we wish to test within a testing infrastructure (i.e. Jenkins, Github, ldms-test, etc.) 
 - For every table without a specified **"Results"** column, please input a **F, P, XF or I** for each test case/assertion result, respectively.
 - All bolded text in the tables should be tested as **expected failures** (e.g. **Xfail**)
-- All highlighed plugins (in blue) are links to the manpage or source code related to that plugin.
+- All highlighted plugins (in blue) are links to the manpage or source code related to that plugin.
 
 # Samplers 
 * **Tested By**: make installcheck, SNL jenkins
@@ -74,11 +74,11 @@ This page contains the **option combinations for the sampler, store and authenti
 | hfinterval=\<hfinterval\>; hfcount=\<hfcount\>; with_jobid=1 |                                |                                |           |             |
 | Default (nothing set)                                        | n/a                            | n/a                            |           |             |
 
+* _Where each option ending in \";" is set in the configuration file._
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
-* _Where each option ending in \";" is set in the configuration file._
 
 ## [cray_system_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_cray_system_sampler_variants.man)
 ### cray_gemini_r_sampler
