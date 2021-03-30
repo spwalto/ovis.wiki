@@ -974,7 +974,72 @@ Use the following table as a guide to create the correct test cases and identify
     * **Incomplete:** 
 
 ## [store_rabbitkw](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitkw.man)
-| Options                             | Assertion | Results | Description |
+
+* _Where each option ending with \";" is set in the configuration file._
+| Options                                                                                                               | Assertion | Results | Description |
+|-----------------------------------------------------------------------------------------------------------------------|-----------|---------|-------------|
+| port=\<port number>                                                                                                   |           |         |             |
+| exchange=\<exch>                                                                                                      |           |         |             |
+| vhost=\<vhost>                                                                                                        |           |         |             |
+| user=\<user>                                                                                                          |           |         |             |
+| pwfile=\<auth>                                                                                                        |           |         |             |
+| extraprops=\<y/n>                                                                                                     |           |         |             |
+| retry=\<sec>                                                                                                          |           |         |             |
+| port=\<port number>; exchange=\<exch>                                                                                 |           |         |             |
+| port=\<port number>; vhost=\<vhost>                                                                                   |           |         |             |
+| port=\<port number>; user=\<user>                                                                                     |           |         |             |
+| port=\<port number>; pwfile=\<auth>                                                                                   |           |         |             |
+| port=\<port number>; extraprops=\<y/n>                                                                                |           |         |             |
+| port=\<port number>; retry=\<sec>                                                                                     |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>                                                                                      |           |         |             |
+| exchange=\<exch>; user=\<user>                                                                                        |           |         |             |
+| exchange=\<exch>; pwfile=\<auth>                                                                                      |           |         |             |
+| exchange=\<exch>; extraprops=\<y/n>                                                                                   |           |         |             |
+| exchange=\<exch>; retry=\<sec>                                                                                        |           |         |             |
+| vhost=\<vhost>; user=\<user>                                                                                          |           |         |             |
+| vhost=\<vhost>; pwfile=\<auth>                                                                                        |           |         |             |
+| vhost=\<vhost>; extraprops=\<y/n>                                                                                     |           |         |             |
+| vhost=\<vhost>; retry=\<sec>                                                                                          |           |         |             |
+| user=\<user>; pwfile=\<auth>                                                                                          |           |         |             |
+| user=\<user>; extraprops=\<y/n>                                                                                       |           |         |             |
+| user=\<user>; retry=\<sec>                                                                                            |           |         |             |
+| pwfile=\<auth>; extraprops=\<y/n>                                                                                     |           |         |             |
+| pwfile=\<auth>; retry=\<sec>                                                                                          |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>                                                                 |           |         |             |
+| port=\<port number>; exchange=\<exch>; user=\<user>                                                                   |           |         |             |
+| port=\<port number>; exchange=\<exch>; pwfile=\<auth>                                                                 |           |         |             |
+| port=\<port number>; exchange=\<exch>; retry=\<sec>                                                                   |           |         |             |
+| port=\<port number>; exchange=\<exch>; extraprops=\<y/n>                                                              |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>                                                                        |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; pwfile=\<auth>                                                                      |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; extraprops=\<y/n>                                                                   |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; retry=\<sec>                                                                        |           |         |             |
+| vhost=\<vhost>; user=\<user>; pwfile=\<auth>                                                                          |           |         |             |
+| vhost=\<vhost>; user=\<user>; extraprops=\<y/n>                                                                       |           |         |             |
+| vhost=\<vhost>; user=\<user>; retry=\<sec>                                                                            |           |         |             |
+| user=\<user>; pwfile=\<auth>; extraprops=\<y/n>                                                                       |           |         |             |
+| user=\<user>; pwfile=\<auth>; retry=\<sec>                                                                            |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; user=\<user>                                                   |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; pwfile=\<auth>                                                 |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; extraprops=\<y/n>                                              |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; retry=\<sec>                                                   |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>; pwfile=\<auth>                                                        |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>; extraprops=\<y/n>                                                     |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>; retry=\<sec>                                                          |           |         |             |
+| vhost=\<vhost>; user=\<user>; pwfile=\<auth>; extraprops=\<y/n>                                                       |           |         |             |
+| vhost=\<vhost>; user=\<user>; pwfile=\<auth>; retry=\<sec>                                                            |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>;  user=\<user>; pwfile=\<auth>                                  |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; user=\<user>; extraprops=\<y/n>                                |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>; user=\<user>; retry=\<sec>                                     |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>; pwfile=\<auth>; extraprops=\<y/n>                                     |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>; pwfile=\<auth>; retry=\<sec>                                          |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>;  user=\<user>; pwfile=\<auth>; extraprops=\<y/n>               |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>;  user=\<user>; pwfile=\<auth>; retry=\<sec>                    |           |         |             |
+| exchange=\<exch>; vhost=\<vhost>; user=\<user>; pwfile=\<auth>; extraprops=\<y/n>; retry=\<sec>                       |           |         |             |
+| port=\<port number>; exchange=\<exch>; vhost=\<vhost>;  user=\<user>; pwfile=\<auth>; extraprops=\<y/n>; retry=\<sec> |           |         |             |
+| Default (nothing set)                                                                                                 |           |         |             |
+
+| Extra rabbitkw Options              | Assertion | Results | Description |
 |-------------------------------------|-----------|---------|-------------|
 | extraprops=y                        |           |         |             |
 | logmsg=y                            |           |         |             |
@@ -991,7 +1056,7 @@ Use the following table as a guide to create the correct test cases and identify
 | logmsg=n; useserver=n               |           |         |             |
 | extraprops=n; logmsg=n; useserver=n |           |         |             |
 | Default (no options enabled)        |           |         |             |
-# TODO CHECK OPTIONS AGAIN
+
 
 | userserver=\<y/n> Options | Assertion | Results | Description |
 |---------------------------|-----------|---------|-------------|
@@ -1002,6 +1067,7 @@ Use the following table as a guide to create the correct test cases and identify
 | heartbeat; retry          |           |         |             |
 | timeout; retry            |           |         |             |
 | heartbeat; timeout; retry |           |         |             |
+
 * **Total Assertions for store_rabbitkw:**
     * **Passed:**
     * **Failed:**
@@ -1054,29 +1120,39 @@ Use the following table as a guide to create the correct test cases and identify
 | Default (nothing set)                                                                                   |           |         |             |
 * _Where each option ending with \";" is set in the configuration file._
 
-| userserver=\<y/n> Options | Assertion | Results | Description |
-|---------------------------|-----------|---------|-------------|
-| heartbeat=\<sec>          |           |         |             |
-| timeout = \<msec>         |           |         |             |
-| retry=\<sec>              |           |         |             |
-| heartbeat; timeout        |           |         |             |
-| heartbeat; retry          |           |         |             |
-| timeout; retry            |           |         |             |
-| heartbeat; timeout; retry |           |         |             |
-* **Total Assertions for store_rabbitkw:**
+* **Total Assertions for store_rabbitv3:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ## [store_app](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_app.man)
-#TODO
+| Options                | Assertion | Results | Description |
+|------------------------|-----------|---------|-------------|
+| perm=0600              |           |         |             |
+| Default - perm not set |           |         |             |
+
 
 ## [store_slurm](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_man.man)
-| Options     | Assertion | Results | Description |
-|-------------|-----------|---------|-------------|
-| verbosity=0 |           |         |             |
-| verbosity=1 |           |         |             |
-| verbosity=2 |           |         |             |
+| Options                     | Assertion | Results | Description |
+|-----------------------------|-----------|---------|-------------|
+| verbosity=0                 |           |         |             |
+| verbosity=1                 |           |         |             |
+| verbosity=2                 |           |         |             |
+| Default (verbosity not set) |           |         |             |
+
+## [store_papi](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_papi.man)
+| Options                | Assertion | Results | Description |
+|------------------------|-----------|---------|-------------|
+|  path= STORE_ROOT_PATH |           |         |             |
+
+## [kokkos_store](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/kokkos/kokkos_store.c)
+* TODO
+## [hello_stream_store](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/hello_stream/Plugin_hello_stream_store.man)
+| Options                  | Assertion | Results | Description |
+|--------------------------|-----------|---------|-------------|
+| buffer=0                 |           |         |             |
+| buffer=1                 |           |         |             |
+| Default (buffer not set) |           |         |             |
 
 # Authentications
 * **Tested By**: ldms-test, make installcheck
