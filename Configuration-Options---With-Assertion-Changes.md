@@ -1271,256 +1271,6 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Incomplete:** 
 </details>
 
-### config
-| config Options                                |Assertion  | Pass/Fail/Incomplete | Description |
-|-----------------------------------------------|-----------|----------------------|-------------|
-| component_id _"component_id"_                 |           |                      |             |
-| schema _"schema"_                             |           |                      |             |
-| job_set _"job_set"_                           |           |                      |             |
-| uid _"uid"_                                   |           |                      |             |
-| gid _"gid"_                                   |           |                      |             |
-| perm _"perm"_                                 |           |                      |             |
-| component_id; schema                          |           |                      |             |
-| component_id; job_set                         |           |                      |             |
-| component_id; uid                             |           |                      |             |
-| component_id; gid                             |           |                      |             |
-| component_id; perm                            |           |                      |             |
-| schema; job_set                               |           |                      |             |
-| schema; uid                                   |           |                      |             |
-| schema; gid                                   |           |                      |             |
-| schema; perm                                  |           |                      |             |
-| job_set; uid                                  |           |                      |             |
-| job_set; gid                                  |           |                      |             |
-| job_set; perm                                 |           |                      |             |
-| uid; gid                                      |           |                      |             |
-| uid; perm                                     |           |                      |             |
-| gid; perm                                     |           |                      |             |
-| component_id; schema; job_set                 |           |                      |             |
-| component_id; schema; uid                     |           |                      |             |
-| component_id; job_set; gid                    |           |                      |             |
-| component_id; job_set; perm                   |           |                      |             |
-| schema; job_set; uid                          |           |                      |             |
-| schema; job_set; gid                          |           |                      |             |
-| schema; job_set; perm                         |           |                      |             |
-| job_set; uid; gid                             |           |                      |             |
-| job_set; uid; perm                            |           |                      |             |
-| uid; gid; perm                                |           |                      |             |
-| component_id; schema; job_set; uid            |           |                      |             |
-| component_id; schema; job_set; gid            |           |                      |             |
-| component_id; schema; job_set; perm           |           |                      |             |
-| schema; job_set; uid; gid                     |           |                      |             |
-| schema; job_set; uid; perm                    |           |                      |             |
-| job_set; uid; gid; perm                       |           |                      |             |
-| component_id; schema; job_set; uid; gid       |           |                      |             |
-| component_id; schema; job_set; uid; perm      |           |                      |             |
-| schema; job_set; uid; gid; perm               |           |                      |             |
-| component_id; schema; job_set; uid; gid; perm |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### start 
-| start Options                                | Assertion  | Pass/Fail/Incomplete | Description |
-|----------------------------------------------|------------|----------------------|-------------|
-| offset _" offset"_ (set to <1/2 of interval) |            |                      |             |
-| offset _" offset"_ (set to 0)                |            |                      |             |
-| Default (no offset)                          |            |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### auth_add
-| auth_add Options | Assertion  | Pass/Fail/Incomplete | Description |
-|------------------|------------|----------------------|-------------|
-| plugin = none    |            |                      |             |
-| plugin = ovis    |            |                      |             |
-| plugin = munge   |            |                      |             |
-| plugin = munge   |            |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### listen
-| listen Options                  | Assertion | Pass/Fail/Incomplete | Description |
-|---------------------------------|-----------|----------------------|-------------|
-| host = _HOST_                   |           |                      |             |
-| auth = _AUTH_REF                |           |                      |             |
-| host = _HOST_; auth = _AUTH_REF |           |                      |             |
-| Default (no options)            |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### prdcr_add
-| prdcr_add Options                      | Assertion  | Pass/Fail/Incomplete | Description |
-|----------------------------------------|------------|----------------------|-------------|
-| perm _"permission"_                    |            |                      |             |
-| auth _"AUTH_REF"_                      |            |                      |             |
-| perm _"permission"_; auth _"AUTH_REF"_ |            |                      |             |
-| Default (no options)                   |            |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### prdcr_start
-| prdcr_start Options          | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------------|-----------|----------------------|-------------|
-| interval _"interval"_ (slow) |           |                      |             |
-| interval _"interval"_ (med)  |           |                      |             |
-| interval _"interval"_ (fast) |           |                      |             |
-| Default (interval not set)   |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### prdcr_start_regex
-| prdcr_start_regex Options    | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------------|-----------|----------------------|-------------|
-| interval _"interval"_ (slow) |           |                      |             |
-| interval _"interval"_ (med)  |           |                      |             |
-| interval _"interval"_ (fast) |           |                      |             |
-| Default (interval not set)   |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### prdcr_status
-| prdcr_status Options   | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------|-----------|----------------------|-------------|
-| name _"name"_          |           |                      |             |
-| Default (name not set) |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### updtr_add
-| updtr_add Options                                                                  | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------------------------------------------------------------------|-----------|----------------------|-------------|
-| offset _"offset"_                                                                  |           |                      |             |
-| push _"onchange"_                                                                  |           |                      |             |
-| push _"true"_                                                                      |           |                      |             |
-| auto_interval _"true"_                                                             |           |                      |             |
-| auto_interval _"false"_                                                            |           |                      |             |
-| perm _"permission"_                                                                |           |                      |             |
-| offset _"offset"_; push _"onchange"_                                               |           |                      |             |
-| offset _"offset"_; push _"true"_                                                   |           |                      |             |
-| offset _"offset"_; auto_interval _"true"_                                          |           |                      |             |
-| offset _"offset"_; auto_interval _"false"_                                         |           |                      |             |
-| offset _"offset"_; perm _"permission"_                                             |           |                      |             |
-| push _"onchange"_; auto_interval _"true"_                                          |           |                      |             |
-| push _"onchange"_; auto_interval _"false"_                                         |           |                      |             |
-| push _"onchange"_; perm _"permission"_                                             |           |                      |             |
-| push _"true"_; auto_interval _"true"_                                              |           |                      |             |
-| push _"true"_; auto_interval _"false"_                                             |           |                      |             |
-| push _"true"_;  perm _"permission"_                                                |           |                      |             |
-| auto_interval _"true"_; perm _"permission"_                                        |           |                      |             |
-| auto_interval _"false"_; perm _"permission"_                                       |           |                      |             |
-| offset _"offset"_; push _"onchange"_; auto_interval _"true"_                       |           |                      |             |
-| offset _"offset"_; push _"onchange"_; auto_interval _"false"_                      |           |                      |             |
-| offset _"offset"_; push _"onchange"_; perm _"permission"_                          |           |                      |             |
-| offset _"offset"_; push _"true"_; auto_interval _"true"_                           |           |                      |             |
-| offset _"offset"_; push _"true"_; auto_interval _"false"_                          |           |                      |             |
-| offset _"offset"_; push _"true"_; perm _"permission"_                              |           |                      |             |
-| offset _"offset"_; auto_interval _"true"_; perm _"permission"_                     |           |                      |             |
-| offset _"offset"_; auto_interval _"false"_; perm _"permission"_                    |           |                      |             |
-| push _"onchange"_; auto_interval _"true"_ ; perm _"permission"_                    |           |                      |             |
-| push _"onchange"_; auto_interval _"false"_ ; perm _"permission"_                   |           |                      |             |
-| push _"true"_; auto_interval _"true"_ ; perm _"permission"_                        |           |                      |             |
-| push _"true"_; auto_interval _"false"_ ; perm _"permission"_                       |           |                      |             |
-| offset _"offset"_; push _"onchange"_; auto_interval _"true"_; perm _"permission"_  |           |                      |             |
-| offset _"offset"_; push _"onchange"_; auto_interval _"false"_; perm _"permission"_ |           |                      |             |
-| offset _"offset"_; push _"true"_; auto_interval _"true"_; perm _"permission"_      |           |                      |             |
-| offset _"offset"_; push _"true"_; auto_interval _"false"_; perm _"permission"_     |           |                      |             |
-| Default (name not set)                                                             |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### updtr_match_add &_del
-| updtr_match_del Options  | Assertion | Pass/Fail/Incomplete | Description |
-|--------------------------|-----------|----------------------|-------------|
-| match=inst               |           |                      |             |
-| match=schema             |           |                      |             |
-| Default (match not set)  |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### updtr_match_del
-| updtr_match_del Options  | Assertion | Pass/Fail/Incomplete | Description |
-|--------------------------|-----------|----------------------|-------------|
-| match=inst               |           |                      |             |
-| match=schema             |           |                      |             |
-| Default (match not set)  |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### updtr_start
-| updtr_start Options                      | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------------------------|-----------|----------------------|-------------|
-| interval=_"interval"_                    |           |                      |             |
-| offset=_"offset"_                        |           |                      |             |
-| interval=_"interval"_; offset=_"offset"_ |           |                      |             |
-| Default (not set)                        |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### strgp_add
-| strgp_add Options    | Assertion | Pass/Fail/Incomplete | Description |
-|----------------------|-----------|----------------------|-------------|
-| perm =_"permission"_ |           |                      |             |
-| Default (not set)    |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### strgp_stop
-| strgp_stop Options     | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------|-----------|----------------------|-------------|
-| name _"name"_          |           |                      |             |
-| Default (name not set) |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### strgp_status
-| strgp_status Options   | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------|-----------|----------------------|-------------|
-| name _"name"_          |           |                      |             |
-| Default (name not set) |           |                      |             |
-* **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-### udata_regex
-| udata_regex Options | Assertion | Pass/Fail/Incomplete | Description |
-|---------------------|-----------|----------------------|-------------|
-| incr=_" incr"_      |           |                      |             |
-| Default (not set)   |           |                      |             |
-
-* **Total Assertions of ldmsctl:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
-
-
 ## [ldmsd_controller](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_controller.man)
 <details><summary>Controller Options</summary>
 
@@ -1562,254 +1312,279 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 </details>
 
 ### config
-| config Options                                |Assertion  | Pass/Fail/Incomplete | Description |
-|-----------------------------------------------|-----------|----------------------|-------------|
-| component_id _"component_id"_                 |           |                      |             |
-| schema _"schema"_                             |           |                      |             |
-| job_set _"job_set"_                           |           |                      |             |
-| uid _"uid"_                                   |           |                      |             |
-| gid _"gid"_                                   |           |                      |             |
-| perm _"perm"_                                 |           |                      |             |
-| component_id; schema                          |           |                      |             |
-| component_id; job_set                         |           |                      |             |
-| component_id; uid                             |           |                      |             |
-| component_id; gid                             |           |                      |             |
-| component_id; perm                            |           |                      |             |
-| schema; job_set                               |           |                      |             |
-| schema; uid                                   |           |                      |             |
-| schema; gid                                   |           |                      |             |
-| schema; perm                                  |           |                      |             |
-| job_set; uid                                  |           |                      |             |
-| job_set; gid                                  |           |                      |             |
-| job_set; perm                                 |           |                      |             |
-| uid; gid                                      |           |                      |             |
-| uid; perm                                     |           |                      |             |
-| gid; perm                                     |           |                      |             |
-| component_id; schema; job_set                 |           |                      |             |
-| component_id; schema; uid                     |           |                      |             |
-| component_id; job_set; gid                    |           |                      |             |
-| component_id; job_set; perm                   |           |                      |             |
-| schema; job_set; uid                          |           |                      |             |
-| schema; job_set; gid                          |           |                      |             |
-| schema; job_set; perm                         |           |                      |             |
-| job_set; uid; gid                             |           |                      |             |
-| job_set; uid; perm                            |           |                      |             |
-| uid; gid; perm                                |           |                      |             |
-| component_id; schema; job_set; uid            |           |                      |             |
-| component_id; schema; job_set; gid            |           |                      |             |
-| component_id; schema; job_set; perm           |           |                      |             |
-| schema; job_set; uid; gid                     |           |                      |             |
-| schema; job_set; uid; perm                    |           |                      |             |
-| job_set; uid; gid; perm                       |           |                      |             |
-| component_id; schema; job_set; uid; gid       |           |                      |             |
-| component_id; schema; job_set; uid; perm      |           |                      |             |
-| schema; job_set; uid; gid; perm               |           |                      |             |
-| component_id; schema; job_set; uid; gid; perm |           |                      |             |
+| config Options                                | ldmsctl   |         |             | ldmsd_controller |         |             |
+|-----------------------------------------------|-----------|---------|-------------|------------------|---------|-------------|
+|                                               | Assertion | Results | Description | Assertion        | Results | Description |
+| component_id _"component_id"_                 |           |         |             |                  |         |             |
+| schema _"schema"_                             |           |         |             |                  |         |             |
+| job_set _"job_set"_                           |           |         |             |                  |         |             |
+| uid _"uid"_                                   |           |         |             |                  |         |             |
+| gid _"gid"_                                   |           |         |             |                  |         |             |
+| perm _"perm"_                                 |           |         |             |                  |         |             |
+| component_id; schema                          |           |         |             |                  |         |             |
+| component_id; job_set                         |           |         |             |                  |         |             |
+| component_id; uid                             |           |         |             |                  |         |             |
+| component_id; gid                             |           |         |             |                  |         |             |
+| component_id; perm                            |           |         |             |                  |         |             |
+| schema; job_set                               |           |         |             |                  |         |             |
+| schema; uid                                   |           |         |             |                  |         |             |
+| schema; gid                                   |           |         |             |                  |         |             |
+| schema; perm                                  |           |         |             |                  |         |             |
+| job_set; uid                                  |           |         |             |                  |         |             |
+| job_set; gid                                  |           |         |             |                  |         |             |
+| job_set; perm                                 |           |         |             |                  |         |             |
+| uid; gid                                      |           |         |             |                  |         |             |
+| uid; perm                                     |           |         |             |                  |         |             |
+| gid; perm                                     |           |         |             |                  |         |             |
+| component_id; schema; job_set                 |           |         |             |                  |         |             |
+| component_id; schema; uid                     |           |         |             |                  |         |             |
+| component_id; job_set; gid                    |           |         |             |                  |         |             |
+| component_id; job_set; perm                   |           |         |             |                  |         |             |
+| schema; job_set; uid                          |           |         |             |                  |         |             |
+| schema; job_set; gid                          |           |         |             |                  |         |             |
+| schema; job_set; perm                         |           |         |             |                  |         |             |
+| job_set; uid; gid                             |           |         |             |                  |         |             |
+| job_set; uid; perm                            |           |         |             |                  |         |             |
+| uid; gid; perm                                |           |         |             |                  |         |             |
+| component_id; schema; job_set; uid            |           |         |             |                  |         |             |
+| component_id; schema; job_set; gid            |           |         |             |                  |         |             |
+| component_id; schema; job_set; perm           |           |         |             |                  |         |             |
+| schema; job_set; uid; gid                     |           |         |             |                  |         |             |
+| schema; job_set; uid; perm                    |           |         |             |                  |         |             |
+| job_set; uid; gid; perm                       |           |         |             |                  |         |             |
+| component_id; schema; job_set; uid; gid       |           |         |             |                  |         |             |
+| component_id; schema; job_set; uid; perm      |           |         |             |                  |         |             |
+| schema; job_set; uid; gid; perm               |           |         |             |                  |         |             |
+| component_id; schema; job_set; uid; gid; perm |           |         |             |                  |         |             |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ### start 
-| start Options                                | Assertion  | Pass/Fail/Incomplete | Description |
-|----------------------------------------------|------------|----------------------|-------------|
-| offset _" offset"_ (set to <1/2 of interval) |            |                      |             |
-| offset _" offset"_ (set to 0)                |            |                      |             |
-| Default (no offset)                          |            |                      |             |
+| start Options                                | ldmsctl   |         |             | ldmsd_controller |         |            |
+|----------------------------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                                              | Assertion | Results | Description | Assertion        | Results | Descripton |
+| offset _" offset"_ (set to <1/2 of interval) |           |         |             |                  |         |            |
+| offset _" offset"_ (set to 0)                |           |         |             |                  |         |            |
+| Default (no offset)                          |           |         |             |                  |         |            |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:**
- 
+    * **Incomplete:** 
+
 ### auth_add
-| auth_add Options | Assertion  | Pass/Fail/Incomplete | Description |
-|------------------|------------|----------------------|-------------|
-| plugin = none    |            |                      |             |
-| plugin = ovis    |            |                      |             |
-| plugin = munge   |            |                      |             |
-| plugin = munge   |            |                      |             |
+| auth_add Options | ldmsctl   |         |             | ldmsd_controller |         |            |
+|------------------|-----------|---------|-------------|------------------|---------|------------|
+|                  | Assertion | Results | Description | Assertion        | Results | Descripton |
+| plugin = none    |           |         |             |                  |         |            |
+| plugin = ovis    |           |         |             |                  |         |            |
+| plugin = munge   |           |         |             |                  |         |            |
+| plugin = ugni    |           |         |             |                  |         |            |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:**
- 
+    * **Incomplete:** 
+
 ### listen
-| listen Options                  | Assertion | Pass/Fail/Incomplete | Description |
-|---------------------------------|-----------|----------------------|-------------|
-| host = _HOST_                   |           |                      |             |
-| auth = _AUTH_REF                |           |                      |             |
-| host = _HOST_; auth = _AUTH_REF |           |                      |             |
-| Default (no options)            |           |                      |             |
+| listen Options                  | ldmsctl   |         |             | ldmsd_controller |         |            |
+|---------------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                                 | Assertion | Results | Description | Assertion        | Results | Descripton |
+| host = _HOST_                   |           |         |             |                  |         |            |
+| auth = _AUTH_REF                |           |         |             |                  |         |            |
+| host = _HOST_; auth = _AUTH_REF |           |         |             |                  |         |            |
+| Default (no options)            |           |         |             |                  |         |            |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ### prdcr_add
-| prdcr_add Options                      | Assertion  | Pass/Fail/Incomplete | Description |
-|----------------------------------------|------------|----------------------|-------------|
-| perm _"permission"_                    |            |                      |             |
-| auth _"AUTH_REF"_                      |            |                      |             |
-| perm _"permission"_; auth _"AUTH_REF"_ |            |                      |             |
-| Default (no options)                   |            |                      |             |
+| prdcr_add Options                      | ldmsctl   |         |             | ldmsd_controller |         |            |
+|----------------------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                                        | Assertion | Results | Description | Assertion        | Results | Descripton |
+| perm _"permission"_                    |           |         |             |                  |         |            |
+| auth _"AUTH_REF"_                      |           |         |             |                  |         |            |
+| perm _"permission"_; auth _"AUTH_REF"_ |           |         |             |                  |         |            |
+| Default (no options)                   |           |         |             |                  |         |            |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:**
- 
+    * **Incomplete:** 
+
 ### prdcr_start
-| prdcr_start Options          | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------------|-----------|----------------------|-------------|
-| interval _"interval"_ (slow) |           |                      |             |
-| interval _"interval"_ (med)  |           |                      |             |
-| interval _"interval"_ (fast) |           |                      |             |
-| Default (interval not set)   |           |                      |             |
+| prdcr_start Options          | ldmsctl   |         |             | ldmsd_controller |         |            |
+|------------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                              | Assertion | Results | Description | Assertion        | Results | Descripton |
+| interval _"interval"_ (slow) |           |         |             |                  |         |            |
+| interval _"interval"_ (med)  |           |         |             |                  |         |            |
+| interval _"interval"_ (fast) |           |         |             |                  |         |            |
+| Default (interval not set)   |           |         |             |                  |         |            |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:**
- 
+    * **Incomplete:** 
+
 ### prdcr_start_regex
-| prdcr_start_regex Options    | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------------|-----------|----------------------|-------------|
-| interval _"interval"_ (slow) |           |                      |             |
-| interval _"interval"_ (med)  |           |                      |             |
-| interval _"interval"_ (fast) |           |                      |             |
-| Default (interval not set)   |           |                      |             |
+| prdcr_start_regex Options    | ldmsctl   |         |             | ldmsd_controller |         |            |
+|------------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                              | Assertion | Results | Description | Assertion        | Results | Descripton |
+| interval _"interval"_ (slow) |           |         |             |                  |         |            |
+| interval _"interval"_ (med)  |           |         |             |                  |         |            |
+| interval _"interval"_ (fast) |           |         |             |                  |         |            |
+| Default (interval not set)   |           |         |             |                  |         |            |
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ### prdcr_status
-| prdcr_status Options   | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------|-----------|----------------------|-------------|
-| name _"name"_          |           |                      |             |
-| Default (name not set) |           |                      |             |
+| prdcr_status Options   | ldmsctl   |         |             | ldmsd_controller |         |            |
+|------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                        | Assertion | Results | Description | Assertion        | Results | Descripton |
+| name _"name"_          |           |         |             |                  |         |            |
+| Default (name not set) |           |         |             |                  |         |            |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ### updtr_add
-| updtr_add Options                                                                  | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------------------------------------------------------------------|-----------|----------------------|-------------|
-| offset _"offset"_                                                                  |           |                      |             |
-| push _"onchange"_                                                                  |           |                      |             |
-| push _"true"_                                                                      |           |                      |             |
-| auto_interval _"true"_                                                             |           |                      |             |
-| auto_interval _"false"_                                                            |           |                      |             |
-| perm _"permission"_                                                                |           |                      |             |
-| offset _"offset"_; push _"onchange"_                                               |           |                      |             |
-| offset _"offset"_; push _"true"_                                                   |           |                      |             |
-| offset _"offset"_; auto_interval _"true"_                                          |           |                      |             |
-| offset _"offset"_; auto_interval _"false"_                                         |           |                      |             |
-| offset _"offset"_; perm _"permission"_                                             |           |                      |             |
-| push _"onchange"_; auto_interval _"true"_                                          |           |                      |             |
-| push _"onchange"_; auto_interval _"false"_                                         |           |                      |             |
-| push _"onchange"_; perm _"permission"_                                             |           |                      |             |
-| push _"true"_; auto_interval _"true"_                                              |           |                      |             |
-| push _"true"_; auto_interval _"false"_                                             |           |                      |             |
-| push _"true"_;  perm _"permission"_                                                |           |                      |             |
-| auto_interval _"true"_; perm _"permission"_                                        |           |                      |             |
-| auto_interval _"false"_; perm _"permission"_                                       |           |                      |             |
-| offset _"offset"_; push _"onchange"_; auto_interval _"true"_                       |           |                      |             |
-| offset _"offset"_; push _"onchange"_; auto_interval _"false"_                      |           |                      |             |
-| offset _"offset"_; push _"onchange"_; perm _"permission"_                          |           |                      |             |
-| offset _"offset"_; push _"true"_; auto_interval _"true"_                           |           |                      |             |
-| offset _"offset"_; push _"true"_; auto_interval _"false"_                          |           |                      |             |
-| offset _"offset"_; push _"true"_; perm _"permission"_                              |           |                      |             |
-| offset _"offset"_; auto_interval _"true"_; perm _"permission"_                     |           |                      |             |
-| offset _"offset"_; auto_interval _"false"_; perm _"permission"_                    |           |                      |             |
-| push _"onchange"_; auto_interval _"true"_ ; perm _"permission"_                    |           |                      |             |
-| push _"onchange"_; auto_interval _"false"_ ; perm _"permission"_                   |           |                      |             |
-| push _"true"_; auto_interval _"true"_ ; perm _"permission"_                        |           |                      |             |
-| push _"true"_; auto_interval _"false"_ ; perm _"permission"_                       |           |                      |             |
-| offset _"offset"_; push _"onchange"_; auto_interval _"true"_; perm _"permission"_  |           |                      |             |
-| offset _"offset"_; push _"onchange"_; auto_interval _"false"_; perm _"permission"_ |           |                      |             |
-| offset _"offset"_; push _"true"_; auto_interval _"true"_; perm _"permission"_      |           |                      |             |
-| offset _"offset"_; push _"true"_; auto_interval _"false"_; perm _"permission"_     |           |                      |             |
-| Default (name not set)                                                             |           |                      |             |
+| updtr_add Options                                                                  | ldmsctl   |         |             | ldmsd_controller |         |             |
+|------------------------------------------------------------------------------------|-----------|---------|-------------|------------------|---------|-------------|
+|                                                                                    | Assertion | Results | Description | Assertion        | Results | Description |
+| offset _"offset"_                                                                  |           |         |             |                  |         |             |
+| push _"onchange"_                                                                  |           |         |             |                  |         |             |
+| push _"true"_                                                                      |           |         |             |                  |         |             |
+| auto_interval _"true"_                                                             |           |         |             |                  |         |             |
+| auto_interval _"false"_                                                            |           |         |             |                  |         |             |
+| perm _"permission"_                                                                |           |         |             |                  |         |             |
+| offset _"offset"_; push _"onchange"_                                               |           |         |             |                  |         |             |
+| offset _"offset"_; push _"true"_                                                   |           |         |             |                  |         |             |
+| offset _"offset"_; auto_interval _"true"_                                          |           |         |             |                  |         |             |
+| offset _"offset"_; auto_interval _"false"_                                         |           |         |             |                  |         |             |
+| offset _"offset"_; perm _"permission"_                                             |           |         |             |                  |         |             |
+| push _"onchange"_; auto_interval _"true"_                                          |           |         |             |                  |         |             |
+| push _"onchange"_; auto_interval _"false"_                                         |           |         |             |                  |         |             |
+| push _"onchange"_; perm _"permission"_                                             |           |         |             |                  |         |             |
+| push _"true"_; auto_interval _"true"_                                              |           |         |             |                  |         |             |
+| push _"true"_; auto_interval _"false"_                                             |           |         |             |                  |         |             |
+| push _"true"_;  perm _"permission"_                                                |           |         |             |                  |         |             |
+| auto_interval _"true"_; perm _"permission"_                                        |           |         |             |                  |         |             |
+| auto_interval _"false"_; perm _"permission"_                                       |           |         |             |                  |         |             |
+| offset _"offset"_; push _"onchange"_; auto_interval _"true"_                       |           |         |             |                  |         |             |
+| offset _"offset"_; push _"onchange"_; auto_interval _"false"_                      |           |         |             |                  |         |             |
+| offset _"offset"_; push _"onchange"_; perm _"permission"_                          |           |         |             |                  |         |             |
+| offset _"offset"_; push _"true"_; auto_interval _"true"_                           |           |         |             |                  |         |             |
+| offset _"offset"_; push _"true"_; auto_interval _"false"_                          |           |         |             |                  |         |             |
+| offset _"offset"_; push _"true"_; perm _"permission"_                              |           |         |             |                  |         |             |
+| offset _"offset"_; auto_interval _"true"_; perm _"permission"_                     |           |         |             |                  |         |             |
+| offset _"offset"_; auto_interval _"false"_; perm _"permission"_                    |           |         |             |                  |         |             |
+| push _"onchange"_; auto_interval _"true"_ ; perm _"permission"_                    |           |         |             |                  |         |             |
+| push _"onchange"_; auto_interval _"false"_ ; perm _"permission"_                   |           |         |             |                  |         |             |
+| push _"true"_; auto_interval _"true"_ ; perm _"permission"_                        |           |         |             |                  |         |             |
+| push _"true"_; auto_interval _"false"_ ; perm _"permission"_                       |           |         |             |                  |         |             |
+| offset _"offset"_; push _"onchange"_; auto_interval _"true"_; perm _"permission"_  |           |         |             |                  |         |             |
+| offset _"offset"_; push _"onchange"_; auto_interval _"false"_; perm _"permission"_ |           |         |             |                  |         |             |
+| offset _"offset"_; push _"true"_; auto_interval _"true"_; perm _"permission"_      |           |         |             |                  |         |             |
+| offset _"offset"_; push _"true"_; auto_interval _"false"_; perm _"permission"_     |           |         |             |                  |         |             |
+| Default (name not set)                                                             |           |         |             |                  |         |             |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
-### updtr_match_add 
-| updtr_match_add Options  | Assertion | Pass/Fail/Incomplete | Description |
-|--------------------------|-----------|----------------------|-------------|
-| match=inst               |           |                      |             |
-| match=schema             |           |                      |             |
-| Default (match not set)  |           |                      |             |
+### updtr_match_add
+| updtr_match_add Options | ldmsctl   |         |             | ldmsd_controller |         |            |
+|-------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                         | Assertion | Results | Description | Assertion        | Results | Descripton |
+| match=inst              |           |         |             |                  |         |            |
+| match=inst              |           |         |             |                  |         |            |
+| Default (match not set) |           |         |             |                  |         |            |
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:**
- 
+    * **Incomplete:** 
+
 ### updtr_match_del
-| updtr_match_del Options  | Assertion | Pass/Fail/Incomplete | Description |
-|--------------------------|-----------|----------------------|-------------|
-| match=inst               |           |                      |             |
-| match=schema             |           |                      |             |
-| Default (match not set)  |           |                      |             |
+| updtr_match_del Options | ldmsctl   |         |             | ldmsd_controller |         |            |
+|-------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                         | Assertion | Results | Description | Assertion        | Results | Descripton |
+| match=inst              |           |         |             |                  |         |            |
+| match=inst              |           |         |             |                  |         |            |
+| Default (match not set) |           |         |             |                  |         |            |
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:**
- 
+    * **Incomplete:** 
+
 ### updtr_start
-| updtr_start Options                      | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------------------------|-----------|----------------------|-------------|
-| interval=_"interval"_                    |           |                      |             |
-| offset=_"offset"_                        |           |                      |             |
-| interval=_"interval"_; offset=_"offset"_ |           |                      |             |
-| Default (not set)                        |           |                      |             |
+| updtr_start Options                      | ldmsctl   |         |             | ldmsd_controller |         |            |
+|------------------------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                                          | Assertion | Results | Description | Assertion        | Results | Descripton |
+| interval=_"interval"_                    |           |         |             |                  |         |            |
+| offset=_"offset"_                        |           |         |             |                  |         |            |
+| interval=_"interval"_; offset=_"offset"_ |           |         |             |                  |         |            |
+| Default (not set)                        |           |         |             |                  |         |            |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ### strgp_add
-| strgp_add Options    | Assertion | Pass/Fail/Incomplete | Description |
-|----------------------|-----------|----------------------|-------------|
-| perm =_"permission"_ |           |                      |             |
-| Default (not set)    |           |                      |             |
+| strgp_add Options    | ldmsctl   |         |             | ldmsd_controller |         |            |
+|----------------------|-----------|---------|-------------|------------------|---------|------------|
+|                      | Assertion | Results | Description | Assertion        | Results | Descripton |
+| perm =_"permission"_ |           |         |             |                  |         |            |
+| Default (not set)    |           |         |             |                  |         |            |
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ### strgp_stop
-| strgp_stop Options     | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------|-----------|----------------------|-------------|
-| name _"name"_          |           |                      |             |
-| Default (name not set) |           |                      |             |
+| strgp_stop Options     | ldmsctl   |         |             | ldmsd_controller |         |            |
+|------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                        | Assertion | Results | Description | Assertion        | Results | Descripton |
+| name _"name"_          |           |         |             |                  |         |            |
+| Default (name not set) |           |         |             |                  |         |            |
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:**
- 
+    * **Incomplete:** 
+
 ### strgp_status
-| strgp_status Options   | Assertion | Pass/Fail/Incomplete | Description |
-|------------------------|-----------|----------------------|-------------|
-| name _"name"_          |           |                      |             |
-| Default (name not set) |           |                      |             |
+| strgp_status Options   | ldmsctl   |         |             | ldmsd_controller |         |            |
+|------------------------|-----------|---------|-------------|------------------|---------|------------|
+|                        | Assertion | Results | Description | Assertion        | Results | Descripton |
+| name _"name"_          |           |         |             |                  |         |            |
+| Default (name not set) |           |         |             |                  |         |            |
+
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
 
 ### udata_regex
-| udata_regex Options | Assertion | Pass/Fail/Incomplete | Description |
-|---------------------|-----------|----------------------|-------------|
-| incr=_" incr"_      |           |                      |             |
-| Default (not set)   |           |                      |             |
+| udata_regex Options | ldmsctl   |         |             | ldmsd_controller |         |            |
+|---------------------|-----------|---------|-------------|------------------|---------|------------|
+|                     | Assertion | Results | Description | Assertion        | Results | Descripton |
+| incr=_" incr"_      |           |         |             |                  |         |            |
+| Default (not set)   |           |         |             |                  |         |            |
 
-* **Total Assertions of ldmsd_controller:**
+* **Total Assertions of ldmsctl:**
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
-
 
 ## [lsdate](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/lsdate.man)
 | Options   | Assertion | Results | Description |
