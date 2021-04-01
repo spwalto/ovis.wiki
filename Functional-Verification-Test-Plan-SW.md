@@ -7,6 +7,12 @@ This is the test plan verifies the functionality of the software as a system. Th
 # Table of Contents
 <details><summary>Table of Contents Table</summary>
 
+- [Introduction](#introduction)
+  * [Purpose](#purpose)
+  * [Objective](#objective)
+- [Project Scope](#project-scope)
+  * [Components and Functions To Be Tested](#Components-and-Functions-To-Be-Tested)
+  * [Components and Functions Not To Be Tested](#Components-and-Functions-Not-To-Be-Tested)
 - [LDMSD](#LDMSD)
   * [Platforms](#platforms)
   * [Plugins](#plugins)
@@ -31,9 +37,26 @@ This is the test plan verifies the functionality of the software as a system. Th
 <!-- toc -->
 </details>
 
-## Plugins
+# Introduction
+Test plan for all plugins associated with the software samplers, storages, transports, etc. across various platforms. 
+## Purpose
+Describe the process to be used to verify that the software components are operating and functioning as defined their man pages. 
+## Objective
+To test all components and functions associated with the software for future development, updates and successful distributions.
 
-Test plan for all plugins associated with LDMS such as samplers, storages, transports, etc. across various platforms. 
+# Project Scope
+| Component/Function         | Should Be Tested? | Configuration              | Additional Notes  |
+|----------------------------|-------------------|----------------------------|-------------------|
+| samplers                   | y                 | all options & combinations |                   |
+| stores                     | y                 | all options & combinations |                   |
+| aggregators                | y                 | all options & combinations |                   |
+| LDMS API                   | y                 |                            |                   |
+| Maestro                    | y                 |                            |                   |
+| plugin option combinations | y                 |                            |                   |
+| ldms_ls                    | y                 |                            |                   |
+| ldms_controller            | y                 |                            |                   |
+| ldmsctl                    | y                 |                            |                   |
+
 
 ### Samplers
 * Sampler plugins and their option combinations
