@@ -11,8 +11,6 @@ This is the test plan verifies the functionality of the software as a system. Th
   * [Purpose](#purpose)
   * [Objective](#objective)
 - [Project Scope](#project-scope)
-  * [Components and Functions To Be Tested](#Components-and-Functions-To-Be-Tested)
-  * [Components and Functions Not To Be Tested](#Components-and-Functions-Not-To-Be-Tested)
 - [LDMSD](#LDMSD)
   * [Platforms](#platforms)
   * [Plugins](#plugins)
@@ -45,18 +43,38 @@ Describe the process to be used to verify that the software components are opera
 To test all components and functions associated with the software for future development, updates and successful distributions.
 
 # Project Scope
-| Component/Function         | Should Be Tested? | Configuration              | Additional Notes  |
-|----------------------------|-------------------|----------------------------|-------------------|
-| samplers                   | y                 | all options & combinations |                   |
-| stores                     | y                 | all options & combinations |                   |
-| aggregators                | y                 | all options & combinations |                   |
-| LDMS API                   | y                 |                            |                   |
-| Maestro                    | y                 |                            |                   |
-| plugin option combinations | y                 |                            |                   |
-| ldms_ls                    | y                 |                            |                   |
-| ldms_controller            | y                 |                            |                   |
-| ldmsctl                    | y                 |                            |                   |
+| Component/Function/Category | Configuration                                           | Tested By                      | Additional Notes                                                                                                                             |
+|-----------------------------|---------------------------------------------------------|--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| samplers                    | all options & combinations                              | make installcheck, SNL Jenkins |                                                                                                                                              |
+| stores                      | all options & combinations                              | make installcheck              |                                                                                                                                              |
+|                             | handle & detect schema name conflicts                   |                                |                                                                                                                                              |
+| authentications             | all options & combinations                              | ldms-test, make installcheck   |                                                                                                                                              |
+|                             | Interactions with the daemon startup command line       |                                |                                                                                                                                              |
+| transports                  | all options & combinations                              |                                | The configuration-only transports have been removed from **ldmsd v4** to leverage the pluggable authentication capability in LDMS transport. |
+| LDMS API                    | all options & combinations                              |                                |                                                                                                                                              |
+| ldms_controller; ldmsctl    | all options & combinations                              |                                |                                                                                                                                              |
+| aggregators                 | producer definitions                                    |                                |                                                                                                                                              |
+|                             | updater definitions                                     |                                |                                                                                                                                              |
+|                             | handle & detect instance name conflicts                 |                                |                                                                                                                                              |
+|                             | set instance management at producer and aggregator      |                                |                                                                                                                                              |
+| Application Stream          | data processing                                         |                                |                                                                                                                                              |
+|                             | ingesting stream data to SOS store                      |                                |                                                                                                                                              |
+| Logging                     | Readability and utility of error messages               |                                |                                                                                                                                              |
+|                             | Daemon events and ineractions with log rotation methods |                                |                                                                                                                                              |
+| LDMSD                       | NEW configuration language implementation               |                                |                                                                                                                                              |
+| Build & Install             | build & install process                                 | github actions, SNL jenkins    |                                                                                                                                              |
+|                             | RPM package process for specific platform and families  | SNL jenkins, SNL OBS           |                                                                                                                                              |
+|                             | Various build options combinations                      | github actions, SNL jenkins    |                                                                                                                                              |
+| SOS/DSOS storage            | DSOS options                                            |                                |                                                                                                                                              |
+|                             | DSOS version compatibility                              |                                |                                                                                                                                              |
+|                             | DSOS query language(s)                                  |                                |                                                                                                                                              |
+| Maestro daemon manager      | aggregator balancing                                    |                                |                                                                                                                                              |
+|                             | sampler daemon schedule change                          |                                |                                                                                                                                              |
+|                             | sampler daemon metrics reconfiguration                  |                                |                                                                                                                                              |
 
+# LDMSD
+All components and functional testing related to LDMSD are in this section.
+## Plugins
 
 ### Samplers
 * Sampler plugins and their option combinations
@@ -131,6 +149,7 @@ To test all components and functions associated with the software for future dev
   * **Tested by:** make installcheck
 * Handling and detecting schema name conflicts at store plugins
   * **Tested by:**
+
 <details><summary>Stores Table</summary>
 
 | Platform    | Status       | [[store_csv\| Configuration Options#store_csv]] | [[store_flatfile\| Configuration Options#store_flatfile]] | [[store_function_csv\| Configuration Options#store_function_csv]] | [[store_sos\| Configuration Options#store_sos]] | [[store_rabbitv3\| Configuration Options#store_rabbitkw]] | [[store_rabbitkw\| Configuration Options#store_rabbiv3]] | [[store_app\| Configuration Options#store_app]] | [[store_slurm\| Configuration Options#store_slurm]] |
