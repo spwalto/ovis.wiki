@@ -40,7 +40,7 @@ This is the test plan verifies the functionality of the software as a system. Th
 # Introduction
 Test plan for all plugins associated with the software samplers, storages, transports, etc. across various platforms. 
 ## Purpose
-Describe the process to be used to verify that the software components are operating and functioning as defined their man pages. 
+Describe the process to be used to verify that the software components are operating and functioning as defined in their man pages. 
 ## Objective
 To test all components and functions associated with the software for future development, updates and successful distributions.
 
