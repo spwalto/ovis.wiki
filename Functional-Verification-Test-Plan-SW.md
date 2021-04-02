@@ -1,9 +1,4 @@
-This is the test plan verifies the functionality of the software as a system. These tests run daemons that execute all LDMS plugins and their specific option combinations.  
-- All highlighed plugins (in blue) links will redirect you to the plugin section in the [[Configuration Options]] wiki page. This page contains plugin options and their combinations in table format to be tested. 
-
-- If a plugin does not have any options, then only the plugin functionality is to be tested. 
-- If the plugin is a sampler without options, then the plugin functionality **and** the base_sampler base class options and it's combinations are to be tested (a table for the base_sampler base class options can be found in the Configuration Options page [[here|Configuration Options#ldms-sampler-base]]).
-
+  
 # Table of Contents
 <details><summary>Table of Contents Table</summary>
 
@@ -11,6 +6,8 @@ This is the test plan verifies the functionality of the software as a system. Th
   * [Purpose](#purpose)
   * [Objective](#objective)
 - [Project Scope](#project-scope)
+  * [Factors of Project Success](#factors-of-project-success)
+  * [Limitations, Assumptions and Risks](#limitations-assumptions-and-risks)
 - [LDMSD](#LDMSD)
   * [Platforms](#platforms)
   * [Plugins](#plugins)
@@ -36,11 +33,15 @@ This is the test plan verifies the functionality of the software as a system. Th
 </details>
 
 # Introduction
-Test plan for all plugins associated with the software samplers, storages, transports, etc. across various platforms. 
+Test plan for all plugins associated with the software samplers, storages, transports, etc. across various platforms. This document verifies the functionality of the software. The test cases defined run daemons that execute all LDMS plugins and their specific option combinations.
+- All highlighed plugins (in blue) links will redirect you to the plugin section in the [[Configuration Options]] wiki page. This page contains plugin options and their combinations in table format to be tested. 
+- If a plugin does not have any options, then only the plugin functionality is to be tested. 
+- If the plugin is a sampler without options, then the plugin functionality **and** the base_sampler base class options and it's combinations are to be tested (a table for the base_sampler base class options can be found in the Configuration Options page [[here|Configuration Options#ldms-sampler-base]]).
+
 ## Purpose
 Describe the process to be used to verify that the software components are operating and functioning as defined in their man pages. 
 ## Objective
-To test all components and functions associated with the software for future development, updates and successful distributions.
+The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development team and the project team to achieve a high quality software product. This documents plans to test all components and functions associated with the software for future development, updates and successful distributions.
 
 # Project Scope
 | Component/Function/Category | Configuration                                           | Tested By                      | Additional Notes                                                                                                                             |
@@ -71,7 +72,13 @@ To test all components and functions associated with the software for future dev
 | Maestro daemon manager      | aggregator balancing                                    |                                |                                                                                                                                              |
 |                             | sampler daemon schedule change                          |                                |                                                                                                                                              |
 |                             | sampler daemon metrics reconfiguration                  |                                |                                                                                                                                              |
-
+## Factors of Project Success
+* The software should not include known defects in the critical or high priority categories at the time of the release.
+* The software handles the required amount of load and performs the defined behaviors in this document whiteout any errors or performance issues.
+## Limitations, Assumptions and Risks
+* Changes to the existing components or new components being added during the testing process.
+* Ambiguous requirements can increase the risk of insufficient coverage of functionality results or risks when input test cases do not reflect actual software usage.
+* Narrow time frames could increase the risk of bugs appearance during performance script development and testing. 
 # LDMSD
 All components and functional testing related to LDMSD are in this section.
 ## Plugins
