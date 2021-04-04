@@ -122,35 +122,212 @@ This page contains the **option combinations for the sampler, store and authenti
     * **Incomplete:** 
 
 ## [dstat](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/dstat/Plugin_dstat.man)
-| Options ```<bool>```         | io=0 | stat=0 | statm=0 | mmalloc=0 | fd=0 | io=1 | stat=1 | statm=1 | mmalloc=1 | fd=1 | Assertion | Description |
-|------------------------------|------|--------|---------|-----------|------|------|--------|---------|-----------|------|-----------|-------------|
-| io                           |      |        |         |           | n/a  |      |        |         |           | n/a  |           |             |
-| stat                         |      |        |         |           | n/a  |      |        |         |           | n/a  |           |             |
-| statm                        |      |        |         |           | n/a  |      |        |         |           | n/a  |           |             |
-| mmalloc                      |      |        |         |           | n/a  |      |        |         |           | n/a  |           |             |
-| fd                           |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; stat                     |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; statm                    |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; mmalloc                  |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; fd                       |      |        |         |           |      |      |        |         |           |      |           |             |
-| stat; statm                  |      |        |         |           |      |      |        |         |           |      |           |             |
-| stat; mmalloc                |      |        |         |           |      |      |        |         |           |      |           |             |
-| stat; fd                     |      |        |         |           |      |      |        |         |           |      |           |             |
-| statm; mmalloc               |      |        |         |           |      |      |        |         |           |      |           |             |
-| statm; fd                    |      |        |         |           |      |      |        |         |           |      |           |             |
-| mmalloc; fd                  |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; stat; statm              |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; stat; mmalloc            |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; stat; fd                 |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; statm; mmalloc           |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; statm; fd                |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; mmalloc; fd              |      |        |         |           |      |      |        |         |           |      |           |             |
-| stat; statm; mmalloc         |      |        |         |           |      |      |        |         |           |      |           |             |
-| stat; statm; fd              |      |        |         |           |      |      |        |         |           |      |           |             |
-| statm; mmalloc; fd           |      |        |         |           |      |      |        |         |           |      |           |             |
-| io; stat; statm; mmalloc; fd |      |        |         |           |      |      |        |         |           |      |           |             |
+| Options                      | \<bool> =  | Assertion | Results | Notes |
+|------------------------------|------------|-----------|---------|-------|
+| io                           | 0          |           |         |       |
+|                              | 1          |           |         |       |
+| stat                         | 0          |           |         |       |
+|                              | 1          |           |         |       |
+| statm                        | 0          |           |         |       |
+|                              | 1          |           |         |       |
+| mmalloc                      | 0          |           |         |       |
+|                              | 1          |           |         |       |
+| fd                           | 0          |           |         |       |
+|                              | 1          |           |         |       |
+| io; stat                     | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| io; statm                    | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| io; mmalloc                  | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| io; fd                       | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| stat; statm                  | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| stat; mmalloc                | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| stat; fd                     | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| statm; mmalloc               | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| statm; fd                    | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| mmalloc; fd                  | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+| io; stat; statm              | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+| io; stat; mmalloc            | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+| io; stat; fd                 | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+| io; statm; mmalloc           | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+| io; statm; fd                | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+| io; mmalloc; fd              | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+| stat; statm; mmalloc         | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+| stat; statm; fd              | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+| statm; mmalloc; fd           | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+| io; stat; statm; mmalloc     | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+|                              | 1000       |           |         |       |
+|                              | 1001       |           |         |       |
+|                              | 1010       |           |         |       |
+|                              | 1011       |           |         |       |
+|                              | 1100       |           |         |       |
+|                              | 1101       |           |         |       |
+|                              | 1110       |           |         |       |
+|                              | 1111       |           |         |       |
+| io; stat; statm; fd          | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+|                              | 1000       |           |         |       |
+|                              | 1001       |           |         |       |
+|                              | 1010       |           |         |       |
+|                              | 1011       |           |         |       |
+|                              | 1100       |           |         |       |
+|                              | 1101       |           |         |       |
+|                              | 1110       |           |         |       |
+|                              | 1111       |           |         |       |
+| stat; statm; mmalloc; fd     | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+|                              | 1000       |           |         |       |
+|                              | 1001       |           |         |       |
+|                              | 1010       |           |         |       |
+|                              | 1011       |           |         |       |
+|                              | 1100       |           |         |       |
+|                              | 1101       |           |         |       |
+|                              | 1110       |           |         |       |
+|                              | 1111       |           |         |       |
+| io; stat; statm; mmalloc; fd | 0          |           |         |       |
+|                              | 1          |           |         |       |
+|                              | 10         |           |         |       |
+|                              | 11         |           |         |       |
+|                              | 100        |           |         |       |
+|                              | 101        |           |         |       |
+|                              | 110        |           |         |       |
+|                              | 111        |           |         |       |
+|                              | 1000       |           |         |       |
+|                              | 1001       |           |         |       |
+|                              | 1010       |           |         |       |
+|                              | 1011       |           |         |       |
+|                              | 1100       |           |         |       |
+|                              | 1101       |           |         |       |
+|                              | 1110       |           |         |       |
+|                              | 1111       |           |         |       |
+|                              | 10000      |           |         |       |
+|                              | 10001      |           |         |       |
+|                              | 10010      |           |         |       |
+|                              | 10011      |           |         |       |
+|                              | 10100      |           |         |       |
+|                              | 10101      |           |         |       |
+|                              | 10110      |           |         |       |
+|                              | 10111      |           |         |       |
+|                              | 11000      |           |         |       |
+|                              | 11001      |           |         |       |
+|                              | 11010      |           |         |       |
+|                              | 11011      |           |         |       |
+|                              | 11100      |           |         |       |
+|                              | 11101      |           |         |       |
+|                              | 11110      |           |         |       |
+|                              | 11111      |           |         |       |
 
-* _Where the different combinations of options (io, stat, statm, malloc, and fd) are listed in the first column for each row. Since they are all boolean values, the rest of the columns contains the options of 0 (f, F, n, N) and 1 (t, T, y, Y)._
+* _Where the different combinations of options (io, stat, statm, malloc, and fd) are listed in the first column for each row. Since all options are boolean values, the rest of the columns contains the options of 0 (f, F, n, N) and 1 (t, T, y, Y). All other options are assumed to be 0 (i.e. if fd = 1, then io; stat; statm; mmalloc; are set to 0._ 
 * _Each option ending in \";" is set in the configuration file._
 * **Total Assertions:**
     * **Passed:**
