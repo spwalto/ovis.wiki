@@ -135,6 +135,61 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 | [[vmstat\| Configuration Options#vmstat]]                           |                     |          |               |                |              |
 |                                                                     |                     |          |               |                |              |
 
+| sampler             | Run # | Node # | Interval | Max  | Min  | Std. Dev |
+|---------------------|-------|--------|----------|------|------|----------|
+| app_info            |       |        |          |      |      |          |
+| aries_mmr           |       |        |          |      |      |          |
+| array_example       |       |        |          |      |      |          |
+| clock               |       |        |          |      |      |          |
+| cray_power_sampler  |       |        |          |      |      |          |
+| cray_system_sampler |       |        |          |      |      |          |
+| dstat               |       |        |          |      |      |          |
+| filesingle          |       |        |          |      |      |          |
+| generic_sampler     |       |        |          |      |      |          |
+| grp_test            |       |        |          |      |      |          |
+| hello_sampler       |       |        |          |      |      |          |
+| ibm_occ             |       |        |          |      |      |          |
+| ibnet               |       |        |          |      |      |          |
+| job_info            |       |        |          |      |      |          |
+| kgnilnd             |       |        |          |      |      |          |
+| jobid               |       |        |          |      |      |          |
+| edac                |       |        |          |      |      |          |
+| [[lnet_stats        |       |        |          |      |      |          |
+| loadavg             |       |        |          |      |      |          |
+| lustre2_client      |       |        |          |      |      |          |
+| llnl-lustre-*       |       |        |          |      |      |          |
+| meminfo             |       |        |          |      |      |          |
+| msr_interlagos      |       |        |          |      |      |          |
+| opa2                |       |        |          |      |      |          |
+| papi_sampler        |       |        |          |      |      |          |
+| perfevent           |       |        |          |      |      |          |
+| procdiskstats       |       |        |          |      |      |          |
+| procinterrupts      |       |        |          |      |      |          |
+| procnetdev          |       |        |          |      |      |          |
+| procnfs             |       |        |          |      |      |          |
+| procstat            |       |        |          |      |      |          |
+| sampler_atasmart    |       |        |          |      |      |          |
+| shm                 |       |        |          |      |      |          |
+| slurm_sampler       |       |        |          |      |      |          |
+| switchx             |       |        |          |      |      |          |
+| switchx_eth         |       |        |          |      |      |          |
+| synthetic           |       |        |          |      |      |          |
+| sysclassib          |       |        |          |      |      |          |
+| syspapi             |       |        |          |      |      |          |
+| test_sampler        |       |        |          |      |      |          |
+| tx2mon              |       |        |          |      |      |          |
+| variable            |       |        |          |      |      |          |
+| vmstat              |       |        |          |      |      |          |
+
+**Table abbreviations:** 
+- __Run #__: Number of runs (1, 2, 3...)
+- __Node #__: Number of nodes used for the sample operation (run).
+- __Interval__: Sample interval used/set for the sample operation (run).
+- __Max__: Maximum Time to run the sampler.
+- __Min__: Minimum time to run the sampler.
+- __Std. Dev__ : Standard Deviation of sample operation.
+
+
 ##TODO create a separate page called performance runs and use the following table format:
 Sampler	Number of Nodes	sample:agg Interval	Min Time	Max Time	Standard Deviation	Notes
 
