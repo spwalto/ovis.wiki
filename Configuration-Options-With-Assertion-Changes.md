@@ -327,7 +327,7 @@ This page contains the **option combinations for the sampler, store and authenti
 |                              | 11110      |           |         |       |
 |                              | 11111      |           |         |       |
 
-* _Where the different combinations of options (io, stat, statm, malloc, and fd) are listed in the first column for each row. Since all options are boolean values, the rest of the columns contains the options of 0 (f, F, n, N) and 1 (t, T, y, Y). All other options are assumed to be 0 (i.e. if fd = 1, then io; stat; statm; mmalloc; are set to 0._ 
+* _Where the different combinations of options (io, stat, statm, malloc, and fd) are listed in the first column. Since all options are boolean values, the \<bool> column contains the options of 0 (f, F, n, N) and 1 (t, T, y, Y). Example: \<bool>=11101 then, io=1, stat=1, statm=1, malloc=0 and fd=1._ 
 * _Each option ending in \";" is set in the configuration file._
 * **Total Assertions:**
     * **Passed:**
