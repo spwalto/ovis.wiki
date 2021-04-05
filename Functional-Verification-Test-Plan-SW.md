@@ -5,8 +5,8 @@
 - [Introduction](#introduction)
   * [Purpose](#purpose)
   * [Objective](#objective)
-- [Project Scope](#project-scope)
-  * [Factors of Project Success](#factors-of-project-success)
+- [Test Scope](#test-scope)
+  * [Factors of Functional Success](#factors-of-functional-test-success)
   * [Limitations, Assumptions and Risks](#limitations-assumptions-and-risks)
 - [Resources](#resources)
   * [Tools and Services for Testing](#tools-and-services-for-testing)
@@ -40,10 +40,10 @@ Test plan for all plugins associated with the software samplers, storages, trans
 ## Purpose
 Describe the process to be used to verify that the software components are operating and functioning as defined in their man pages. 
 ## Objective
-The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development team and the project team to achieve a high quality software product. This documents plans to test all components and functions associated with the software for future development, updates and successful distributions.
+The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development & project team(s) to achieve a high quality software product. This documents plans to test all components and functions associated with the software for future development, updates and successful distributions.
 
-# Project Scope
-- All highlighed plugins (in blue) links will redirect you to the plugin section in the [[Configuration Options]] wiki page. This page contains plugin options and their combinations in table format to be tested. 
+# Test Scope
+- All highlighted plugins (in blue) links will redirect you to the plugin section in the [[Configuration Options]] wiki page. This page contains plugin options and their combinations in table format to be tested. 
 - If a plugin does not have any options, then only the plugin functionality is to be tested. 
 - If the plugin is a sampler without options, then the plugin functionality **and** the base_sampler base class options and it's combinations are to be tested (a table for the base_sampler base class options can be found in the Configuration Options page [[here|Configuration Options#ldms-sampler-base]]).
 <details><summary> Components To Be Tested</summary>
@@ -79,9 +79,9 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 
 </details>
 
-## Factors of Project Success
+## Factors of Functional Success
 * The software should not include known defects in the critical or high priority categories at the time of the release.
-* The software handles the required amount of load and performs the defined behaviors in this document whiteout any errors or performance issues.
+* The software components, configurations and options all work as expected and defined in the man pages.
 ## Limitations, Assumptions and Risks
 * Changes to the existing components or new components being added during the testing process.
 * Ambiguous requirements can increase the risk of inaccurate functional results or risks when input test cases do not reflect actual software usage.
@@ -89,12 +89,13 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 
 # Resources
 ## Tools and Services for Testing
-| Tool                    | Additional Notes                                                  |
-|-------------------------|-------------------------------------------------------------------|
-| SNL & OHPC Clusters     | Clusters in which certain functional tests will take place.       |
-| SNL internet connection | To perform the tests on the required platforms and clusters       |
-| Jenkins                 | Testing tool for executing performance scripts and review results |
-| Test Scripts            | Bash scripts for functional testing.                              |
+| Tool/Service            | Additional Notes                                                     |
+|-------------------------|----------------------------------------------------------------------|
+| SNL & OHPC Clusters     | Clusters in which certain functional tests will take place.          |
+| SNL internet connection | To perform the tests on the required platforms and clusters          |
+| Jenkins                 | Testing tool for executing test scripts and reviewing results        |
+| GNU Make                | Tool used for testing the software components. Used in test scripts. |
+| Test Scripts            | Source code used for the functional tests.                           |
 
 ## Deliverables
 | Title                          | Party    | Frequency                              | Delivery method |
@@ -433,9 +434,9 @@ A list of table(s) containing the plugin-specific options and their combinations
 - __Results__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
 
 **Total Assertions:**
-    * **Passed:**
-    * **Failed:**
-    * **Incomplete:** 
+   * **Passed:**
+   * **Failed:**
+   * **Incomplete:** 
 
 </details>
 
@@ -629,7 +630,7 @@ A list of table(s) containing the plugin-specific options and their combinations
 | --enable\|disable-ovis_auth                                                                       | E                              |                     |                      |              |           |
 | --enable\|disable-python                                                                          | E - if python and cython exist |                     |                      |              |           |
 | --enable\|disable-readline                                                                        | D                              |                     |                      |              |           |
-| --with-libevent \[=path\]                                                                         | N/A                            |                     |                      |              |           |
+| --with-libevent \[=path]                                                                         | N/A                            |                     |                      |              |           |
 | --with-libevent                                                                                   | N/A                            |                     |                      |              |           |
 | **Generic Sampler Options**                                                                       |                                |                     |                      |              |           |
 | --enable\|disable-meminfo                                                                         | E                              |                     |                      |              |           |
@@ -644,11 +645,11 @@ A list of table(s) containing the plugin-specific options and their combinations
 | --enable\|disable-cray_system_sampler (--enable-gemini-gpcdr)                                     | D                              |                     |                      |              |           |
 | --enable\|disable-cray_system_sampler(--enable\|disable-aries-gpcdr)                              | D                              |                     |                      |              |           |
 | --enable\|disable-cray_system_sampler (--enable-gemini-gpcdr;--enable\|disable-aries-gpcdr)       |                                |                     |                      |              |           |
-| --enable\|disable-cray-nvidia OR --with-cray-nvidia-inc [=path] (only with cray_gemini_r_sampler) | D                              |                     |                      |              |           |
-| --with-rca \[=path\]                                                                              | N/A                            |                     |                      |              |           |
+| --enable\|disable-cray-nvidia OR --with-cray-nvidia-inc \[=path] (only with cray_gemini_r_sampler) | D                              |                     |                      |              |           |
+| --with-rca \[=path]                                                                              | N/A                            |                     |                      |              |           |
 | --with-rca                                                                                        | N/A                            |                     |                      |              |           |
-| --with-krca \[=path\]                                                                             | N/A                            |                     |                      |              |           |
-| --with-cray-hss-devel \[=path\]                                                                   | N/A                            |                     |                      |              |           |
+| --with-krca \[=path]                                                                             | N/A                            |                     |                      |              |           |
+| --with-cray-hss-devel \[=path]                                                                   | N/A                            |                     |                      |              |           |
 | --with-cray-hss-devel                                                                             | N/A                            |                     |                      |              |           |
 | --enable\|disable-aries-mmr (--with-aries-libgpcd LIBDIR, INCDIR)                                 | D                              |                     |                      |              |           |
 | **STORE OPTIONS**                                                                                 |                                |                     |                      |              |           |
