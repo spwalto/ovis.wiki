@@ -1,4 +1,4 @@
-This is the test plan verifies the performance of the software. This plan is used to verify that new or changed components meet the pre-determine performance requirements. 
+ 
 
 # Table of Contents
 <details><summary>Table Of Contents</summary>
@@ -20,6 +20,7 @@ This is the test plan verifies the performance of the software. This plan is use
 </details>
 
 # Introduction
+This is the test plan verifies the performance of the software. This plan is used to verify that new or changed components meet the pre-determine performance requirements.
 ## Purpose
 Describe the process to be used to verify that the software behaviors meet a specified time requirement when a new or changed component is implemented. The document also lists the different resources that are needed for a successful performance testing of the software.
 ## Objective
@@ -43,13 +44,15 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 | Jenkins                 | Testing tool for executing performance scripts and review results |
 | Performance Scripts     | To execute performance tests                                      |
 ## Deliverables
-| Title                          | Responsible Party | Frequency                              | Delivery method |
-|--------------------------------|-------------------|----------------------------------------|-----------------|
-| Test Plan                      | LDMS              | Once before testing                    | github          |
-| Scenario Performance testing   | LDMS/OGC          | When notified of new version release   | github          |
-| Bug Reports                    |                   | After bug detection/functional testing | github/email    |
-| Reports on testing results     |                   | After every test                       | github/email    |
-| Source code of testing scripts |                   | After all tests                        | github/email    |
+| Title                          | Party    | Frequency                              | Delivery method |
+|--------------------------------|----------|----------------------------------------|-----------------|
+| Test Plan                      | LDMS     | Once before testing                    | github          |
+| Scenario Performance Testing    | LDMS/OGC | When notified of new version release   | github          |
+| Bug Reports                    |          | After bug detection/functional testing | github/email    |
+| Reports on testing results     |          | After every test                       | github/email    |
+| Assertion Results              |          | After all tests                        | github          |
+| Source code of testing scripts |          | After all tests                        | github/email    |
+
 # Test Cases
 ## Definitions
 1. Time to completely locally start a sampler daemon with a large list of samplers.
