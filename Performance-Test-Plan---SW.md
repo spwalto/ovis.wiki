@@ -180,7 +180,7 @@ _**Table abbreviations:**_
 | variable            |        |            |            |          |     |     |          |
 | vmstat              |        |            |            |          |     |     |          |
 
-__**Table abbreviations:** 
+__**Table abbreviations:**_
 - _**Test #**: Number of tests (1, 2, 3...)_
 - _**Total Runs**: Number of runs per test._
 - _**Nodes Used**: Number of nodes used for the sample operation (test)._
