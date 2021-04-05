@@ -6,8 +6,8 @@
 - [Introduction](#introduction)
   * [Purpose](#purpose)
   * [Objective](#objective)
-- [Project Scope](#project-scope)
-  * [Factors of Project Success](#factors-of-project-success)
+- [Overview](#overview)
+  * [Factors of Performance Success](#factors-of-performance-success)
   * [Limitations, Assumptions and Risks](#limitations-assumptions-and-risks)
 - [Resources](#resources)
   * [Tools and Services for Testing](#tools-and-services-for-testing)
@@ -24,17 +24,28 @@ This is the test plan verifies the performance of the software. This plan is use
 ## Purpose
 Describe the process to be used to verify that the software behaviors meet a specified time requirement when a new or changed component is implemented. The document also lists the different resources that are needed for a successful performance testing of the software.
 ## Objective
-The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development team and the project team to achieve a high quality software product.
-# Project Scope
-* For any new test case, please provide the description in the [[Definitions]] section. Then add this test case to the test table after the list of test cases and fill out the required fields. 
-* If you would like to test multiple runs, please create a customized table for this test case under [[Runs and Results]].
- 
-## Factors of Project Success
+The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development & project team(s) to achieve a high quality software product.
+# Overview
+* For any new test case, please provide the description in the [Definitions](#definitions) section. Then add this test case to the test table after the list of test cases and fill out the required fields. 
+* If you would like to perform multiple tests (i.e. more than 1), please create a customized table for this test case under [Runs and Results](#runs-and-results) where each new test has it's own row. Otherwise, under [Runs and Results](#runs-and-results), please provide the time to run this test case, the expected/desired time limit and any notes you may have similar to following format:
+  * _Testing only 1 behavior:_
+    - _**Test Case #x**_
+      - _**Total Time:** Time to perform X behavior._
+      - _**Notes:**_
+  * _Testing 2 or more behaviors:_
+    - _**Test Case #x**_
+      - _**X Time:** Time to perform X behavior in the test case._
+      - _**Y Time:** Time to perform Y behavior in the test case._
+      - _**Total Time:** Total Time to perform all behaviors (X + Y)._
+      - _**Desired/Expected Time:** Expected or Desired time to perform all behaviors (X + Y)._
+      - _**Notes:**_
+## Factors of Testing Success
 * The software should not include known defects in the critical or high priority categories at the time of the release.
-* The software handles the required amount of load and performs the defined behaviors in this document whiteout any errors or performance issues.
+* The software handles the required amount of load and performs the defined behaviors in this document without errors.
+* All test cases (behaviors) are completed within the performance times defined in this document.
 ## Limitations, Assumptions and Risks
 * Changes in the requirements for performance testing during the testing process.
-* Ambiguous requirements can increase the risk of insufficient coverage of functionality by performance testing or risks when input test data or test scenario does not reflect actual product requirements or usage.
+* Ambiguous requirements can increase the risk of insufficient performance testing or risks when input test data or test scenario does not reflect actual software requirements or usage.
 * A narrow time frame could increase the risk of bugs appearance during performance script development and testing. 
 * Lack of communication or expectations between the developers may lead to incorrect performance testing results.
 # Resources
@@ -56,152 +67,144 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 | Source code of testing scripts |          | After all tests                        | github/email    |
 
 # Test Cases
+This section contains information about all test cases and behavior runs such as the description, setup, results, purpose and any additional notes.
 ## Definitions
-1. Time to completely locally start a sampler daemon with a large list of samplers.
-2. Min/Max/Avg/Stddev time to execute a sample operation (over a large number of nodes) for each given sampler.
-3. Total time from start to finish for an entire set of samplers on a given wakeup cycle; min/max/avg/stddev across a number of nodes and multiple cycles.
-4. Time to start and completely connect and then collect meminfo from L1 + N=100 L0 daemons; same for N=1000.
-5. Unit test time for large JSON string parsing.
-6. Time to store 10000 set instances to CSV, or any other storage plugin.
-7. Time to stop (without kill -9) L1 + 100 L0 configurations.
-8. Time for ldms_ls in assorted modes (wide variety of queries to an L1, to an L0) with a given sampler node configuration.s
+[1.](#test-case-1) Time to completely locally start a sampler daemon with a large list of samplers.
+
+[2.](#test-case-2) Min/Max/Avg/Stddev time to execute a sample operation (over a large number of nodes) for each given sampler.
+
+[3.](#test-case-3) Total time from start to finish for an entire set of samplers on a given wakeup cycle; min/max/avg/stddev across a number of nodes and multiple cycles.
+
+[4.](#test-case-4) Time to start and completely connect and then collect meminfo from L1 + N=100 L0 daemons; same for N=1000.
+
+[5.](#test-case-5) Unit test time for large JSON string parsing.
+
+[6.](#test-case-6) Time to store 10000 set instances to CSV, or any other storage plugin.
+
+[7.](#test-case-7) Time to stop (without kill -9) L1 + 100 L0 configurations.
+
+[8.](#test-case-8) Time for ldms_ls in assorted modes (wide variety of queries to an L1, to an L0) with a given sampler node configurations.
+
 9. And more....
 
-| Test # | Test Case Name                    | Part of System | Plugins Used | Config. Requirements | Transport Plugins | Purpose |
-|--------|-----------------------------------|----------------|--------------|----------------------|-------------------|---------|
-| 1      | (example) start_multiple_samplers |                |              |                      |                   |         |
-| 2      |                                   |                |              |                      |                   |         |
-| 3      |                                   |                |              |                      |                   |         |
-| 4      |                                   |                |              |                      |                   |         |
-| 5      |                                   |                |              |                      |                   |         |
-| 6      |                                   |                |              |                      |                   |         |
-| 7      |                                   |                |              |                      |                   |         |
-| 8      |                                   |                |              |                      |                   |         |
-| 9      |                                   |                |              |                      |                   |         |
-| 10     |                                   |                |              |                      |                   |         |
+| Test # | Name | Part of System | Plugins Used | Config. | Transport Plugins | Purpose |
+|--------|------|----------------|--------------|---------|-------------------|---------|
+| 1      |      |                |              |         |                   |         |
+| 2      |      |                |              |         |                   |         |
+| 3      |      |                |              |         |                   |         |
+| 4      |      |                |              |         |                   |         |
+| 5      |      |                |              |         |                   |         |
+| 6      |      |                |              |         |                   |         |
+| 7      |      |                |              |         |                   |         |
+| 8      |      |                |              |         |                   |         |
+| 9      |      |                |              |         |                   |         |
+| 10     |      |                |              |         |                   |         |
 
+_**Table abbreviations:**_ 
+  - _**Number of Runs**: Total number of repeats for a single test run (i.e. same setup)._
+  - _**Name**: Name of the performance script or application used._
+  - _**Sampler List**: From the description of test case #1, this will contain the list of samplers used in the sampler operation._
+  - _**Plugins Used**: The type of plugin used/required to perform this test case._
+  - _**Config.**: Plugin configurations used/required to perform this test case._
+  - _**Transport Plugins**: What (if any) transport plugins were used._
 
 ## Runs and Results
-**TEST CASE #1**
-| Runs | Name                              | sampler list | sample:agg Interval | Tested By | Expected Time | Actual Time | Notes |
-|------|-----------------------------------|--------------|---------------------|-----------|---------------|-------------|-------|
-| 1    | (example) start_multiple_samplers |              |                     |           |               |             |       |
-| 2    |                                   |              |                     |           |               |             |       |
-| 3    |                                   |              |                     |           |               |             |       |
+### TEST CASE #1
+| Test # | Number of Runs | sampler list | Interval | Tested By | Expected Time | Total Time | Notes |
+|--------|----------------|--------------|----------|-----------|---------------|-------------|-------|
+| 1      |                |              |          |           |               |             |       |
+| 2      |                |              |          |           |               |             |       |
+| 3      |                |              |          |           |               |             |       |
 
-**TEST CASE #2**
+_**Table abbreviations:**_ 
+  - _**Number of Runs**: Total number of repeats for a single test run (i.e. same setup)._
+  - _**Name**: Name of the performance script or application used._
+  - _**Sampler List**: From the description of test case #1, this will contain the list of samplers used in the sampler operation._
+  - _**Interval**: The interval of the sampler and/or aggregator used (samp:agg --> 100000:150000)._
+  - _**Tested By**: The testing environment this was performed in (i.e. MC- make check/make installcheck; LT- ldms-test; J - Jenkins; etc.)_
 
-| sampler                                                             | Test Case/Tested By | Platform | Configuration | Part of System | Test Matrix  |
-|---------------------------------------------------------------------|---------------------|----------|---------------|----------------|--------------|
-| Ideal Case                                                          |                     |          |               |                |              |
-| [[app_info\| Performance Runs#app_info]]                            |                     |          |               |                |              |
-| [[aries_mmr\| Configuration Options#aries_mmr]]                     |                     |          |               |                |              |
-| [[array_example\| Configuration Options#array_example]]             |                     |          |               |                |              |
-| [[clock \| Configuration Options#clock ]]                           |                     |          |               |                |              |
-| [[cray_power_sampler\| Configuration Options#cray_power_sampler]]   |                     |          |               |                |              |
-| [[cray_system_sampler\| Configuration Options#cray_system_sampler]] |                     |          |               |                |              |
-| [[dstat\| Configuration Options#dstat]]                             |                     |          |               |                |              |
-| [[filesingle \| Configuration Options#filesingle ]]                 |                     |          |               |                |              |
-| [[generic_sampler\| Configuration Options#generic_sampler]]         |                     |          |               |                |              |
-| [[grp_test\| Configuration Options#grp_test]]                       |                     |          |               |                |              |
-| [[hello_sampler\| Configuration Options#hello_sampler]]             |                     |          |               |                |              |
-| [[ibm_occ\| Configuration Options#ibm_occ]]                         |                     |          |               |                |              |
-| [[ibnet\| Configuration Options#ibnet]]                             |                     |          |               |                |              |
-| _sampler_                                                           |                     |          |               |                |              |
-| [[job_info\| Configuration Options#job_info]]                       |                     |          |               |                |              |
-| [[kgnilnd\| Configuration Options#kgnilnd]]                         |                     |          |               |                |              |
-| [[jobid\| Configuration Options#jobid]]                             |                     |          |               |                |              |
-| [[edac\| Configuration Options#edac]]                               |                     |          |               |                |              |
-| [[lnet_stats\| Configuration Options#lnet_stats]]                   |                     |          |               |                |              |
-| [[loadavg\| Configuration Options#loadavg]]                         |                     |          |               |                |              |
-| [[lustre2_client\| Configuration Options#lustre2_client]]           |                     |          |               |                |              |
-| [[llnl-lustre-* \| Configuration Options#llnl-lustre-*]]            |                     |          |               |                |              |
-| [[meminfo\| Configuration Options#meminfo]]                         |                     |          |               |                |              |
-| [[msr_interlagos\| Configuration Options#msr_interlagos]]           |                     |          |               |                |              |
-| [[opa2\| Configuration Options#opa2]]                               |                     |          |               |                |              |
-| [[papi_sampler\| Configuration Options#papi_sampler]]               |                     |          |               |                |              |
-| [[perfevent\| Configuration Options#perfevent]]                     |                     |          |               |                |              |
-| [[procdiskstats\| Configuration Options#procdiskstats]]             |                     |          |               |                |              |
-| _sampler_                                                           |                     |          |               |                |              |
-| [[procinterrupts\| Configuration Options#procinterrupts]]           |                     |          |               |                |              |
-| [[procnetdev\| Configuration Options#procnetdev]]                   |                     |          |               |                |              |
-| [[procnfs\| Configuration Options#procnfs]]                         |                     |          |               |                |              |
-| [[procstat\| Configuration Options#procstat]]                       |                     |          |               |                |              |
-| [[sampler_atasmart\| Configuration Options#sampler_atasmart]]       |                     |          |               |                |              |
-| [[shm\| Configuration Options#shm]]                                 |                     |          |               |                |              |
-| [[slurm_sampler\| Configuration Options#slurm_sampler]]             |                     |          |               |                |              |
-| [[switchx\| Configuration Options#switchx]]                         |                     |          |               |                |              |
-| [[switchx_eth\| Configuration Options#switchx_eth]]                 |                     |          |               |                |              |
-| [[synthetic\| Configuration Options#synthetic]]                     |                     |          |               |                |              |
-| [[sysclassib\| Configuration Options#sysclassib]]                   |                     |          |               |                |              |
-| [[syspapi\| Configuration Options#syspapi]]                         |                     |          |               |                |              |
-| [[test_sampler\| Configuration Options#test_sampler]]               |                     |          |               |                |              |
-| [[tx2mon\| Configuration Options#tx2mon]]                           |                     |          |               |                |              |
-| [[variable\| Configuration Options#variable]]                       |                     |          |               |                |              |
-| [[vmstat\| Configuration Options#vmstat]]                           |                     |          |               |                |              |
-|                                                                     |                     |          |               |                |              |
+### TEST CASE #2
 
-| sampler             | Run # | Node # | Interval | Max  | Min  | Std. Dev |
-|---------------------|-------|--------|----------|------|------|----------|
-| app_info            |       |        |          |      |      |          |
-| aries_mmr           |       |        |          |      |      |          |
-| array_example       |       |        |          |      |      |          |
-| clock               |       |        |          |      |      |          |
-| cray_power_sampler  |       |        |          |      |      |          |
-| cray_system_sampler |       |        |          |      |      |          |
-| dstat               |       |        |          |      |      |          |
-| filesingle          |       |        |          |      |      |          |
-| generic_sampler     |       |        |          |      |      |          |
-| grp_test            |       |        |          |      |      |          |
-| hello_sampler       |       |        |          |      |      |          |
-| ibm_occ             |       |        |          |      |      |          |
-| ibnet               |       |        |          |      |      |          |
-| job_info            |       |        |          |      |      |          |
-| kgnilnd             |       |        |          |      |      |          |
-| jobid               |       |        |          |      |      |          |
-| edac                |       |        |          |      |      |          |
-| [[lnet_stats        |       |        |          |      |      |          |
-| loadavg             |       |        |          |      |      |          |
-| lustre2_client      |       |        |          |      |      |          |
-| llnl-lustre-*       |       |        |          |      |      |          |
-| meminfo             |       |        |          |      |      |          |
-| msr_interlagos      |       |        |          |      |      |          |
-| opa2                |       |        |          |      |      |          |
-| papi_sampler        |       |        |          |      |      |          |
-| perfevent           |       |        |          |      |      |          |
-| procdiskstats       |       |        |          |      |      |          |
-| procinterrupts      |       |        |          |      |      |          |
-| procnetdev          |       |        |          |      |      |          |
-| procnfs             |       |        |          |      |      |          |
-| procstat            |       |        |          |      |      |          |
-| sampler_atasmart    |       |        |          |      |      |          |
-| shm                 |       |        |          |      |      |          |
-| slurm_sampler       |       |        |          |      |      |          |
-| switchx             |       |        |          |      |      |          |
-| switchx_eth         |       |        |          |      |      |          |
-| synthetic           |       |        |          |      |      |          |
-| sysclassib          |       |        |          |      |      |          |
-| syspapi             |       |        |          |      |      |          |
-| test_sampler        |       |        |          |      |      |          |
-| tx2mon              |       |        |          |      |      |          |
-| variable            |       |        |          |      |      |          |
-| vmstat              |       |        |          |      |      |          |
+| sampler             | Test # | Total Runs | Nodes Used | Interval | Max | Min | Std. Dev |
+|---------------------|--------|------------|------------|----------|-----|-----|----------|
+| app_info            | 1      |            |            |          |     |     |          |
+|                     | 2      |            |            |          |     |     |          |
+|                     | 3      |            |            |          |     |     |          |
+|                     | 4      |            |            |          |     |     |          |
+| aries_mmr           | 1      |            |            |          |     |     |          |
+|                     | 2      |            |            |          |     |     |          |
+|                     | 3      |            |            |          |     |     |          |
+|                     | 4      |            |            |          |     |     |          |
+| array_example       | 1      |            |            |          |     |     |          |
+|                     | 2      |            |            |          |     |     |          |
+|                     | ...    |            |            |          |     |     |          |
+| clock               |        |            |            |          |     |     |          |
+|                     |        |            |            |          |     |     |          |
+| cray_power_sampler  |        |            |            |          |     |     |          |
+| cray_system_sampler |        |            |            |          |     |     |          |
+| dstat               |        |            |            |          |     |     |          |
+| filesingle          |        |            |            |          |     |     |          |
+| generic_sampler     |        |            |            |          |     |     |          |
+| grp_test            |        |            |            |          |     |     |          |
+| hello_sampler       |        |            |            |          |     |     |          |
+| ibm_occ             |        |            |            |          |     |     |          |
+| ibnet               |        |            |            |          |     |     |          |
+| job_info            |        |            |            |          |     |     |          |
+| kgnilnd             |        |            |            |          |     |     |          |
+| jobid               |        |            |            |          |     |     |          |
+| edac                |        |            |            |          |     |     |          |
+| lnet_stats          |        |            |            |          |     |     |          |
+| loadavg             |        |            |            |          |     |     |          |
+| lustre2_client      |        |            |            |          |     |     |          |
+| llnl-lustre-*       |        |            |            |          |     |     |          |
+| meminfo             |        |            |            |          |     |     |          |
+| msr_interlagos      |        |            |            |          |     |     |          |
+| opa2                |        |            |            |          |     |     |          |
+| papi_sampler        |        |            |            |          |     |     |          |
+| perfevent           |        |            |            |          |     |     |          |
+| procdiskstats       |        |            |            |          |     |     |          |
+| procinterrupts      |        |            |            |          |     |     |          |
+| procnetdev          |        |            |            |          |     |     |          |
+| procnfs             |        |            |            |          |     |     |          |
+| procstat            |        |            |            |          |     |     |          |
+| sampler_atasmart    |        |            |            |          |     |     |          |
+| shm                 |        |            |            |          |     |     |          |
+| slurm_sampler       |        |            |            |          |     |     |          |
+| switchx             |        |            |            |          |     |     |          |
+| switchx_eth         |        |            |            |          |     |     |          |
+| synthetic           |        |            |            |          |     |     |          |
+| sysclassib          |        |            |            |          |     |     |          |
+| syspapi             |        |            |            |          |     |     |          |
+| test_sampler        |        |            |            |          |     |     |          |
+| tx2mon              |        |            |            |          |     |     |          |
+| variable            |        |            |            |          |     |     |          |
+| vmstat              |        |            |            |          |     |     |          |
 
-**Table abbreviations:** 
-- __Run #__: Number of runs (1, 2, 3...)
-- __Node #__: Number of nodes used for the sample operation (run).
-- __Interval__: Sample interval used/set for the sample operation (run).
-- __Max__: Maximum Time to run the sampler.
-- __Min__: Minimum time to run the sampler.
-- __Std. Dev__ : Standard Deviation of sample operation.
+__**Table abbreviations:** 
+- _**Test #**: Number of tests (1, 2, 3...)_
+- _**Total Runs**: Number of runs per test._
+- _**Nodes Used**: Number of nodes used for the sample operation (test)._
+- _**Interval**: Sample interval used/set for the sample operation (test)._
+- _**Max**: Maximum Time to run the sampler across all runs._
+- _**Min**: Minimum time to run the sampler across all runs._
+- _**Std. Dev** : Standard Deviation of sample operation (test)._
 
-
-##TODO create a separate page called performance runs and use the following table format:
-Sampler	Number of Nodes	sample:agg Interval	Min Time	Max Time	Standard Deviation	Notes
-
-
-## Sampler Configurations
-# Test Cases
-## Operation Description
-## Action Items
 # Fixes and Code Changes
+Please provide any changes or fixes that need to be made for each test case that did not meet the performance requirements.
+## Test Cases
+### Code Changes
+1.  
+2.
+3.
+4.
+5.
+### Setup Changes
+1.
+2.
+3. 
+### Configuration Changes
+1.
+2.
+3.
+ 
+
