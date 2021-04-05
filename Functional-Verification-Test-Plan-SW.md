@@ -91,10 +91,10 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 ## Tools and Services for Testing
 | Tool                    | Additional Notes                                                  |
 |-------------------------|-------------------------------------------------------------------|
-| SNL & OHPC Clusters     | Clusters in which certain performance tests will take place       |
+| SNL & OHPC Clusters     | Clusters in which certain functional tests will take place.       |
 | SNL internet connection | To perform the tests on the required platforms and clusters       |
 | Jenkins                 | Testing tool for executing performance scripts and review results |
-| Test Scripts            | Bash scripts for functional tests                                 |
+| Test Scripts            | Bash scripts for functional testing.                              |
 
 ## Deliverables
 | Title                          | Party    | Frequency                              | Delivery method |
