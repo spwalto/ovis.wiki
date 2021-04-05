@@ -37,16 +37,17 @@
 
 # Introduction
 Test plan for all plugins associated with the software samplers, storages, transports, etc. across various platforms. This document verifies the functionality of the software. The test cases defined run daemons that execute all LDMS plugins and their specific option combinations.
-- All highlighed plugins (in blue) links will redirect you to the plugin section in the [[Configuration Options]] wiki page. This page contains plugin options and their combinations in table format to be tested. 
-- If a plugin does not have any options, then only the plugin functionality is to be tested. 
-- If the plugin is a sampler without options, then the plugin functionality **and** the base_sampler base class options and it's combinations are to be tested (a table for the base_sampler base class options can be found in the Configuration Options page [[here|Configuration Options#ldms-sampler-base]]).
-
 ## Purpose
 Describe the process to be used to verify that the software components are operating and functioning as defined in their man pages. 
 ## Objective
 The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development team and the project team to achieve a high quality software product. This documents plans to test all components and functions associated with the software for future development, updates and successful distributions.
 
 # Project Scope
+- All highlighed plugins (in blue) links will redirect you to the plugin section in the [[Configuration Options]] wiki page. This page contains plugin options and their combinations in table format to be tested. 
+- If a plugin does not have any options, then only the plugin functionality is to be tested. 
+- If the plugin is a sampler without options, then the plugin functionality **and** the base_sampler base class options and it's combinations are to be tested (a table for the base_sampler base class options can be found in the Configuration Options page [[here|Configuration Options#ldms-sampler-base]]).
+<details><summary> Components To Be Tested</summary>
+
 | Component/Function/Category | Configuration                                           | Tested By                      | Additional Notes                                                                                                                             |
 |-----------------------------|---------------------------------------------------------|--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
 | samplers                    | all options & combinations                              | make installcheck, SNL Jenkins |                                                                                                                                              |
@@ -74,7 +75,10 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 |                             | DSOS query language(s)                                  |                                |                                                                                                                                              |
 | Maestro daemon manager      | aggregator balancing                                    |                                |                                                                                                                                              |
 |                             | sampler daemon schedule change                          |                                |                                                                                                                                              |
-|                             | sampler daemon metrics reconfiguration                  |                                |                                                                                                                                              |
+|                             | sampler daemon metrics reconfiguration                  |                                |                                                                                                                                              
+
+</details>
+
 ## Factors of Project Success
 * The software should not include known defects in the critical or high priority categories at the time of the release.
 * The software handles the required amount of load and performs the defined behaviors in this document whiteout any errors or performance issues.
@@ -164,13 +168,13 @@ All components and functional testing related to LDMSD are in this section.
 | _sampler_                                                           | _status_   | _terminates_       | _2nd_              | _conflicting_                                 | _tested_  | _sampler_base_   | _platform_ | _Assertion(s)_ | _Test Case_ |
 
 **Table abbreviations:** 
-- __Generic__: y,Y- yes, n,N- no.
-- __Tested by__: MC- make check/make installcheck; LT- ldms-test.
-- __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
-- __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
-- __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
-- __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
-- __Test Case__ : Test case name for the given plugin (row).
+  - __Generic__: y,Y- yes, n,N- no.
+  - __Tested by__: MC- make check/make installcheck; LT- ldms-test.
+  - __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
+  - __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
+  - __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+  - __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
+  - __Test Case__ : Test case name for the given plugin (row).
 
 </details>
 
@@ -273,13 +277,13 @@ leverage the pluggable authentication capability in LDMS transport.
 | [[ovis\| Configuration Options#ovis]]   |            |                    |                    |                                               |           |                  |          |              |           |
 
 **Table abbreviations:** 
-- __Generic__: y,Y- yes, n,N- no.
-- __Tested by__: MC- make check/make installcheck; LT- ldms-test.
-- __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
-- __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
-- __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
-- __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
-- __Test Case__ : Test case name for the given plugin (row).
+  - __Generic__: y,Y- yes, n,N- no.
+  - __Tested by__: MC- make check/make installcheck; LT- ldms-test.
+  - __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
+  - __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
+  - __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+  - __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
+  - __Test Case__ : Test case name for the given plugin (row).
 </details>
 
 ## Configuration Options
@@ -291,138 +295,148 @@ A list of table(s) containing the plugin-specific options and their combinations
 
 <details><summary>LDMS APIs Table</summary>
 
-| API                             | Assertion | Test Case | Description |
-|---------------------------------|-----------|-----------|-------------|
-| **APIs beginning with _ldms_**  |           |           |             |
-| ldms_schema_new                 |           |           |             |
-| ldms_schema_delete              |           |           |             |
-| ldms_schema_metric_add          |           |           |             |
-| ldms_schema_meta_add            |           |           |             |
-| ldms_schema_metric_count_get    |           |           |             |
-| ldms_schema_metric_array_add    |           |           |             |
-| ldms_transaction_begin          |           |           |             |
-| ldms_metric_set_u64             |           |           |             |
-| ldms_metric_set_u8              |           |           |             |
-| ldms_metric_user_data_set       |           |           |             |
-| ldms_metric_set_u16             |           |           |             |
-| ldms_metric_set_u32             |           |           |             |
-| ldms_metric_set_float           |           |           |             |
-| ldms_metric_set_double          |           |           |             |
-| ldms_metric_array_set_str       |           |           |             |
-| ldms_metric_array_set_u8        |           |           |             |
-| ldms_metric_array_set_u16       |           |           |             |
-| ldms_metric_array_set_u32       |           |           |             |
-| ldms_metric_array_set_u64       |           |           |             |
-| ldms_metric_array_set_float     |           |           |             |
-| ldms_metric_array_set_double    |           |           |             |
-| ldms_transaction_end            |           |           |             |
-| ldms_init_notify_modified       |           |           |             |
-| ldms_notify                     |           |           |             |
-| ldms_set_new                    |           |           |             |
-| ldms_metric_set                 |           |           |             |
-| ldms_init                       |           |           |             |
-| ldms_version_get                |           |           |             |
-| ldms_xprt_put                   |           |           |             |
-| ldms_set_t                      |           |           |             |
-| ldms_set_hdr                    |           |           |             |
-| ldms_mmap_set                   |           |           |             |
-| ldms_set_instance_name_get      |           |           |             |
-| ldms_set_by_name                |           |           |             |
-| ldms_set_put                    |           |           |             |
-| ldms_xprt_new_with_auth         |           |           |             |
-| ldms_xprt_put                   |           |           |             |
-| ldms_set_info_set               |           |           |             |
-| ldms_set_info_get               |           |           |             |
-| ldms_transaction_timestamp_get  |           |           |             |
-| ldms_transaction_duration_get   |           |           |             |
-| ldms_set_producer_name_set      |           |           |             |
-| ldms_set_is_consistent          |           |           |             |
-| **APIs beginning with _ldmsd_** |           |           |             |
-| ldmsd_listen_t                  |           |           |             |
-| ldmsd_version_get               |           |           |             |
-| ldmsd_plugin_set_first          |           |           |             |
-| ldmsd_plugin_set_next           |           |           |             |
-| ldmsd_get_plugin                |           |           |             |
-| ldmsd_set_tree_lock             |           |           |             |
-| ldmsd_set_tree_unlock           |           |           |             |
-| ldmsd_get_plugin                |           |           |             |
-| ldmsd_set_update_hint_get       |           |           |             |
-| ldmsd_set_update_hint_set       |           |           |             |
-| ldmsd_set_deregister            |           |           |             |
-| ldmsd_task_t                    |           |           |             |
-| ldmsd_cfg_unlock                |           |           |             |
-| ldmsd_log                       |           |           |             |
-| ldmsd_loglevel_to_syslog        |           |           |             |
-| ldmsd_str_to_loglevel           |           |           |             |
-| ldmsd_loglevel_setd             |           |           |             |
-| ldmsd_loglevel_get              |           |           |             |
-| ldmsd_prdcr_t                   |           |           |             |
-| ldmsd_prdcr_set_t               |           |           |             |
-| ldmsd_prdcr_first               |           |           |             |
-| ldmsd_prdcr_lock                |           |           |             |
-| ldmsd_prdcr_unlock              |           |           |             |
-| ldmsd_prdcr_set_ref_get         |           |           |             |
-| ldmsd_prdcr_next                |           |           |             |
-| ldmsd_prdcr_set_find            |           |           |             |
-| ldmsd_prdcr_set_ref_put         |           |           |             |
-| ldmsd_is_initialized            |           |           |             |
-| ldmsd_loglevel_to_str           |           |           |             |
-| ldmsd_myhostname_get            |           |           |             |
-| ldmsd_inband_cfg_mask_get       |           |           |             |
-| ldmsd_inband_cfg_mask_set       |           |           |             |
-| ldmsd_inband_cfg_mask_add       |           |           |             |
-| ldmsd_inband_cfg_mask_rm        |           |           |             |
-| ldmsd_timeval_diff              |           |           |             |
-| ldmsd_strgp_close               |           |           |             |
-| ldmsd_mm_status                 |           |           |             |
-| ldmsd_open_log                  |           |           |             |
-| ldmsd_logrotate                 |           |           |             |
-| ldmsd_sec_ctxt_get              |           |           |             |
-| ldmsd_version_get               |           |           |             |
-| ldmsd_set_tree_lock             |           |           |             |
-| ldmsd_set_tree_unlock           |           |           |             |
-| ldmsd_plugin_set_list_first     |           |           |             |
-| ldmsd_plugin_set_list_next      |           |           |             |
-| ldmsd_plugin_set_list_find      |           |           |             |
-| ldmsd_set_register              |           |           |             |
-| ldmsd_task_init                 |           |           |             |
-| ldmsd_task_stop                 |           |           |             |
-| ldmsd_task_resched              |           |           |             |
-| ldmsd_task_start                |           |           |             |
-| ldmsd_task_join                 |           |           |             |
-| ldmsd_set_info_origin_enum2str  |           |           |             |
-| ldmsd_set_info_get              |           |           |             |
-| ldmsd_set_info_delete           |           |           |             |
-| ldmsd_start_sampler             |           |           |             |
-| ldmsd_oneshot_sample            |           |           |             |
-| ldmsd_stop_sampler              |           |           |             |
-| ldmsd_listen___del              |           |           |             |
-| ldmsd_listen_new                |           |           |             |
-| ldmsd_cfgobj_new_with_auth      |           |           |             |
-| ldmsd_auth_find                 |           |           |             |
-| ldmsd_cfgobj_put                |           |           |             |
-| ldmsd_cfgobj_unlock             |           |           |             |
-| ldmsd_listen_start              |           |           |             |
-| ldmsd_auth_new_with_auth        |           |           |             |
-| ldmsd_plugins_usage             |           |           |             |
-| ldmsd_linfo                     |           |           |             |
-| **Other APIs**                  |           |           |             |
-| __sampler_set_info_add          |           |           |             |
-| __transaction_end_time_get      |           |           |             |
-| listen_on_ldms_xprt             |           |           |             |
-| usage                           |           |           |             |
-| get_ovis_scheduler              |           |           |             |
-| release_ovis_scheduler          |           |           |             |
-| kpublish                        |           |           |             |
-| k_proc                          |           |           |             |
-| publish_kernel                  |           |           |             |
-| stop_sampler                    |           |           |             |
-| plugin_sampler_cb               |           |           |             |
-| resched_task                    |           |           |             |
-| start_task                      |           |           |             |
-| task_cb_fn                      |           |           |             |
-| oneshot_sample_cb               |           |           |             |
-| OVIS_EVENT_INIT                 |           |           |             |
+| API                             | Assertion | Test Case | Results | Notes |
+|---------------------------------|-----------|-----------|---------|-------|
+| **APIs beginning with _ldms_**  |           |           |         |       |
+| ldms_schema_new                 |           |           |         |       |
+| ldms_schema_delete              |           |           |         |       |
+| ldms_schema_metric_add          |           |           |         |       |
+| ldms_schema_meta_add            |           |           |         |       |
+| ldms_schema_metric_count_get    |           |           |         |       |
+| ldms_schema_metric_array_add    |           |           |         |       |
+| ldms_transaction_begin          |           |           |         |       |
+| ldms_metric_set_u64             |           |           |         |       |
+| ldms_metric_set_u8              |           |           |         |       |
+| ldms_metric_user_data_set       |           |           |         |       |
+| ldms_metric_set_u16             |           |           |         |       |
+| ldms_metric_set_u32             |           |           |         |       |
+| ldms_metric_set_float           |           |           |         |       |
+| ldms_metric_set_double          |           |           |         |       |
+| ldms_metric_array_set_str       |           |           |         |       |
+| ldms_metric_array_set_u8        |           |           |         |       |
+| ldms_metric_array_set_u16       |           |           |         |       |
+| ldms_metric_array_set_u32       |           |           |         |       |
+| ldms_metric_array_set_u64       |           |           |         |       |
+| ldms_metric_array_set_float     |           |           |         |       |
+| ldms_metric_array_set_double    |           |           |         |       |
+| ldms_transaction_end            |           |           |         |       |
+| ldms_init_notify_modified       |           |           |         |       |
+| ldms_notify                     |           |           |         |       |
+| ldms_set_new                    |           |           |         |       |
+| ldms_metric_set                 |           |           |         |       |
+| ldms_init                       |           |           |         |       |
+| ldms_version_get                |           |           |         |       |
+| ldms_xprt_put                   |           |           |         |       |
+| ldms_set_t                      |           |           |         |       |
+| ldms_set_hdr                    |           |           |         |       |
+| ldms_mmap_set                   |           |           |         |       |
+| ldms_set_instance_name_get      |           |           |         |       |
+| ldms_set_by_name                |           |           |         |       |
+| ldms_set_put                    |           |           |         |       |
+| ldms_xprt_new_with_auth         |           |           |         |       |
+| ldms_xprt_put                   |           |           |         |       |
+| ldms_set_info_set               |           |           |         |       |
+| ldms_set_info_get               |           |           |         |       |
+| ldms_transaction_timestamp_get  |           |           |         |       |
+| ldms_transaction_duration_get   |           |           |         |       |
+| ldms_set_producer_name_set      |           |           |         |       |
+| ldms_set_is_consistent          |           |           |         |       |
+| **APIs beginning with _ldmsd_** |           |           |         |       |
+| ldmsd_listen_t                  |           |           |         |       |
+| ldmsd_version_get               |           |           |         |       |
+| ldmsd_plugin_set_first          |           |           |         |       |
+| ldmsd_plugin_set_next           |           |           |         |       |
+| ldmsd_get_plugin                |           |           |         |       |
+| ldmsd_set_tree_lock             |           |           |         |       |
+| ldmsd_set_tree_unlock           |           |           |         |       |
+| ldmsd_get_plugin                |           |           |         |       |
+| ldmsd_set_update_hint_get       |           |           |         |       |
+| ldmsd_set_update_hint_set       |           |           |         |       |
+| ldmsd_set_deregister            |           |           |         |       |
+| ldmsd_task_t                    |           |           |         |       |
+| ldmsd_cfg_unlock                |           |           |         |       |
+| ldmsd_log                       |           |           |         |       |
+| ldmsd_loglevel_to_syslog        |           |           |         |       |
+| ldmsd_str_to_loglevel           |           |           |         |       |
+| ldmsd_loglevel_setd             |           |           |         |       |
+| ldmsd_loglevel_get              |           |           |         |       |
+| ldmsd_prdcr_t                   |           |           |         |       |
+| ldmsd_prdcr_set_t               |           |           |         |       |
+| ldmsd_prdcr_first               |           |           |         |       |
+| ldmsd_prdcr_lock                |           |           |         |       |
+| ldmsd_prdcr_unlock              |           |           |         |       |
+| ldmsd_prdcr_set_ref_get         |           |           |         |       |
+| ldmsd_prdcr_next                |           |           |         |       |
+| ldmsd_prdcr_set_find            |           |           |         |       |
+| ldmsd_prdcr_set_ref_put         |           |           |         |       |
+| ldmsd_is_initialized            |           |           |         |       |
+| ldmsd_loglevel_to_str           |           |           |         |       |
+| ldmsd_myhostname_get            |           |           |         |       |
+| ldmsd_inband_cfg_mask_get       |           |           |         |       |
+| ldmsd_inband_cfg_mask_set       |           |           |         |       |
+| ldmsd_inband_cfg_mask_add       |           |           |         |       |
+| ldmsd_inband_cfg_mask_rm        |           |           |         |       |
+| ldmsd_timeval_diff              |           |           |         |       |
+| ldmsd_strgp_close               |           |           |         |       |
+| ldmsd_mm_status                 |           |           |         |       |
+| ldmsd_open_log                  |           |           |         |       |
+| ldmsd_logrotate                 |           |           |         |       |
+| ldmsd_sec_ctxt_get              |           |           |         |       |
+| ldmsd_version_get               |           |           |         |       |
+| ldmsd_set_tree_lock             |           |           |         |       |
+| ldmsd_set_tree_unlock           |           |           |         |       |
+| ldmsd_plugin_set_list_first     |           |           |         |       |
+| ldmsd_plugin_set_list_next      |           |           |         |       |
+| ldmsd_plugin_set_list_find      |           |           |         |       |
+| ldmsd_set_register              |           |           |         |       |
+| ldmsd_task_init                 |           |           |         |       |
+| ldmsd_task_stop                 |           |           |         |       |
+| ldmsd_task_resched              |           |           |         |       |
+| ldmsd_task_start                |           |           |         |       |
+| ldmsd_task_join                 |           |           |         |       |
+| ldmsd_set_info_origin_enum2str  |           |           |         |       |
+| ldmsd_set_info_get              |           |           |         |       |
+| ldmsd_set_info_delete           |           |           |         |       |
+| ldmsd_start_sampler             |           |           |         |       |
+| ldmsd_oneshot_sample            |           |           |         |       |
+| ldmsd_stop_sampler              |           |           |         |       |
+| ldmsd_listen___del              |           |           |         |       |
+| ldmsd_listen_new                |           |           |         |       |
+| ldmsd_cfgobj_new_with_auth      |           |           |         |       |
+| ldmsd_auth_find                 |           |           |         |       |
+| ldmsd_cfgobj_put                |           |           |         |       |
+| ldmsd_cfgobj_unlock             |           |           |         |       |
+| ldmsd_listen_start              |           |           |         |       |
+| ldmsd_auth_new_with_auth        |           |           |         |       |
+| ldmsd_plugins_usage             |           |           |         |       |
+| ldmsd_linfo                     |           |           |         |       |
+| **Other APIs**                  |           |           |         |       |
+| __sampler_set_info_add          |           |           |         |       |
+| __transaction_end_time_get      |           |           |         |       |
+| listen_on_ldms_xprt             |           |           |         |       |
+| usage                           |           |           |         |       |
+| get_ovis_scheduler              |           |           |         |       |
+| release_ovis_scheduler          |           |           |         |       |
+| kpublish                        |           |           |         |       |
+| k_proc                          |           |           |         |       |
+| publish_kernel                  |           |           |         |       |
+| stop_sampler                    |           |           |         |       |
+| plugin_sampler_cb               |           |           |         |       |
+| resched_task                    |           |           |         |       |
+| start_task                      |           |           |         |       |
+| task_cb_fn                      |           |           |         |       |
+| oneshot_sample_cb               |           |           |         |       |
+| OVIS_EVENT_INIT                 |           |           |         |       |
+ 
+**Table abbreviations:** 
+- __Assertion(s)__ : The assertion number(s) for the given option.
+- __Results__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
+
+**Total Assertions:**
+    * **Passed:**
+    * **Failed:**
+    * **Incomplete:** 
+
 </details>
 
 ## Additional LDMS Functionality
@@ -449,19 +463,20 @@ A list of table(s) containing the plugin-specific options and their combinations
 | [[lsdate\| Configuration Options#lsdate]]               | P          |                    |                    |                                               |           |                  | L        |              |           |
 
 **Table abbreviations:** 
-- __Generic__: y,Y- yes, n,N- no.
-- __Tested by__: MC- make check/make installcheck; LT- ldms-test.
 - __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
 - __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
 - __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
 - __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
 - __Test Case__ : Test case name for the given plugin (row).
-
+* **Total Assertions:**
+    * **Passed:**
+    * **Failed:**
+    * **Incomplete:** 
 </details>
 
 <details><summary>ldmsd_controller Commands Table</summary>
 
-| ldmsd_controller Commands                                        | Description                                                                                | Assertion(s) | Pass/Fail/Incomplete |
+| ldmsd_controller Commands                                        | Description                                                                                | Assertion(s) | Results |
 |-----------------------------------------------------------------|--------------------------------------------------------------------------------------------|--------------|----------------------|
 | load                                                            | Load a Plugin                                                                              |              |                      |
 | usage                                                           | Unload a Plugin                                                                            |              |                      |
@@ -511,14 +526,14 @@ A list of table(s) containing the plugin-specific options and their combinations
 
 **Table abbreviations:** 
 - __Assertion(s)__ : The assertion number(s) for the given option.
-- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
+- __Results__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
 - __Blue Text__ : Commands highlighted in blue contain options and clicking on them will redirect you to a table containing their options and combinations to be tested.
 
 </details>
 
 <details><summary>ldmsctl Commands Table</summary>
 
-| LDMS ldmsctl Commands                                        | Description                                                                                | Assertion(s) | Pass/Fail/Incomplete |
+| LDMS ldmsctl Commands                                        | Description                                                                                | Assertion(s) | Results |
 |-----------------------------------------------------------------|--------------------------------------------------------------------------------------------|--------------|----------------------|
 | load                                                            | Load a Plugin                                                                              |              |                      |
 | usage                                                           | Unload a Plugin                                                                            |              |                      |
@@ -568,7 +583,7 @@ A list of table(s) containing the plugin-specific options and their combinations
 
 **Table abbreviations:** 
 - __Assertion(s)__ : The assertion number(s) for the given option.
-- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
+- __Results__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
 - __Blue Text__ : Commands highlighted in blue contain options and clicking on them will redirect you to a table containing their options and combinations to be tested.
 
 </details>
