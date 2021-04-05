@@ -5,7 +5,7 @@
 - [Introduction](#introduction)
   * [Purpose](#purpose)
   * [Objective](#objective)
-- [Test Scope](#test-scope)
+- [Overview](#test-scope)
   * [Factors of Functional Success](#factors-of-functional-test-success)
   * [Limitations, Assumptions and Risks](#limitations-assumptions-and-risks)
 - [Resources](#resources)
@@ -42,7 +42,7 @@ Describe the process to be used to verify that the software components are opera
 ## Objective
 The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development & project team(s) to achieve a high quality software product. This documents plans to test all components and functions associated with the software for future development, updates and successful distributions.
 
-# Test Scope
+# Overview
 - All highlighted plugins (in blue) links will redirect you to the plugin section in the [[Configuration Options]] wiki page. This page contains plugin options and their combinations in table format to be tested. 
 - If a plugin does not have any options, then only the plugin functionality is to be tested. 
 - If the plugin is a sampler without options, then the plugin functionality **and** the base_sampler base class options and it's combinations are to be tested (a table for the base_sampler base class options can be found in the Configuration Options page [[here|Configuration Options#ldms-sampler-base]]).
