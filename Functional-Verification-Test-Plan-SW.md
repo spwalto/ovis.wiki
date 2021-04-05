@@ -84,7 +84,7 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 * The software handles the required amount of load and performs the defined behaviors in this document whiteout any errors or performance issues.
 ## Limitations, Assumptions and Risks
 * Changes to the existing components or new components being added during the testing process.
-* Ambiguous requirements can increase the risk of insufficient coverage of functionality results or risks when input test cases do not reflect actual software usage.
+* Ambiguous requirements can increase the risk of inaccurate functional results or risks when input test cases do not reflect actual software usage.
 * Narrow time frames could increase the risk of bugs appearance during performance script development and testing. 
 
 # Resources
