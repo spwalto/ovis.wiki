@@ -85,7 +85,7 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 ## Limitations, Assumptions and Risks
 * Changes to the existing components or new components being added during the testing process.
 * Ambiguous requirements can increase the risk of inaccurate functional results or risks when input test cases do not reflect actual software usage.
-* Narrow time frames could increase the risk of bugs appearance during performance script development and testing. 
+* Narrow time frames could increase the risk of bugs appearance during script development and testing. 
 
 # Resources
 ## Tools and Services for Testing
