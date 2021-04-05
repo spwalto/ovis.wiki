@@ -26,15 +26,17 @@ Describe the process to be used to verify that the software behaviors meet a spe
 ## Objective
 The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development team and the project team to achieve a high quality software product.
 # Project Scope
+* For any new test case, please provide the description in the [[Definitions]] section. Then add this test case to the test table after the list of test cases and fill out the required fields. 
+* If you would like to test multiple runs, please create a customized table for this test case under [[Runs and Results]].
+ 
 ## Factors of Project Success
 * The software should not include known defects in the critical or high priority categories at the time of the release.
 * The software handles the required amount of load and performs the defined behaviors in this document whiteout any errors or performance issues.
 ## Limitations, Assumptions and Risks
-* The late submission of information or delays in document approval by the Customer.
 * Changes in the requirements for performance testing during the testing process.
 * Ambiguous requirements can increase the risk of insufficient coverage of functionality by performance testing or risks when input test data or test scenario does not reflect actual product requirements or usage.
 * A narrow time frame could increase the risk of bugs appearance during performance script development and testing. 
-* Lack of communication or expectations between the developers and Customer's may lead to incorrect performance testing results.
+* Lack of communication or expectations between the developers may lead to incorrect performance testing results.
 # Resources
 ## Tools and Services For Testing
 | Tool                    | Additional Notes                                                  |
@@ -62,7 +64,8 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 5. Unit test time for large JSON string parsing.
 6. Time to store 10000 set instances to CSV, or any other storage plugin.
 7. Time to stop (without kill -9) L1 + 100 L0 configurations.
-8. Time for ldms_ls in assorted modes (wide variety of queries to an L1, to an L0) with a given sampler node configuration.
+8. Time for ldms_ls in assorted modes (wide variety of queries to an L1, to an L0) with a given sampler node configuration.s
+9. And more....
 
 | Test # | Test Case Name                    | Part of System | Plugins Used | Config. Requirements | Transport Plugins | Purpose |
 |--------|-----------------------------------|----------------|--------------|----------------------|-------------------|---------|
