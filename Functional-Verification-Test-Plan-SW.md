@@ -8,6 +8,9 @@
 - [Project Scope](#project-scope)
   * [Factors of Project Success](#factors-of-project-success)
   * [Limitations, Assumptions and Risks](#limitations-assumptions-and-risks)
+- [Resources](#resources)
+  * [Tools and Services for Testing](#tools-and-services-for-testing)
+  * [Deliverables](#deliverables)
 - [LDMSD](#LDMSD)
   * [Platforms](#platforms)
   * [Plugins](#plugins)
@@ -81,6 +84,25 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 * Narrow time frames could increase the risk of bugs appearance during performance script development and testing. 
 # LDMSD
 All components and functional testing related to LDMSD are in this section.
+# Resources
+## Tools and Services for Testing
+| Tool                    | Additional Notes                                                  |
+|-------------------------|-------------------------------------------------------------------|
+| SNL & OHPC Clusters     | Clusters in which certain performance tests will take place       |
+| SNL internet connection | To perform the tests on the required platforms and clusters       |
+| Jenkins                 | Testing tool for executing performance scripts and review results |
+| Test Scripts            | Bash scripts for functional tests                                 |
+
+## Deliverables
+| Title                          | Party    | Frequency                              | Delivery method |
+|--------------------------------|----------|----------------------------------------|-----------------|
+| Test Plan                      | LDMS     | Once before testing                    | github          |
+| Scenario Functional testing    | LDMS/OGC | When notified of new version release   | github          |
+| Bug Reports                    |          | After bug detection/functional testing | github/email    |
+| Reports on testing results     |          | After every test                       | github/email    |
+| Assertion Results              |          | After all tests                        | github          |
+| Source code of testing scripts |          | After all tests                        | github/email    |
+
 ## Plugins
 
 ### Samplers
