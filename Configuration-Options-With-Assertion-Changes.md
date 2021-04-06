@@ -896,123 +896,120 @@ To better understand these option tables, it is highly encouraged to read throug
   <summary>ldms_sampler_base</summary>
 
 Use the following two tables (**Sampler** and **ldms_sampler_base** Options) to generate the list of sampler test cases of the ldms_sampler_base option combinations.
-| Sampler             | Test Case        | Results | Description |
-|---------------------|------------------|---------|-------------|
-| app_sampler         |                  |         |             |
-| appinfo             |                  |         |             |
-| aries_mmr           |                  |         |             |
-| array_example       |                  |         |             |
-| clock               |                  |         |             |
-| cray_power_sampler  |                  |         |             |
-| cray_system_sampler |                  |         |             |
-| dstat               |                  |         |             |
-| filesingle          |                  |         |             |
-| generic_sampler     |                  |         |             |
-| grp_test            |                  |         |             |
-| hello_sampler       |                  |         |             |
-| ibm_occ             |                  |         |             |
-| ibnet               |                  |         |             |
-| job_info            |                  |         |             |
-| kgnilnd             |                  |         |             |
-| jobid               |                  |         |             |
-| edac                |                  |         |             |
-| lnet_stats          |                  |         |             |
-| loadavg             |                  |         |             |
-| lustre2_client      |                  |         |             |
-| llnl-lustre-*       |                  |         |             |
-| meminfo             |                  |         |             |
-| msr_interlagos      |                  |         |             |
-| opa2                |                  |         |             |
-| papi_sampler        |                  |         |             |
-| perfevent           |                  |         |             |
-| procdiskstats       |                  |         |             |
-| procinterrupts      |                  |         |             |
-| procnetdev          |                  |         |             |
-| procnfs             |                  |         |             |
-| procstat            |                  |         |             |
-| sampler_atasmart    |                  |         |             |
-| shm                 |                  |         |             |
-| slurm_sampler       |                  |         |             |
-| switchx             |                  |         |             |
-| switchx_eth         |                  |         |             |
-| synthetic           |                  |         |             |
-| sysclassib          |                  |         |             |
-| syspapi             |                  |         |             |
-| test_sampler        |                  |         |             |
-| tx2mon              |                  |         |             |
-| variable            |                  |         |             |
-| vmstat              |                  |         |             |
-| **sampler**         | job_end=\<name\> |         |             |
+| Sampler             | Test Case | Assertion | Results | Description |
+|---------------------|-----------|-----------|---------|-------------|
+| app_sampler         |           |           |         |             |
+| appinfo             |           |           |         |             |
+| aries_mmr           |           |           |         |             |
+| array_example       |           |           |         |             |
+| clock               |           |           |         |             |
+| cray_power_sampler  |           |           |         |             |
+| cray_system_sampler |           |           |         |             |
+| dstat               |           |           |         |             |
+| filesingle          |           |           |         |             |
+| generic_sampler     |           |           |         |             |
+| grp_test            |           |           |         |             |
+| hello_sampler       |           |           |         |             |
+| ibm_occ             |           |           |         |             |
+| ibnet               |           |           |         |             |
+| job_info            |           |           |         |             |
+| kgnilnd             |           |           |         |             |
+| jobid               |           |           |         |             |
+| edac                |           |           |         |             |
+| lnet_stats          |           |           |         |             |
+| loadavg             |           |           |         |             |
+| lustre2_client      |           |           |         |             |
+| llnl-lustre-*       |           |           |         |             |
+| meminfo             |           |           |         |             |
+| msr_interlagos      |           |           |         |             |
+| opa2                |           |           |         |             |
+| papi_sampler        |           |           |         |             |
+| perfevent           |           |           |         |             |
+| procdiskstats       |           |           |         |             |
+| procinterrupts      |           |           |         |             |
+| procnetdev          |           |           |         |             |
+| procnfs             |           |           |         |             |
+| procstat            |           |           |         |             |
+| sampler_atasmart    |           |           |         |             |
+| shm                 |           |           |         |             |
+| slurm_sampler       |           |           |         |             |
+| switchx             |           |           |         |             |
+| switchx_eth         |           |           |         |             |
+| synthetic           |           |           |         |             |
+| sysclassib          |           |           |         |             |
+| syspapi             |           |           |         |             |
+| test_sampler        |           |           |         |             |
+| tx2mon              |           |           |         |             |
+| variable            |           |           |         |             |
+| vmstat              |           |           |         |             |
 
-
-Use the following table as a guide to create the correct test cases and identify any test failures. 
-
-| ldms_sampler_base Options                                         | Assertion | Results | Description |
-|-------------------------------------------------------------------|-----------|---------|-------------|
-| schema=\<schema\>                                                 |           |         |             |
-| component_id=\<compid\>                                           |           |         |             |
-| job_set=\<name\>                                                  |           |         |             |
-| job_id=\<name\>                                                   |           |         |             |
-| app_id=\<name\>                                                   |           |         |             |
-| job_start=\<name\>                                                |           |         |             |
-| job_end=\<name\>                                                  |           |         |             |
-| schema; component_id                                              |           |         |             |
-| schema; job_set                                                   |           |         |             |
-| schema; job_id                                                    |           |         |             |
-| schema; app_id                                                    |           |         |             |
-| schema; job_start                                                 |           |         |             |
-| schema; job_end                                                   |           |         |             |
-| component_id; job_set                                             |           |         |             |
-| component_id; job_id                                              |           |         |             |
-| component_id; app_id                                              |           |         |             |
-| component_id; job_start                                           |           |         |             |
-| component_id; job_end                                             |           |         |             |
-| job_set; job_id                                                   |           |         |             |
-| job_set; app_id                                                   |           |         |             |
-| job_set; job_start                                                |           |         |             |
-| job_set; job_end                                                  |           |         |             |
-| job_id; app_id                                                    |           |         |             |
-| job_id; job_start                                                 |           |         |             |
-| job_id; job_end                                                   |           |         |             |
-| app_id; job_start                                                 |           |         |             |
-| app_id; job_end                                                   |           |         |             |
-| job_start; job_end                                                |           |         |             |
-| schema; component_id; job_set                                     |           |         |             |
-| schema; component_id; job_id                                      |           |         |             |
-| schema; component_id; app_id                                      |           |         |             |
-| schema; component_id; job_start                                   |           |         |             |
-| schema; component_id; job_end                                     |           |         |             |
-| component_id; job_set; job_id                                     |           |         |             |
-| component_id; job_set; app_id                                     |           |         |             |
-| component_id; job_set; job_start                                  |           |         |             |
-| component_id; job_set; job_end                                    |           |         |             |
-| job_set; job_id; app_id                                           |           |         |             |
-| job_set; job_id; job_start                                        |           |         |             |
-| job_set; job_id; job_end                                          |           |         |             |
-| job_id; app_id; job_start                                         |           |         |             |
-| job_id; app_id; job_end                                           |           |         |             |
-| app_id; job_start; job_end                                        |           |         |             |
-| schema; component_id; job_set; job_id                             |           |         |             |
-| schema; component_id; job_set; app_id                             |           |         |             |
-| schema; component_id; job_set; job_start                          |           |         |             |
-| schema; component_id; job_set; job_end                            |           |         |             |
-| component_id; job_set; job_id; app_id                             |           |         |             |
-| component_id; job_set; job_id; job_start                          |           |         |             |
-| component_id; job_set; job_id; job_end                            |           |         |             |
-| job_set; job_id; app_id; job_start                                |           |         |             |
-| job_set; job_id; app_id; job_end                                  |           |         |             |
-| job_id; app_id; job_start; job_end                                |           |         |             |
-| schema; component_id; job_set; job_id; app_id                     |           |         |             |
-| schema; component_id; job_set; job_id; job_start                  |           |         |             |
-| schema; component_id; job_set; job_id; job_end                    |           |         |             |
-| component_id; job_set; job_id; app_id; job_start                  |           |         |             |
-| component_id; job_set; job_id; app_id; job_end                    |           |         |             |
-| job_set; job_id; app_id; job_start; job_end                       |           |         |             |
-| schema; component_id; job_set; job_id; app_id; job_start          |           |         |             |
-| schema; component_id; job_set; job_id; app_id; job_end            |           |         |             |
-| component_id; job_set; job_id; app_id; job_start; job_end         |           |         |             |
-| schema; component_id; job_set; job_id; app_id; job_start; job_end |           |         |             |
-
+Use the table **below** to test the ldms_sampler_base options and their combinations for each sampler listed in the **above** table.
+| ldms_sampler_base Options                                         | Assertion | Results | Notes |
+|-------------------------------------------------------------------|-----------|---------|-------|
+| schema=\<schema\>                                                 |           |         |       |
+| component_id=\<compid\>                                           |           |         |       |
+| job_set=\<name\>                                                  |           |         |       |
+| job_id=\<name\>                                                   |           |         |       |
+| app_id=\<name\>                                                   |           |         |       |
+| job_start=\<name\>                                                |           |         |       |
+| job_end=\<name\>                                                  |           |         |       |
+| schema; component_id                                              |           |         |       |
+| schema; job_set                                                   |           |         |       |
+| schema; job_id                                                    |           |         |       |
+| schema; app_id                                                    |           |         |       |
+| schema; job_start                                                 |           |         |       |
+| schema; job_end                                                   |           |         |       |
+| component_id; job_set                                             |           |         |       |
+| component_id; job_id                                              |           |         |       |
+| component_id; app_id                                              |           |         |       |
+| component_id; job_start                                           |           |         |       |
+| component_id; job_end                                             |           |         |       |
+| job_set; job_id                                                   |           |         |       |
+| job_set; app_id                                                   |           |         |       |
+| job_set; job_start                                                |           |         |       |
+| job_set; job_end                                                  |           |         |       |
+| job_id; app_id                                                    |           |         |       |
+| job_id; job_start                                                 |           |         |       |
+| job_id; job_end                                                   |           |         |       |
+| app_id; job_start                                                 |           |         |       |
+| app_id; job_end                                                   |           |         |       |
+| job_start; job_end                                                |           |         |       |
+| schema; component_id; job_set                                     |           |         |       |
+| schema; component_id; job_id                                      |           |         |       |
+| schema; component_id; app_id                                      |           |         |       |
+| schema; component_id; job_start                                   |           |         |       |
+| schema; component_id; job_end                                     |           |         |       |
+| component_id; job_set; job_id                                     |           |         |       |
+| component_id; job_set; app_id                                     |           |         |       |
+| component_id; job_set; job_start                                  |           |         |       |
+| component_id; job_set; job_end                                    |           |         |       |
+| job_set; job_id; app_id                                           |           |         |       |
+| job_set; job_id; job_start                                        |           |         |       |
+| job_set; job_id; job_end                                          |           |         |       |
+| job_id; app_id; job_start                                         |           |         |       |
+| job_id; app_id; job_end                                           |           |         |       |
+| app_id; job_start; job_end                                        |           |         |       |
+| schema; component_id; job_set; job_id                             |           |         |       |
+| schema; component_id; job_set; app_id                             |           |         |       |
+| schema; component_id; job_set; job_start                          |           |         |       |
+| schema; component_id; job_set; job_end                            |           |         |       |
+| component_id; job_set; job_id; app_id                             |           |         |       |
+| component_id; job_set; job_id; job_start                          |           |         |       |
+| component_id; job_set; job_id; job_end                            |           |         |       |
+| job_set; job_id; app_id; job_start                                |           |         |       |
+| job_set; job_id; app_id; job_end                                  |           |         |       |
+| job_id; app_id; job_start; job_end                                |           |         |       |
+| schema; component_id; job_set; job_id; app_id                     |           |         |       |
+| schema; component_id; job_set; job_id; job_start                  |           |         |       |
+| schema; component_id; job_set; job_id; job_end                    |           |         |       |
+| component_id; job_set; job_id; app_id; job_start                  |           |         |       |
+| component_id; job_set; job_id; app_id; job_end                    |           |         |       |
+| job_set; job_id; app_id; job_start; job_end                       |           |         |       |
+| schema; component_id; job_set; job_id; app_id; job_start          |           |         |       |
+| schema; component_id; job_set; job_id; app_id; job_end            |           |         |       |
+| component_id; job_set; job_id; app_id; job_start; job_end         |           |         |       |
+| schema; component_id; job_set; job_id; app_id; job_start; job_end |           |         |       |
+| Default (no option is set)                                        |           |         |       |
 * _Where each option ending with \";" is set in the configuration file._
 * **Total Assertions:**
     * **Passed:**
@@ -1757,7 +1754,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 ### udata_regex
 | udata_regex Options | ldmsctl   |         |             | ldmsd_controller |         |            |
 |---------------------|-----------|---------|-------------|------------------|---------|------------|
-|                     | Assertion | Results | Description | Assertion        | Results | Descripton |
+|                     | Assertion | Results | Description | Assertion        | Results |Description |
 | incr=_" incr"_      |           |         |             |                  |         |            |
 | Default (not set)   |           |         |             |                  |         |            |
 
