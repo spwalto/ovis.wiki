@@ -9,7 +9,7 @@
   * [Factors of Functional Success](#factors-of-functional-test-success)
   * [Limitations, Assumptions and Risks](#limitations-assumptions-and-risks)
 - [Resources](#resources)
-  * [Tools and Services for Testing](#tools-and-services-for-testing)
+  * [Testing Tools, Services and Architecture](#testing-tools-services-and-architecture)
   * [Deliverables](#deliverables)
 - [LDMSD](#LDMSD)
   * [Platforms](#platforms)
@@ -38,9 +38,9 @@
 # Introduction
 Test plan for all plugins associated with the software samplers, storages, transports, etc. across various platforms. This document verifies the functionality of the software. The test cases defined run daemons that execute all LDMS plugins and their specific option combinations.
 ## Purpose
-Describe the process to be used to verify that the software components are operating and functioning as defined in their man pages. 
+The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development & project team(s) to achieve a high quality software product.  
 ## Objective
-The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development & project team(s) to achieve a high quality software product. This documents plans to test all components and functions associated with the software for future development, updates and successful distributions.
+Describe the process to be used to verify that the software components are operating and functioning as defined in their man pages. This documents plans to test all components and functions associated with the software for future development, updates and successful distributions.
 
 # Overview
 - All highlighted plugins (in blue) links will redirect you to the plugin section in the [[Configuration Options]] wiki page. This page contains plugin options and their combinations in table format to be tested. 
@@ -88,11 +88,11 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 * Narrow time frames could increase the risk of bugs appearance during script development and testing. 
 
 # Resources
-## Tools and Services for Testing
-| Tool/Service            | Additional Notes                                                     |
+## Testing Tools, Services and Architecture
+* Below contains information about where these tests will be performed and what tools will be used to perform them.
+
+| Tools Used              | Additional Notes                                                     |
 |-------------------------|----------------------------------------------------------------------|
-| SNL & OHPC Clusters     | Clusters in which certain functional tests will take place.          |
-| SNL internet connection | To perform the tests on the required platforms and clusters          |
 | Jenkins                 | Testing tool for executing test scripts and reviewing results        |
 | GNU Make                | Tool used for testing the software components. Used in test scripts. |
 | Test Scripts            | Source code used for the functional tests.                           |
@@ -187,7 +187,7 @@ All components and functional testing related to LDMSD are in this section.
 
 <details><summary>Stores Table</summary>
 
-| Platform    | Status       | [[store_csv\| Configuration Options#store_csv]] | [[store_flatfile\| Configuration Options#store_flatfile]] | [[store_function_csv\| Configuration Options#store_function_csv]] | [[store_sos\| Configuration Options#store_sos]] | [[store_rabbitv3\| Configuration Options#store_rabbitkw]] | [[store_rabbitkw\| Configuration Options#store_rabbiv3]] | [[store_app\| Configuration Options#store_app]] | [[store_slurm\| Configuration Options#store_slurm]] |
+| Platform    | Status       | [[store_csv\| Configuration Options#store_csv]] | [[store_flatfile\| Configuration Options#store_flatfile]] | [[store_function_csv\| Configuration Options#store_function_csv]] | [[store_sos\| Configuration Options#store_sos]] | [[store_rabbitv3\| Configuration Options#store_rabbitv3]] | [[store_rabbitkw\| Configuration Options#store_rabbitkw]] | [[store_app\| Configuration Options#store_app]] | [[store_slurm\| Configuration Options#store_slurm]] |
 |-------------|--------------|-------------------------------------------------|-----------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------|-----------------------------------------------------------|----------------------------------------------------------|-------------------------------------------------|-----------------------------------------------------|
 | cle7/xc     | loads        |                                                 |                                                           |                                                                   |                                                 |                                                           |                                                          |                                                 |                                                     |
 |             | runs         |                                                 |                                                           |                                                                   |                                                 |                                                           |                                                          |                                                 |                                                     |
