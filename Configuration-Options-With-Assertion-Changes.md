@@ -24,7 +24,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [appinfo](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/appinfo.c)
 | Options for \<metric type\>                                                      | Assertion | Results | Description  |
@@ -40,7 +40,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [aries_mmr](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/aries_mmr/Plugin_aries_mmr.man) 
 | Options                | Assertion | Results | Description  |
@@ -51,7 +51,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 ## array_example
 * TODO 
 
@@ -78,7 +78,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [cray_system_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_cray_system_sampler_variants.man)
 ### cray_gemini_r_sampler
@@ -99,7 +99,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### cray_aries_r_sampler
 | Options ```<namespace>```                   | hsn_metrics_type=0; off_```<namespace>```=0 | hsn_metrics_type=1; off_```<namespace>```=0 | hsn_metrics_type=2; off_```<namespace>```=0 | hsn_metrics_type=0; off_```<namespace>```=1 | hsn_metrics_type=1; off_```<namespace>```=1 | hsn_metrics_type=2; off_```<namespace>```=1 | Assertion | Description |
@@ -119,7 +119,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [dstat](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/dstat/Plugin_dstat.man)
 | Options                      | \<bool> =  | Assertion | Results | Notes |
@@ -332,7 +332,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [edac](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/llnl/Plugin_edac.man)
 | Options               | max_mc=2 | max_csrow=4 | Assertion | Description |
@@ -343,7 +343,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [filesingle](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/filesingle/Plugin_filesingle.man)
 | Options \[timing\]                  | Assertion | Results | Description  |
@@ -357,7 +357,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [generic_sampler](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/generic_sampler.c)
 | Options                                 | Assertion | Results | Description  |
@@ -373,7 +373,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [grp_test (i.e. setgroup)](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
 | setgroup_add                          | setgroup_mod=```<interval, offset>``` | setgroup_rm | set_group_ins | producer=```<PRODUCER>``` | interval=10000000 | interval=15000000 | interval=20000000 usec | Assertion | Description |
@@ -393,7 +393,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [hello_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/hello_stream/Plugin_hello_sampler.man)
 * There are no options for this sampler other than the base class configuration attributes. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
@@ -432,7 +432,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [kgnilnd](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/kgnilnd/Plugin_kgnilnd.man)
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class.  Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
@@ -493,7 +493,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [lustre2_client](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_lustre2_client.man)
 | Options                                                                | Assertion | Results | Description |
@@ -511,7 +511,7 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## llnl-lustre-*
 * TODO
@@ -544,7 +544,7 @@ _* Each option ending in \";" is set in the configuration file._
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [opa2](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_opa2.man)
 | Options                            | Assertion | Results | Description |
@@ -557,7 +557,7 @@ _* Each option ending in \";" is set in the configuration file._
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [papi_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_papi_sampler.man)
 | Options                              | Assertion | Results | Description  |
@@ -575,7 +575,7 @@ _* Each option ending in \";" is set in the configuration file._
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [perfevent](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_perfevent.man)
 * **This sampler is retired and used for experimental purposes.**
@@ -595,7 +595,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 | Options action=add; id=1       | type=0 | type=1 | type=2 | type=3 | type=4 | type=5 | type=6 | type=7 | type=8 | action=init | action=ls | action=del metricname=\<string\> | Assertion(s) |
 |--------------------------------|--------|--------|--------|--------|--------|--------|--------|--------|--------|-------------|-----------|----------------------------------|--------------|
@@ -610,7 +610,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 | Options action=add; id=2       | action=init | action=ls | action=del metricname=\<string\> | Assertion(s) |
 |--------------------------------|-------------|-----------|----------------------------------|--------------|
@@ -625,7 +625,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 | Options action=add; id=3         | action=init | action=ls | action=del metricname=\<string\> | pid=0 and cpu=-1 | pid=0 and cpu>= 0 | pid>0 and cpu>=0 | pid=-1 and cpu>=0 | pid=-1 and cpu=-1 | Assertion |
 |----------------------------------|-------------|-----------|----------------------------------|------------------|-------------------|------------------|-------------------|-------------------|-----------|
@@ -670,7 +670,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 | Options action=add; id=4 add "raw" id value | action=init | action=ls | action=del metricname=\<string\> | Assertion(s) |
 |---------------------------------------------|-------------|-----------|----------------------------------|--------------|
@@ -685,7 +685,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 | Options action=add; id=5       | action=init | action=ls | action=del metricname=\<string\> | Assertion(s) |
 |--------------------------------|-------------|-----------|----------------------------------|--------------|
@@ -700,7 +700,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions of perfevent:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [procdiskstats](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_procdiskstats.man)
 * **This sampler is retired and used for experimental purposes.**
@@ -712,7 +712,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [procinterrupts](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/procinterrupts/Plugin_procinterrupts.man)
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
@@ -728,7 +728,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [sampler_atasmart](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_sampler_atasmart.man)
 * **This sampler is retired and used for experimental purposes.**
@@ -740,7 +740,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [shm](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_shm_sampler.man)
 * **This sampler is retired and used for experimental purposes.**
@@ -776,7 +776,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [slurm_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_slurm_sampler.man)
 | Options                       | STREAM=NAME | MAX_JOBS=1:5:20 | MAX_TASKS=1:10:30 | Assertion(s) | Description  |
@@ -794,7 +794,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [switchx](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/switchx.c)
 * **This sampler is retired and used for experimental purposes.**
@@ -807,7 +807,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 
 ## [switchx_eth](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/switchx_eth.c)
@@ -821,7 +821,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [sysclassib](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_sysclassib.man)
 | Options                               | Assertion | Results | Description |
@@ -839,7 +839,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [syspapi](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_syspapi_sampler.man)
 | Options                                           | cfg_file=PATH | events=PAPI_TOT_INS | events=PAPI_TOT_CYC | Assertion(s) | Description  |
@@ -856,7 +856,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [tx2mon](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/tx2mon/Plugin_tx2mon.man)
 | Options                   | array=1 | auto-schema=1 | extra=1 | array=0 | auto=schema=0 | extra=0 | Assertion(s) | Description |
@@ -873,7 +873,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [variable](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/variable/Plugin_variable.man)
 | Options                                 | Assertion | Results | Description |
@@ -885,7 +885,7 @@ To better understand these option tables, it is highly encouraged to read throug
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [vmstat](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/vmstat/Plugin_vmstat.man)
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
@@ -1014,7 +1014,7 @@ Use the table **below** to test the ldms_sampler_base options and their combinat
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 </details>
 
@@ -1077,7 +1077,7 @@ Use the table **below** to test the ldms_sampler_base options and their combinat
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [store_flatfile](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/store_flatfile/Plugin_store_flatfile.man)
 | Options                             | Assertion | Results | Description |
@@ -1094,7 +1094,7 @@ Use the table **below** to test the ldms_sampler_base options and their combinat
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [store_function_csv](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_function_csv.man)
 | Options            | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Assertions |
@@ -1128,7 +1128,7 @@ Use the table **below** to test the ldms_sampler_base options and their combinat
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [store_sos](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
 | Options                             | Assertion | Results | Description |
@@ -1145,7 +1145,7 @@ Use the table **below** to test the ldms_sampler_base options and their combinat
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [store_rabbitkw](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitkw.man)
 
@@ -1245,7 +1245,7 @@ Use the table **below** to test the ldms_sampler_base options and their combinat
 * **Total Assertions for store_rabbitkw:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [store_rabbitv3](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitv3.man)
 | Options                                                                                                 | Assertion | Results | Description |
@@ -1297,7 +1297,7 @@ Use the table **below** to test the ldms_sampler_base options and their combinat
 * **Total Assertions for store_rabbitv3:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [store_app](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_app.man)
 | Options                | Assertion | Results | Description |
@@ -1340,7 +1340,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [naive](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_naive.man)
 | Options                        | Assertion | Results | Description |
@@ -1354,7 +1354,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [none](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_none.man)
 | Options                       | Assertion | Results | Description |
@@ -1366,49 +1366,51 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [ovis](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_ovis.man)
-| Options                                               | secretword=ovisauthone | secretword=ldmstest | secretword=ldms (this should be Xfail) | Assertion(s) | Description  |
-|-------------------------------------------------------|------------------------|---------------------|----------------------------------------|--------------|--------------|
-| -A conf=\<PATH\>                                      |                        |                     |                                        |              |              |
-| export LDMS_AUTH_FILE=\<PATH\>                        |                        |                     |                                        |              |              |
-| $HOME/.ldmsauth.conf (e.g. /etc/password/..)          |                        |                     |                                        |              |              |
-| $SYSCONFIGDIR/ldmsauth.conf (e.g. /etc/ldmsauth.conf) |                        |                     |                                        |              |              |
+| Options                                                 | secretword=ldmstest | Results | Assertion(s) | Description |
+|---------------------------------------------------------|---------------------|---------|--------------|-------------|
+| -A conf=\<PATH\>                                        |                     |         |              |             |
+| LDMS_AUTH_FILE=\<PATH\>                                 |                     |         |              |             |
+| $HOME/.ldmsauth.conf (e.g. /etc/password/ldmsauth.conf) |                     |         |              |             |
+| $SYSCONFIGDIR/ldmsauth.conf (e.g. /etc/ldmsauth.conf)   |                     |         |              |             |
+| Default (-A conf not set)                               |                     |         |              |             |
+
 
 # Additional LDMSD Configurations
 
 ## [failover](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_failover.man)
-| Options                                          | USEC=1500000; FLOAT=3; auto_switch=0 | USEC=2000000; FLOAT=1; auto_switch=0 | USEC=2500000; FLOAT=2.5; auto_switch=0 | USEC=1500000; FLOAT=3; auto_switch=0 | USEC=2000000; FLOAT=1; auto_switch=0 | USEC=2500000; FLOAT=2.5; auto_switch=0 | Assertion(s) |
-|--------------------------------------------------|--------------------------------------|--------------------------------------|----------------------------------------|--------------------------------------|--------------------------------------|----------------------------------------|--------------|
-| peer_name=\<NAME>                                |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| interval=\<USEC>                                 |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| timout_factor=\<FLOAT>                           |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| auto_switch=\<0/1>                               |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| peer_name; interval                              |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| peer_name; timeout_factor                        |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| peer_name; auto_switch                           |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| interval; timeout_factor                         |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| interval; auto_switch                            |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| timout_factor; auto_switch                       |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| peer_name; interval; timeout_factor              |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| peer_name; interval; auto_switch                 |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| interval; timeout_factor; auto_switch            |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| peer_name; interval; timeout_factor; auto_switch |                                      |                                      |                                        |                                      |                                      |                                        |              |
-| Default (nothing is set)                         |                                      |                                      |                                        |                                      |                                      |                                        |              |
+| Options                                          | USEC=slow; FLOAT=3; auto_switch=0 | USEC=med; FLOAT=1; auto_switch=0 | USEC=fast; FLOAT=2.5; auto_switch=0 | USEC=slow; FLOAT=3; auto_switch=1 | USEC=med; FLOAT=1; auto_switch=1 | USEC=fast; FLOAT=2.5; auto_switch=1 | Assertion(s) |
+|--------------------------------------------------|-----------------------------------|----------------------------------|-------------------------------------|-----------------------------------|----------------------------------|-------------------------------------|--------------|
+| peer_name=\<NAME>                                |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| interval=\<USEC>                                 |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| timout_factor=\<FLOAT>                           |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| auto_switch=\<0/1>                               |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| peer_name; interval                              |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| peer_name; timeout_factor                        |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| peer_name; auto_switch                           |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| interval; timeout_factor                         |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| interval; auto_switch                            |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| timout_factor; auto_switch                       |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| peer_name; interval; timeout_factor              |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| peer_name; interval; auto_switch                 |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| interval; timeout_factor; auto_switch            |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| peer_name; interval; timeout_factor; auto_switch |                                   |                                  |                                     |                                   |                                  |                                     |              |
+| Default (nothing is set)                         |                                   |                                  |                                     |                                   |                                  |                                     |              |
 
 * _Where each option ending with \";" is set in the configuration file._
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [setgroup](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
 * This configuration is tested with the plugin sampler - [grp_test](#grp_test) from above. Please refer to this for the configuration option combinations.
 ## [ldmsctl](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
 <details><summary>ldmsctl Options</summary>
 
-| ldmsctl Command Options                                            | Assertion   | Pass/Fail/Incomplete | Description |
+| ldmsctl Command Options                                            | Assertion   | Pass/Fail/Skipped | Description |
 |-----------------------------------------------------------------------|-------------|----------------------|-------------|
 | --xprt _"XPRT"_                                                       |             |                      |             |
 | -a _"AUTH"_ \| --auth _" AUTH"_                                       |             |                      |             |
@@ -1442,13 +1444,13 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 </details>
 
 ## [ldmsd_controller](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_controller.man)
 <details><summary>Controller Options</summary>
 
-| ldmsd_controller Command Options                                            | Assertion   | Pass/Fail/Incomplete | Description |
+| ldmsd_controller Command Options                                            | Assertion   | Pass/Fail/Skipped | Description |
 |-----------------------------------------------------------------------|-------------|----------------------|-------------|
 | --xprt _"XPRT"_                                                       |             |                      |             |
 | -a _"AUTH"_ \| --auth _" AUTH"_                                       |             |                      |             |
@@ -1482,7 +1484,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions of ldmsctl:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 </details>
 
 ## ctl & controller Options
@@ -1537,7 +1539,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### start 
 | start Options                                | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1550,7 +1552,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### auth_add
 | auth_add Options | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1564,7 +1566,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### listen
 | listen Options                  | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1578,7 +1580,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### prdcr_add
 | prdcr_add Options                      | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1592,7 +1594,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### prdcr_start
 | prdcr_start Options          | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1606,7 +1608,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### prdcr_start_regex
 | prdcr_start_regex Options    | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1619,7 +1621,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### prdcr_status
 | prdcr_status Options   | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1631,7 +1633,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### updtr_add
 | updtr_add Options                                                                  | ldmsctl   |         |             | ldmsd_controller |         |             |
@@ -1677,7 +1679,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### updtr_match_add
 | updtr_match_add Options | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1689,7 +1691,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### updtr_match_del
 | updtr_match_del Options | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1701,7 +1703,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### updtr_start
 | updtr_start Options                      | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1715,7 +1717,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### strgp_add
 | strgp_add Options    | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1726,7 +1728,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### strgp_stop
 | strgp_stop Options     | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1737,7 +1739,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### strgp_status
 | strgp_status Options   | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1749,7 +1751,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ### udata_regex
 | udata_regex Options | ldmsctl   |         |             | ldmsd_controller |         |            |
@@ -1761,7 +1763,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions of ldmsctl:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
 
 ## [lsdate](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/lsdate.man)
 | Options   | Assertion | Results | Description |
@@ -1772,4 +1774,4 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
-    * **Incomplete:** 
+    * **Skipped:** 
