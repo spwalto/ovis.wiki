@@ -52,10 +52,12 @@ The purpose of the test plan is to formalize the testing process, plans and appr
 ## Tools and Services For Testing
 | Tool                    | Additional Notes                                                  |
 |-------------------------|-------------------------------------------------------------------|
-| SNL & OHPC Clusters     | Clusters in which certain performance tests will take place       |
-| SNL internet connection | To perform the tests on the required platforms and clusters       |
+| ldms-test/tada          | Test infrastructure to perform the tests                          |
+| Docker                  | Container tool to execute the performance tests                   |
+| Github                  | To report and record testing results and modify test scripts      |
 | Jenkins                 | Testing tool for executing performance scripts and review results |
-| Performance Scripts     | To execute performance tests                                      |
+| Performance Scripts     | Write performance tests                                           |
+
 ## Deliverables
 | Title                          | Party    | Frequency                              | Delivery method |
 |--------------------------------|----------|----------------------------------------|-----------------|
@@ -139,7 +141,6 @@ _**Table abbreviations:**_
 |                     | 2      |            |            |          |     |     |          |
 |                     | ...    |            |            |          |     |     |          |
 | clock               |        |            |            |          |     |     |          |
-|                     |        |            |            |          |     |     |          |
 | cray_power_sampler  |        |            |            |          |     |     |          |
 | cray_system_sampler |        |            |            |          |     |     |          |
 | dstat               |        |            |            |          |     |     |          |
