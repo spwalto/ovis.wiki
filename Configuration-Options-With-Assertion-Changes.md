@@ -5,7 +5,7 @@ This page contains the **option combinations for the sampler, store and authenti
 - All bolded text in the tables should be tested as **expected failures** (e.g. **Xfail**)
 - All highlighted plugins (in blue) are links to the manpage or source code related to that plugin.
 
-**Table abbreviations:** 
+**Table Columns:** 
   - __Assertion(s)__: Number of the assertion(s) used for each test case (option combination(s)).
   - __Results__: Results for each assertion. For every table without a specified **"Results"** column, please input **F, P, S or XF** for **failed, passed, skipped, expected failure**.
   - __Description__: This can contain the assertion description or notes about the assertion results or test case.
@@ -339,10 +339,13 @@ This page contains the **option combinations for the sampler, store and authenti
     * **Skipped:** 
 
 ## [edac](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/llnl/Plugin_edac.man)
-| Options               | max_mc=2 | max_csrow=4 | Assertion | Description |
-|-----------------------|----------|-------------|-----------|-------------|
-| max_csrow=<max_csrow> |          |             |           |             |
-| max_mc=<max_mc>       |          |             |           |             |
+| Options               | Assertion | Results | Description |
+|-----------------------|-----------|---------|-------------|
+| max_csrow=<max_csrow> |           |         |             |
+| max_mc=<max_mc>       |           |         |             |
+| max_csrow; max_mc     |           |         |             |
+| Default               |           |         |             |
+* _Where each option ending in \";" is set in the configuration file._
 
 * **Total Assertions:**
     * **Passed:**
@@ -350,7 +353,7 @@ This page contains the **option combinations for the sampler, store and authenti
     * **Skipped:** 
 
 ## [filesingle](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/filesingle/Plugin_filesingle.man)
-| Options \[timing\]                  | Assertion | Results | Description  |
+| Options ```[timing]```              | Assertion | Results | Description  |
 |-------------------------------------|-----------|---------|--------------|
 | conf=<metric_definitions> timing=0  |           |         |              |
 | conf=<metric_definitions> timing=2  |           |         |              |
@@ -1330,6 +1333,7 @@ Use the table **below** to test the ldms_sampler_base options and their combinat
 | log = \<logpath>                 |           |         |             |
 | port; log                        |           |         |             |
 | Default (do not set port or log) |           |         |             |
+* _Where each option ending in \";" is set in the configuration file._
 
 ## [hello_stream_store](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/hello_stream/Plugin_hello_stream_store.man)
 | Options                  | Assertion | Results | Description |
