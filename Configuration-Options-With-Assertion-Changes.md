@@ -53,7 +53,7 @@ This page contains the **option combinations for the sampler, store and authenti
     * **Failed:**
     * **Skipped:** 
 ## array_example
-* TODO 
+* This samlper uses the sampler_base base class configuration attributes. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 ## [clock](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_clock.man)
 * This samlper uses the sampler_base base class configuration attributes. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
