@@ -13,16 +13,16 @@ This page contains the **option combinations for the sampler, store and authenti
 * **Tested By**: make installcheck, SNL jenkins
 
 ## [app_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_app_sampler.man)
-| Options                                                        | Assertion | Results | Test Case | Description |
-|----------------------------------------------------------------|-----------|---------|-----------|--|
-| stream=\<STREAM_NAME\>                                         |           |         |           |  |
-| metrics=\<METRICS\>                                            |           |         |           |  |
-| cfg_file=\<PATH\>                                              |           |         |           | |
-| stream=\<STREAM_NAME\>; metrics=\<METRICS\>                    |           |         |           | |
-| stream=\<STREAM_NAME\>; cfg_file=\<PATH\>                      |           |         |           | |
-| metrics=\<METRICS\>; cfg_file=\<PATH\>                         |           |         |           | |
-| stream=\<STREAM_NAME\>; metrics=\<METRICS\>; cfg_file=\<PATH\> |           |         |           | |
-| Default values for all (not set)                               |           |         |           | |
+| Options                                                        | Assertion | Results | Description |
+|----------------------------------------------------------------|-----------|---------|-------------|
+| stream=\<STREAM_NAME\>                                         |           |         |             |
+| metrics=\<METRICS\>                                            |           |         |             |
+| cfg_file=\<PATH\>                                              |           |         |             |
+| stream=\<STREAM_NAME\>; metrics=\<METRICS\>                    |           |         |             |
+| stream=\<STREAM_NAME\>; cfg_file=\<PATH\>                      |           |         |             |
+| metrics=\<METRICS\>; cfg_file=\<PATH\>                         |           |         |             |
+| stream=\<STREAM_NAME\>; metrics=\<METRICS\>; cfg_file=\<PATH\> |           |         |             |
+| Default values for all (not set)                               |           |         |             |
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
