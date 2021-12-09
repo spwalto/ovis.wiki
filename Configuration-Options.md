@@ -29,7 +29,7 @@ This page contains the **option combinations for the sampler, store and authenti
     * **Failed:**
     * **Incomplete:** 
 
-## [appinfo](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/appinfo.c)
+## [appinfo](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/appinfo.c)
 | Options for \<metric type\>                                                      | Assertion | Results | Description  |
 |----------------------------------------------------------------------------------|-----------|---------|--------------|
 | metrics=\<metric name\>:appname                                                  |           |         |              |
