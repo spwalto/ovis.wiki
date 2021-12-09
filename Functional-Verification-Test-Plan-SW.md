@@ -1,37 +1,3 @@
-  
-# Table of Contents
-<details><summary>Table of Contents Table</summary>
-
-- [Introduction](#introduction)
-  * [Overview](#test-scope)
-  * [Factors of Functional Success](#factors-of-functional-test-success)
-  * [Limitations, Assumptions and Risks](#limitations-assumptions-and-risks)
-- [Resources](#resources)
-  * [Testing Tools, Services and Architecture](#testing-tools-services-and-architecture)
-- [LDMSD](#LDMSD)
-  * [Platforms](#platforms)
-  * [Plugins](#plugins)
-    + [Samplers](#samplers)
-    + [Stores](#stores)
-    + [Transports](#transports)
-    + [Authentications](#authentications)
-  * [LDMS APIs](#ldms-apis)
-  * [Additional LDMS Functionality](#additional-ldms-functionality)
-    + [Aggregator](#aggregator)
-    + [Application Stream](#application-stream)
-    + [Logging](#logging)
-  * [Build and Install](#build-and-install)
-- [SOS/DSOS Storage](#sos-dsos-storage)
-- [Maestro Daemon Manager](maestro-daemon-manager)
-- [Testing Methods and Infrastructure](#testing-methods-and-infrastructure)
-  * [GitHub](#github)
-  * [Jenkins](#jenkins)
-  * [Test Script Repositories](#test-script-repositories)
-    
-
-<!-- toc -->
-</details>
-
 # Introduction
 Test plan for all plugins associated with the software samplers, storages, transports, etc. across various platforms. This document verifies the functionality of the software. The test cases defined run daemons that execute all LDMS plugins and their specific option combinations.This document plans to test all components and functions associated with the software for future development, updates and successful distributions.
 
@@ -43,7 +9,7 @@ Test plan for all plugins associated with the software samplers, storages, trans
 
 | Component/Function/Category | Configuration                                           | Tested By                      | Additional Notes                                                                                                                             |
 |-----------------------------|---------------------------------------------------------|--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| samplers                    | all options & combinations                              | make installcheck, SNL Jenkins |                                                                                                                                              |
+| samplers                    | all options & combinations                              | make installcheck, Jenkins |                                                                                                                                              |
 | stores                      | all options & combinations                              | make installcheck              |                                                                                                                                              |
 |                             | handle & detect schema name conflicts                   |                                |                                                                                                                                              |
 | authentications             | all options & combinations                              | ldms-test, make installcheck   |                                                                                                                                              |
@@ -60,9 +26,9 @@ Test plan for all plugins associated with the software samplers, storages, trans
 | Logging                     | Readability and utility of error messages               |                                |                                                                                                                                              |
 |                             | Daemon events and interactions with log rotation methods |                                |                                                                                                                                              |
 | LDMSD                       | NEW configuration language implementation               |                                |                                                                                                                                              |
-| Build & Install             | build & install process                                 | github actions, SNL jenkins    |                                                                                                                                              |
-|                             | RPM package process for specific platform and families  | SNL jenkins, SNL OBS           |                                                                                                                                              |
-|                             | Various build options combinations                      | github actions, SNL jenkins    |                                                                                                                                              |
+| Build & Install             | build & install process                                 | github actions, Jenkins    |                                                                                                                                              |
+|                             | RPM package process for specific platform and families  | Jenkins, OBS     |                                                                                                                                              |
+|                             | Various build options combinations                      | github actions, Jenkins    |                                                                                                                                              |
 | SOS/DSOS storage            | DSOS options                                            |                                |                                                                                                                                              |
 |                             | DSOS version compatibility                              |                                |                                                                                                                                              |
 |                             | DSOS query language(s)                                  |                                |                                                                                                                                              |
@@ -104,10 +70,21 @@ Test plan for all plugins associated with the software samplers, storages, trans
 # LDMSD
 All components and functional testing related to LDMSD are in this section.
 ## Plugins
+The headers for the sampler table are defined below:
+
+**Table abbreviations:** 
+  - __Generic__: y,Y- yes, n,N- no. Plugin is a standard/generic plugin.
+  - __Tested by__: MC- make check/make installcheck; LT- ldms-test.
+  - __Follows 2nd Config__: y,Y-yes, n,N,-no. Running plugin will take direction from a different configuration statement.
+  - __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
+  - __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
+  - __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+  - __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
+  - __Test Case__ : Test case name for the given plugin (row).
 
 ### Samplers
 * Sampler plugins and their option combinations
-  * **Tested by:** make installcheck, SNL jenkins
+  * **Tested by:** make installcheck, Jenkins
 
 <details><summary>Samplers Table</summary>
 
@@ -162,15 +139,6 @@ All components and functional testing related to LDMSD are in this section.
 | [[vmstat\| Configuration Options#vmstat]]                           | P          |                    |                    | y                                             |           |                  | L          |                |             |
 | _sampler_                                                           | _status_   | _terminates_       | _2nd_              | _conflicting_                                 | _tested_  | _sampler_base_   | _platform_ | _Assertion(s)_ | _Test Case_ |
 
-**Table abbreviations:** 
-  - __Generic__: y,Y- yes, n,N- no.
-  - __Tested by__: MC- make check/make installcheck; LT- ldms-test.
-  - __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
-  - __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
-  - __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
-  - __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
-  - __Test Case__ : Test case name for the given plugin (row).
-
 </details>
 
 ### Stores
@@ -178,6 +146,14 @@ All components and functional testing related to LDMSD are in this section.
   * **Tested by:** make installcheck
 * Handling and detecting schema name conflicts at store plugins
   * **Tested by:**
+
+**Table abbreviations:** 
+  - __loads__: y,Y- yes, n,N- no.
+  - __runs__: y,Y-yes, n,N,-no. 
+  - __leaks__:  y,Y- yes, n,N- no.
+  - __exit leak__: Explain error or leak (i.e. exit: grptest/store/node/grptest directory not created, config - no output/return provided).
+  - __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
+  - __Test Case__ : Test case name for the given plugin.
 
 <details><summary>Stores Table</summary>
 
@@ -272,8 +248,9 @@ leverage the pluggable authentication capability in LDMS transport.
 | [[ovis\| Configuration Options#ovis]]   |            |                    |                    |                                               |           |                  |          |              |           |
 
 **Table abbreviations:** 
-  - __Generic__: y,Y- yes, n,N- no.
+  - __Generic__: y,Y- yes, n,N- no. Plugin is a standard/generic plugin.
   - __Tested by__: MC- make check/make installcheck; LT- ldms-test.
+  - __Follows 2nd Config__: y,Y-yes, n,N,-no. Running plugin will take direction from a different configuration statement.
   - __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
   - __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
   - __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
@@ -458,11 +435,14 @@ A list of table(s) containing the plugin-specific options and their combinations
 | [[lsdate\| Configuration Options#lsdate]]               | P          |                    |                    |                                               |           |                  | L        |              |           |
 
 **Table abbreviations:** 
-- __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
-- __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
-- __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
-- __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
-- __Test Case__ : Test case name for the given plugin (row).
+  - __Generic__: y,Y- yes, n,N- no. Plugin is a standard/generic plugin.
+  - __Tested by__: MC- make check/make installcheck; LT- ldms-test.
+  - __Follows 2nd Config__: y,Y-yes, n,N,-no. Running plugin will take direction from a different configuration statement.
+  - __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
+  - __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
+  - __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+  - __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
+  - __Test Case__ : Test case name for the given plugin (row).
 * **Total Assertions:**
     * **Passed:**
     * **Failed:**
@@ -507,7 +487,7 @@ A list of table(s) containing the plugin-specific options and their combinations
 | strgp_start                                                     | Start a storage policy.                                                                    |              |                      |
 | [[strgp_stop\| Configuration Options#strgp_stop]]               | Stop a storage policy.                                                                     |              |                      |
 | [[strgp_status\| Configuration Options#strgp_status]]           | Query the storage policy status                                                            |              |                      |
-| plublish                                                        | Publish data to the named stream                                                           |              |                      |
+| publish                                                        | Publish data to the named stream                                                           |              |                      |
 | subscribe                                                       | Subscribe to a stream                                                                      |              |                      |
 | loglevel                                                        | Changing the verbosity level of ldmsd                                                      |              |                      |
 | daemon_exit                                                     | Exit the connected LDMS daemon gracefully                                                  |              |                      |
@@ -545,7 +525,7 @@ A list of table(s) containing the plugin-specific options and their combinations
 | prdcr_stop                                                      | Stop a producer                                                                            |              |                      |
 | prdcr_stop_regex                                                | Stop all producers matching a regular expression                                           |              |                      |
 | [[prdcr_status\| Configuration Options#prdcr_status]]           | Query producer status                                                                      |              |                      |
-| prdcr_subsribe                                                  | Subscribe for stream data from all matching producers                                      |              |                      |
+| prdcr_subscribe                                                  | Subscribe for stream data from all matching producers                                      |              |                      |
 | [[updtr_add\| Configuration Options#updtr_add]]                 | Add an updater process that will periodically sample producer metric sets                  |              |                      |
 | updtr_del                                                       | Remove an updater from the configuration                                                   |              |                      |
 | [[updtr_match_add\| Configuration Options#updtr_match_add]]     | Add a match condition that specifies the sets to update.                                   |              |                      |
@@ -653,15 +633,15 @@ A list of table(s) containing the plugin-specific options and their combinations
 </details>
 
 * Build process
-  * **Tested by:** github actions, SNL jenkins
+  * **Tested by:** github actions, Jenkins
 * Install process
-  * **Tested by:** github actions, SNL jenkins
+  * **Tested by:** github actions, Jenkins
 * RPM package process for specific platforms and platform families
-  * **Tested by:** SNL jenkins, SNL OBS
+  * **Tested by:** Jenkins, OBS
 * Configuration with various build option combinations
-  * **Tested by:** github actions, SNL jenkins
+  * **Tested by:** github actions, Jenkins
 * Configuration with various build option combinations
-  * **Tested by:** github actions, SNL jenkins
+  * **Tested by:** github actions, Jenkins
 
 # SOS/DSOS storage
 * DSOS configuration
