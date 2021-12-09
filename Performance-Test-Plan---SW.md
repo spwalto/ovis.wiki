@@ -1,30 +1,12 @@
  
 
-# Table of Contents
-<details><summary>Table Of Contents</summary>
-
-- [Introduction](#introduction)
-  * [Purpose](#purpose)
-  * [Objective](#objective)
-- [Overview](#overview)
-  * [Factors of Performance Success](#factors-of-performance-success)
-  * [Limitations, Assumptions and Risks](#limitations-assumptions-and-risks)
-- [Resources](#resources)
-  * [Tools and Services for Testing](#tools-and-services-for-testing)
-  * [Deliverables](#deliverables)
-- [Test Cases](#test-cases)
-  * [Definitions](#definitions)
-  * [Runs and Results](#runs-and-results)
-- [Fixes and Code Changes](#fixes-and-code-changes)
-
-</details>
-
 # Introduction
 This is the test plan verifies the performance of the software. This plan is used to verify that new or changed components meet the pre-determine performance requirements.
-## Purpose
-Describe the process to be used to verify that the software behaviors meet a specified time requirement when a new or changed component is implemented. The document also lists the different resources that are needed for a successful performance testing of the software.
-## Objective
+
+Describes the process to be used to verify that the software behaviors meet a specified time requirement when a new or changed component is implemented. The document also lists the different resources that are needed for a successful performance testing of the software.
+
 The purpose of the test plan is to formalize the testing process, plans and approaches to testing, interfacing process with the development & project team(s) to achieve a high quality software product.
+
 # Overview
 * For any new test case, please provide the description in the [Definitions](#definitions) section. Then add this test case to the test table after the list of test cases and fill out the required fields. 
 * If you would like to perform multiple tests (i.e. more than 1), please create a customized table for this test case under [Runs and Results](#runs-and-results) where each new test has it's own row. Otherwise, under [Runs and Results](#runs-and-results), please provide the time to run this test case, the expected/desired time limit and any notes you may have similar to following format:
