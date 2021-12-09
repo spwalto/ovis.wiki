@@ -61,7 +61,7 @@ This page contains the **option combinations for the sampler, store and authenti
 ## [clock](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_clock.man)
 * This samlper uses the sampler_base base class configuration attributes. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
-## [cray_power_sampler](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/cray_power_sampler.c)
+## [cray_power_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/cray_power_sampler.c)
 
 | Options                                                      | hfinterval=200000; hfcount=500 | hfinterval=150000; hfcount=900 | Assertion | Description |
 |--------------------------------------------------------------|--------------------------------|--------------------------------|-----------|-------------|
@@ -171,7 +171,7 @@ This page contains the **option combinations for the sampler, store and authenti
     * **Failed:**
     * **Incomplete:** 
 
-## [filesingle](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/filesingle/Plugin_filesingle.man)
+## [filesingle](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/filesingle/Plugin_filesingle.man)
 | Options \[timing\]                  | Assertion | Results | Description  |
 |-------------------------------------|-----------|---------|--------------|
 | conf=<metric_definitions> timing=0  |           |         |              |
@@ -185,7 +185,7 @@ This page contains the **option combinations for the sampler, store and authenti
     * **Failed:**
     * **Incomplete:** 
 
-## [generic_sampler](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/generic_sampler.c)
+## [generic_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/generic_sampler.c)
 | Options                                 | Assertion | Results | Description  |
 |-----------------------------------------|-----------|---------|--------------|
 | path=\<path\>                           |           |         |              |
@@ -850,7 +850,7 @@ Use the following table as a guide to create the correct test cases and identify
 # Stores 
 * **Tested By**: make installcheck
 
-## [store_csv](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
+## [store_csv](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
 | Options                     | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Combinations of 6 | Combinations of 7 | Combinations of 8 | Combinations of 9 | Combinations of 10 | Combinations of 11 | Assertion(s) |
 |-----------------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|--------------------|--------------------|--------------|
 | altheader=0                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |              |
@@ -908,7 +908,7 @@ Use the following table as a guide to create the correct test cases and identify
     * **Failed:**
     * **Incomplete:** 
 
-## [store_flatfile](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/store_flatfile/Plugin_store_flatfile.man)
+## [store_flatfile](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/store_flatfile/Plugin_store_flatfile.man)
 | Options                             | Assertion | Results | Description |
 |-------------------------------------|-----------|---------|-------------|
 | schema=meminfo                      |           |         |             |
@@ -925,7 +925,7 @@ Use the following table as a guide to create the correct test cases and identify
     * **Failed:**
     * **Incomplete:** 
 
-## [store_function_csv](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_function_csv.man)
+## [store_function_csv](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_function_csv.man)
 | Options            | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Assertions |
 |--------------------|-------------------|-------------------|-------------------|-------------------|-------------------|------------|
 | altheader=0        |                   |                   |                   |                   |                   |            |
@@ -959,7 +959,7 @@ Use the following table as a guide to create the correct test cases and identify
     * **Failed:**
     * **Incomplete:** 
 
-## [store_sos](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
+## [store_sos](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
 | Options                             | Assertion | Results | Description |
 |-------------------------------------|-----------|---------|-------------|
 | schema=meminfo                      |           |         |             |
@@ -976,7 +976,7 @@ Use the following table as a guide to create the correct test cases and identify
     * **Failed:**
     * **Incomplete:** 
 
-## [store_rabbitkw](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitkw.man)
+## [store_rabbitkw](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitkw.man)
 
 | Options                                                                                                               | Assertion | Results | Description |
 |-----------------------------------------------------------------------------------------------------------------------|-----------|---------|-------------|
@@ -1076,7 +1076,7 @@ Use the following table as a guide to create the correct test cases and identify
     * **Failed:**
     * **Incomplete:** 
 
-## [store_rabbitv3](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitv3.man)
+## [store_rabbitv3](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_rabbitv3.man)
 | Options                                                                                                 | Assertion | Results | Description |
 |---------------------------------------------------------------------------------------------------------|-----------|---------|-------------|
 | port=\<port number>                                                                                     |           |         |             |
@@ -1128,14 +1128,14 @@ Use the following table as a guide to create the correct test cases and identify
     * **Failed:**
     * **Incomplete:** 
 
-## [store_app](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_app.man)
+## [store_app](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_app.man)
 | Options                | Assertion | Results | Description |
 |------------------------|-----------|---------|-------------|
 | perm=0600              |           |         |             |
 | Default - perm not set |           |         |             |
 
 
-## [store_slurm](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_man.man)
+## [store_slurm](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_man.man)
 | Options                     | Assertion | Results | Description |
 |-----------------------------|-----------|---------|-------------|
 | verbosity=0                 |           |         |             |
@@ -1143,14 +1143,14 @@ Use the following table as a guide to create the correct test cases and identify
 | verbosity=2                 |           |         |             |
 | Default (verbosity not set) |           |         |             |
 
-## [store_papi](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_papi.man)
+## [store_papi](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_papi.man)
 | Options                | Assertion | Results | Description |
 |------------------------|-----------|---------|-------------|
 |  path= STORE_ROOT_PATH |           |         |             |
 
-## [kokkos_store](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/kokkos/kokkos_store.c)
+## [kokkos_store](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/kokkos/kokkos_store.c)
 * TODO
-## [hello_stream_store](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/hello_stream/Plugin_hello_stream_store.man)
+## [hello_stream_store](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/hello_stream/Plugin_hello_stream_store.man)
 | Options                  | Assertion | Results | Description |
 |--------------------------|-----------|---------|-------------|
 | buffer=0                 |           |         |             |
@@ -1161,7 +1161,7 @@ Use the following table as a guide to create the correct test cases and identify
 * **Tested By**: ldms-test, make installcheck
 * Usage: 
 Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
-## [munge](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_munge.man)
+## [munge](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_munge.man)
 | Options                          | Assertion | Results | Description  |
 |----------------------------------|-----------|---------|--------------|
 | -A socket=\<PATH\>               |           |         |              |
@@ -1171,7 +1171,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Failed:**
     * **Incomplete:** 
 
-## [naive](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_naive.man)
+## [naive](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_naive.man)
 | Options                        | Assertion | Results | Description |
 |--------------------------------|-----------|---------|-------------|
 | -A uid=\<UID\>                 |           |         |             |
@@ -1185,7 +1185,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Failed:**
     * **Incomplete:** 
 
-## [none](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_none.man)
+## [none](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_none.man)
 | Options                       | Assertion | Results | Description |
 |-------------------------------|-----------|---------|-------------|
 | -a none                       |           |         |             |
@@ -1197,7 +1197,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Failed:**
     * **Incomplete:** 
 
-## [ovis](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_ovis.man)
+## [ovis](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_ovis.man)
 | Options                                               | secretword=ovisauthone | secretword=ldmstest | secretword=ldms (this should be Xfail) | Assertion(s) | Description  |
 |-------------------------------------------------------|------------------------|---------------------|----------------------------------------|--------------|--------------|
 | -A conf=\<PATH\>                                      |                        |                     |                                        |              |              |
@@ -1207,7 +1207,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 
 # Additional LDMSD Configurations
 
-## [failover](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_failover.man)
+## [failover](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_failover.man)
 | Options                                          | USEC=1500000; FLOAT=3; auto_switch=0 | USEC=2000000; FLOAT=1; auto_switch=0 | USEC=2500000; FLOAT=2.5; auto_switch=0 | USEC=1500000; FLOAT=3; auto_switch=0 | USEC=2000000; FLOAT=1; auto_switch=0 | USEC=2500000; FLOAT=2.5; auto_switch=0 | Assertion(s) |
 |--------------------------------------------------|--------------------------------------|--------------------------------------|----------------------------------------|--------------------------------------|--------------------------------------|----------------------------------------|--------------|
 | peer_name=\<NAME>                                |                                      |                                      |                                        |                                      |                                      |                                        |              |
@@ -1232,9 +1232,9 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Failed:**
     * **Incomplete:** 
 
-## [setgroup](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
+## [setgroup](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
 * This configuration is tested with the plugin sampler - [grp_test](#grp_test) from above. Please refer to this for the configuration option combinations.
-## [ldmsctl](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
+## [ldmsctl](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
 <details><summary>ldmsctl Options</summary>
 
 | ldmsctl Command Options                                            | Assertion   | Pass/Fail/Incomplete | Description |
@@ -1274,7 +1274,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Incomplete:** 
 </details>
 
-## [ldmsd_controller](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_controller.man)
+## [ldmsd_controller](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_controller.man)
 <details><summary>Controller Options</summary>
 
 | ldmsd_controller Command Options                                            | Assertion   | Pass/Fail/Incomplete | Description |
@@ -1592,7 +1592,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Failed:**
     * **Incomplete:** 
 
-## [lsdate](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/lsdate.man)
+## [lsdate](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/lsdate.man)
 | Options   | Assertion | Results | Description |
 |-----------|-----------|---------|-------------|
 | lsdate -s |           |         |             |
