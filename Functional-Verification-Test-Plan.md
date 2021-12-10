@@ -43,10 +43,6 @@ Test plan for all plugins associated with the software samplers, storages, trans
 ## Factors of Functional Success
 * The software should not include known defects in the critical or high priority categories at the time of the release.
 * The software components, configurations and options all work as expected and defined in the man pages.
-## Limitations, Assumptions and Risks
-* Changes to the existing components or new components being added during the testing process.
-* Ambiguous requirements can increase the risk of inaccurate functional results or risks when input test cases do not reflect actual software usage.
-* Narrow time frames could increase the risk of bugs appearance during script development and testing. 
 
 # Resources
 ## Testing Tools, Services and Architecture
